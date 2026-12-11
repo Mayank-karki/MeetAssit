@@ -1,0 +1,79 @@
+@1|Introduction|1.1 Background and Context
+After a meeting, finding a particular decision can take longer than writing it down in the first place. Someone looking for a deadline may need to replay several parts of the recording. We built MeetAssit so a reader can open a short set of minutes and go straight to the point where someone made a decision or accepted a task.
+The app first turns English audio into text. Whisper was trained on a wide range of audio and can handle several speech recognition tasks [1]. Speaker diarization is the separate step of estimating when each person speaks. The pyannote.audio toolkit describes building blocks for that step [2]. If a speaker boundary is in the wrong place, a promise can be attributed to the wrong person even when the words are right.
+#1.2 Motivation
+We wanted to make it easy to check the parts of minutes that people are likely to act on. For example, “We could send it on Friday” is a suggestion. If it appears in the action list as a deadline, the meaning has changed. We show the transcript and the time beside each entry so the user can check the original wording.
+#1.3 Why We Used Meeting Data
+AMI provides real meeting recordings and timed annotations [3]. QMSum asks models to find the lines from a meeting that answer a question [4]. Both helped us think about how to point the reader to a short, useful part of a recording. MeetAssit gives each transcript line an ID and uses that ID to link the minutes back to the audio.
+#1.4 Phase I Scope
+MeetAssit runs in a browser on the same computer as the speech and language models. It accepts an English recording and shows a transcript, summary and minutes. The Minutes tab separates key discussion, decisions, actions and open items. The Summary tab gives a short overview. The user can save the minutes as Markdown or save the full result as JSON.
+The app estimates anonymous labels such as “Speaker 2.” An action owner can also be a person named in the recording. When ownership or the deadline is unclear, the app leaves that field unresolved. A recording can have a useful summary and no final decision.
+#1.5 Organisation of the Report
+Chapter 2 compares the papers that informed our project. Chapter 3 states the problem and objectives. Chapters 4 and 5 explain the method and tools. Chapter 6 shows the app, the test results and what we would do next.
+
+@2|Literature Review|2.1 Meeting Datasets
+AMI and ICSI contain meeting audio with annotations that can be used to check words and speakers [3], [5]. ELITR provides project conversations and human-written minutes [6]. MeetingBank pairs public council meetings with related records [7]. Rennard et al. [8] review the main ways of building and testing meeting summarizers. These studies informed our decision to report results separately for scripted and public meeting audio.
+#2.2 Speech Recognition and Speaker Labels
+Errors in transcripts can affect later language tasks [9], [10]. Aggazzotti et al. [11] look at how automatic transcription affects speaker attribution. Work on addressee recognition [12] also helps explain a practical distinction. If someone says “I will,” the speaker label can help identify an owner. If they say “Maya will,” the owner comes from the words.
+#2.3 Decisions, Actions and Summaries
+A decision can take several turns, including a proposal, a response and confirmation [13], [14]. Action items also involve several pieces of information, including the task and who agreed to do it [15]. Wang and Cardie [16] study how to select the lines that describe decisions. Other studies model the structure of a conversation at the word and turn levels or use pretraining designed for long dialogues [17], [18]. We kept that order in our transcript and let the model select individual lines for review.
+#2.4 Checking Accuracy and Evidence
+Work on summary accuracy shows that a readable summary can still get a detail wrong [19]–[23]. Retrieval and attribution research asks where a statement came from and whether the source supports it [24]–[27]. Meeting dialogue and question-answering studies use evidence spans [28], [29]. Long-context tests show that where evidence appears in a prompt can affect whether the model uses it [30].
+#2.5 Comparison of Existing Work
+Table 2.1 gives the method, test data and main finding for each of the 30 papers. The final column shows where each study leaves room for our project.
+
+@3|Research Gap, Problem Statement and Objectives|3.1 Research Gap
+1. Speech recognition and diarization scores tell us how well words and speaker times were recovered [1], [2], [9]–[12]. We also need to check whether a task appears in the minutes with the right owner.
+2. Decisions can form over several turns [13]–[16]. A line may sound final when read alone, even if another speaker cancels it.
+3. Evidence can be linked to the correct transcript line and still contain a word error or support the wrong category [19]–[27]. Important entries need a quick way to check the audio.
+#3.2 Problem Statement
+Our research question is whether keeping speaker labels and checking supporting lines can make automatic minutes more reliable. Speaker labels help us work out who meant “I will.” Evidence checks help us see whether a decision or action was actually stated. We want to measure wrong owners and unsupported decisions or tasks, including cases where the speaker label itself is wrong.
+#3.3 Objectives
+1. Accept and prepare common audio files in a browser.
+2. Keep an estimated speaker label and time on each transcript line when they can be assigned.
+3. Link decisions and actions to the lines that support them, and keep uncertain details visible.
+4. Show a readable summary and let users play the evidence and export the minutes.
+5. Establish a Phase I baseline for the later comparison of speaker labels and evidence checks.
+
+@4|Proposed Methodology|4.1 Overview and Design Principles
+We divided the work into small steps so we could see where an error entered the minutes. The browser sends the recording to the local Python service. That service prepares the audio, builds the transcript with speaker times and passes the lines to Qwen. The same service checks the selected IDs before showing the output.
+#4.2 System Architecture
+!architecture
+#4.3 Major Modules
+!modules
+
+@4||4.4 Audio Preparation
+FFmpeg reads the first audio stream, mixes it to mono and resamples it to 16 kHz. The app checks the format, size, duration and whether the samples contain usable audio. It accepts recordings of up to ten minutes and 80 MB. The temporary upload is removed after processing.
+#4.5 Transcription and Speaker Labels
+Whisper small.en produces English words and their times. A separate diarization step estimates when different voices are active. We match the word times with the estimated speaker intervals and group the words into lines. If a word overlaps two speakers too closely, the app can leave the label unclear. A speaker number only applies to the current recording.
+#4.6 LLM Selection and Evidence Checks
+We used Qwen2.5-3B-Instruct [31] in the Q4_K_M GGUF format [32] so it could run on the Mac CPU. We send up to 50 lines at a time and ask the model to return IDs for five output categories. The app checks the IDs, removes duplicates and copies the selected lines from the transcript.
+For decisions and actions, it also checks for clear commitment wording, uncertainty and a cancellation in the next line. When an action starts with “I will,” it can use the estimated speaker as the owner. When a person is named in the assignment, it uses the name. A phrase such as “by Friday” can appear as a deadline if it matches a rule. The app keeps Friday as written.
+If Qwen returns no highlights for a clip with usable discussion, a short follow-up prompt asks for the topic or key facts. A time link lets a reviewer hear the quotation and decide whether it belongs in the minutes.
+#4.7 How We Planned the Tests
+Our scripted clips have known decisions and tasks. AMI is the main public corpus for word and speaker timing. In Phase I we send transcript batches directly to Qwen and check the selected lines with rules. The synopsis also proposes a Sentence-BERT evidence index and a verifier that checks whether the meaning of a cited line supports the entry. We plan to use QMSum to test evidence retrieval in that later study. Chapter 6 gives the tests completed so far.
+
+@5|Hardware and Software Requirements|5.1 Hardware Requirements
+!hardware
+#5.2 Software Requirements
+The app uses faster-whisper and CTranslate2 for recognition [33], [34]. The speaker component uses sherpa-onnx [35], pyannote segmentation and CAM++ embeddings [36]. We run Qwen with llama.cpp [37].
+!software
+We tested the Mac build on its CPU. The project also includes Windows x64 packages for Python 3.12 and a PowerShell setup. We checked that the required packages resolve offline. A native Windows run is still pending.
+
+@6|Prototype Implementation|6.1 Implemented Part
+We can upload a recording or pick a sample, then open a summary, a set of minutes or the full transcript. Clicking a timestamp highlights the corresponding transcript line and seeks the audio to the start of that line. The user can download the minutes as Markdown or the full output as JSON.
+#6.2 Sample Input
+The design-review example, CONTROL-01, is a short scripted recording. We chose it for the demo because it has both a decision and a first-person action with a day of the week. The quotes in Table 6.1 come from its saved transcript.
+!input
+
+@6||6.3 Sample Output
+!outputs
+
+@6||6.4 Test Recordings and Scoring
+!dataset
+
+@6||6.5 Results
+!results
+
+@6||6.6 App Checks and Next Steps
+!verification

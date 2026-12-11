@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172721">
+  <title>MeetAssit — Meeting notes</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top"><div class="shell nav">
+    <a class="brand" href="/"><span class="brand-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>MeetAssit</a>
+    <span class="local"><span></span> Local workspace</span>
+  </div></header>
+  <main class="shell">
+    <section class="intro">
+      <div><h1>Meeting notes<br>you can verify.</h1>
+      <p>Turn a recording into a summary and minutes. Each entry links to the transcript and the moment it was spoken.</p></div>
+      <div class="sound-art" aria-hidden="true"><div class="art-grid"></div><div class="art-wave" id="art-wave"></div><span>Audio → Evidence</span></div>
+    </section>
+    <section class="workspace" aria-labelledby="workspace-title">
+      <div class="section-head"><div><h2 id="workspace-title">Analyze a recording</h2><p>English audio up to 10 minutes and 80 MB.</p></div></div>
+      <form id="analysis">
+        <div class="selection">
+          <label class="upload" id="drop">
+            <span class="upload-icon" aria-hidden="true">↑</span>
+            <span><strong id="file-name">Choose an audio file</strong><small>Drop a file here or click to browse</small></span>
+            <input type="file" id="file" aria-label="Choose an audio file" accept="audio/*,.wav,.m4a,.mp3,.aac,.flac,.ogg,.opus,.webm,.mp4">
+          </label>
+          <div class="sample"><label for="sample">Or try a sample recording</label><select id="sample"><option value="">Select a sample</option></select></div>
+        </div>
+        <div class="form-foot"><button class="primary" id="run" disabled>Analyze recording <span aria-hidden="true">→</span></button>
+        <p id="status" role="status" aria-live="polite">Select a file or sample to start.</p></div>
+      </form>
+    </section>
+    <section id="result" class="workspace result" hidden aria-labelledby="result-title">
+      <div class="section-head result-head"><div><h2 id="result-title">Meeting notes</h2><p id="recording-meta"></p></div>
+        <div class="downloads"><button id="save-md">Download minutes</button><button id="save-json">JSON</button></div>
+      </div>
+      <div class="player"><audio id="player" controls preload="metadata"></audio><p>Draft from automatic transcription. Check important details against the audio.</p></div>
+      <div class="tabs" role="tablist" aria-label="Meeting results">
+        <button role="tab" aria-controls="summary" aria-selected="true" id="tab-summary">Summary</button>
+        <button role="tab" aria-controls="minutes" aria-selected="false" id="tab-minutes" tabindex="-1">Minutes</button>
+        <button role="tab" aria-controls="transcript" aria-selected="false" id="tab-transcript" tabindex="-1">Transcript</button>
+      </div>
+      <div class="panel" id="summary" role="tabpanel" aria-labelledby="tab-summary" tabindex="0"></div>
+      <div class="panel" id="minutes" role="tabpanel" aria-labelledby="tab-minutes" tabindex="0" hidden></div>
+      <div class="panel" id="transcript" role="tabpanel" aria-labelledby="tab-transcript" tabindex="0" hidden></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>MeetAssit</span><span>Audio and inference stay on this device.</span></footer>
+</body>
+</html>
