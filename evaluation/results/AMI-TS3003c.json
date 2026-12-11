@@ -1,0 +1,285 @@
+{
+  "recording": {
+    "filename": "AMI-TS3003c.wav",
+    "label": "AMI TS3003c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "f6297bb80fccdcb3cb4a319e435123e0b5745a7a086a3f02020536e2487f3bd9",
+    "duration_s": 55.0,
+    "recording_id": "TS3003c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003c/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.144,
+      "diarization_s": 6.584,
+      "transcription_s": 14.638,
+      "llm_and_checks_s": 10.536
+    },
+    "speaker_turns": [
+      {
+        "start": 0.503,
+        "end": 1.634,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.638,
+        "end": 6.46,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 8.097,
+        "end": 54.976,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.24,
+        "end": 0.98,
+        "speaker": "Speaker 1",
+        "text": "Let's see,"
+      },
+      {
+        "id": 2,
+        "start": 5.28,
+        "end": 6.28,
+        "speaker": "Speaker 1",
+        "text": "presentation three."
+      },
+      {
+        "id": 3,
+        "start": 8.04,
+        "end": 12.84,
+        "speaker": "Speaker 1",
+        "text": "OK, this is the second phase we're going to discuss today."
+      },
+      {
+        "id": 4,
+        "start": 13.28,
+        "end": 15.42,
+        "speaker": "Speaker 1",
+        "text": "That's the conceptual design meeting."
+      },
+      {
+        "id": 5,
+        "start": 16.86,
+        "end": 21.72,
+        "speaker": "Speaker 1",
+        "text": "And a few points of interest in this meeting"
+      },
+      {
+        "id": 6,
+        "start": 22.93,
+        "end": 25.68,
+        "speaker": "Speaker 1",
+        "text": "are the conceptual specification of components,"
+      },
+      {
+        "id": 7,
+        "start": 26.7,
+        "end": 28.24,
+        "speaker": "Speaker 1",
+        "text": "conceptual specification of design,"
+      },
+      {
+        "id": 8,
+        "start": 28.92,
+        "end": 30.28,
+        "speaker": "Speaker 1",
+        "text": "and also trend watching."
+      },
+      {
+        "id": 9,
+        "start": 31.62,
+        "end": 40.64,
+        "speaker": "Speaker 1",
+        "text": "These are hopefully the points you addressed in your presentations you are going to show me in a few minutes,"
+      },
+      {
+        "id": 10,
+        "start": 42.1,
+        "end": 46.08,
+        "speaker": "Speaker 1",
+        "text": "but first I'll show you the agenda,"
+      },
+      {
+        "id": 11,
+        "start": 47.18,
+        "end": 48.1,
+        "speaker": "Speaker 1",
+        "text": "first the opening,"
+      },
+      {
+        "id": 12,
+        "start": 48.96,
+        "end": 50.56,
+        "speaker": "Speaker 1",
+        "text": "then we have three presentations."
+      },
+      {
+        "id": 13,
+        "start": 51.5,
+        "end": 54.96,
+        "speaker": "Speaker 1",
+        "text": "After that we have to come to a decision on remote control."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "Let's see,"
+        },
+        {
+          "evidence_id": 2,
+          "text": "presentation three."
+        },
+        {
+          "evidence_id": 4,
+          "text": "That's the conceptual design meeting."
+        },
+        {
+          "evidence_id": 5,
+          "text": "And a few points of interest in this meeting"
+        },
+        {
+          "evidence_id": 9,
+          "text": "These are hopefully the points you addressed in your presentations you are going to show me in a few minutes,"
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 6,
+          "text": "are the conceptual specification of components,"
+        },
+        {
+          "evidence_id": 7,
+          "text": "conceptual specification of design,"
+        },
+        {
+          "evidence_id": 8,
+          "text": "and also trend watching."
+        },
+        {
+          "evidence_id": 10,
+          "text": "but first I'll show you the agenda,"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2,
+        4,
+        5,
+        9
+      ],
+      "discussion": [
+        6,
+        7,
+        8,
+        10
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2,
+          4,
+          5,
+          9
+        ],
+        "discussion": [
+          6,
+          7,
+          8,
+          10
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-TS3003c.wav",
+    "kind": "AMI",
+    "label": "AMI TS3003c · 00:35–01:30",
+    "sha256": "f6297bb80fccdcb3cb4a319e435123e0b5745a7a086a3f02020536e2487f3bd9",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.144,
+      "diarization_s": 6.584,
+      "transcription_s": 14.638,
+      "llm_and_checks_s": 10.536
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 5,
+      "discussion": 4,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 9,
+    "wer": {
+      "errors": 15,
+      "words": 100
+    },
+    "der": {
+      "miss": 115,
+      "false_alarm": 6,
+      "confusion": 0,
+      "reference_frames": 2601
+    }
+  },
+  "reference": {
+    "text": "let's see . Presentation three . Okay this is um the second phase uh we're going to discuss today . It's the conceptual design meeting . And a few points of interest in this meeting um are the conceptual specification of components . Uh conceptual specification of design . And also trend-watching . Um these are hopefully the points you addressed in uh your pre uh presentations you're going to show me in a few minutes . Um but first I'll show you the agenda . Uh first the opening . Then we have three presentations . Uh after that we have to come to a decision on remote control",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 0,
+        "end": 1.5219999999999985
+      },
+      {
+        "speaker": "A",
+        "start": 4.503999999999998,
+        "end": 26.048000000000002
+      },
+      {
+        "speaker": "A",
+        "start": 26.048000000000002,
+        "end": 40.997
+      },
+      {
+        "speaker": "A",
+        "start": 40.997,
+        "end": 55.0
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-TS3003c.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Let's see, [U1, 00:00]\n- presentation three. [U2, 00:05]\n- That's the conceptual design meeting. [U4, 00:13]\n- And a few points of interest in this meeting [U5, 00:16]\n- These are hopefully the points you addressed in your presentations you are going to show me in a few minutes, [U9, 00:31]\n\n## Discussion\n\n- are the conceptual specification of components, [U6, 00:22]\n- conceptual specification of design, [U7, 00:26]\n- and also trend watching. [U8, 00:28]\n- but first I'll show you the agenda, [U10, 00:42]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · Let's see,\n- U2 · 00:05 · Speaker 1 · presentation three.\n- U3 · 00:08 · Speaker 1 · OK, this is the second phase we're going to discuss today.\n- U4 · 00:13 · Speaker 1 · That's the conceptual design meeting.\n- U5 · 00:16 · Speaker 1 · And a few points of interest in this meeting\n- U6 · 00:22 · Speaker 1 · are the conceptual specification of components,\n- U7 · 00:26 · Speaker 1 · conceptual specification of design,\n- U8 · 00:28 · Speaker 1 · and also trend watching.\n- U9 · 00:31 · Speaker 1 · These are hopefully the points you addressed in your presentations you are going to show me in a few minutes,\n- U10 · 00:42 · Speaker 1 · but first I'll show you the agenda,\n- U11 · 00:47 · Speaker 1 · first the opening,\n- U12 · 00:48 · Speaker 1 · then we have three presentations.\n- U13 · 00:51 · Speaker 1 · After that we have to come to a decision on remote control.\n"
+}

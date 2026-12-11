@@ -1,0 +1,307 @@
+{
+  "recording": {
+    "filename": "CONTROL-27.wav",
+    "label": "Data review · Open proposals",
+    "kind": "Controlled",
+    "sha256": "49e9beff5afc4e6f9ff7f171da7a2dc47d16e4d7a1d779844bd396d6759be35e",
+    "duration_s": 17.8999375,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.1430625,
+        "speaker": 0,
+        "text": "We could consider an additional dataset.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.8430625,
+        "end": 12.7470625,
+        "speaker": 1,
+        "text": "Should we ask someone to check the sample records?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.4470625,
+        "end": 17.1999375,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.9,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.069,
+      "diarization_s": 0.729,
+      "transcription_s": 4.114,
+      "llm_and_checks_s": 4.786
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.22,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.811,
+        "end": 6.072,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.781,
+        "end": 9.16,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.818,
+        "end": 12.755,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 13.413,
+        "end": 17.227,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.94,
+        "speaker": null,
+        "text": "We are meeting to review the data review."
+      },
+      {
+        "id": 2,
+        "start": 3.86,
+        "end": 5.74,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the archive."
+      },
+      {
+        "id": 3,
+        "start": 6.78,
+        "end": 9.02,
+        "speaker": "Speaker 1",
+        "text": "We could consider an additional data set."
+      },
+      {
+        "id": 4,
+        "start": 9.92,
+        "end": 12.4,
+        "speaker": "Speaker 2",
+        "text": "Should we ask someone to check the sample records?"
+      },
+      {
+        "id": 5,
+        "start": 13.32,
+        "end": 16.9,
+        "speaker": "Speaker 1",
+        "text": "No decision was made and we have not assigned any tasks."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the data review."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the archive."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We could consider an additional data set."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to check the sample records?"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 5,
+          "text": "No decision was made and we have not assigned any tasks."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [
+        2,
+        3,
+        4
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        5
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [
+          2,
+          3,
+          4
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          5
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-27.wav",
+    "kind": "Controlled",
+    "label": "Data review · Open proposals",
+    "sha256": "49e9beff5afc4e6f9ff7f171da7a2dc47d16e4d7a1d779844bd396d6759be35e",
+    "duration_s": 17.9,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.069,
+      "diarization_s": 0.729,
+      "transcription_s": 4.114,
+      "llm_and_checks_s": 4.786
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 1,
+      "discussion": 3,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 5,
+    "wer": {
+      "errors": 2,
+      "words": 41
+    },
+    "der": {
+      "miss": 0,
+      "false_alarm": 11,
+      "confusion": 0,
+      "reference_frames": 685
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        4
+      ],
+      "summary": [
+        0
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2
+      },
+      "summary": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "fields": []
+  },
+  "reference": {
+    "text": "We are meeting to review the data review. The main issue today is the archive. We could consider an additional dataset. Should we ask someone to check the sample records? No decision was made and we have not assigned any tasks.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.1430625,
+        "speaker": 0,
+        "text": "We could consider an additional dataset.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.8430625,
+        "end": 12.7470625,
+        "speaker": 1,
+        "text": "Should we ask someone to check the sample records?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.4470625,
+        "end": 17.1999375,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-27.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the data review. [U1, 00:00]\n\n## Discussion\n\n- The main issue today is the archive. [U2, 00:03]\n- We could consider an additional data set. [U3, 00:06]\n- Should we ask someone to check the sample records? [U4, 00:09]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- No decision was made and we have not assigned any tasks. [U5, 00:13]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the data review.\n- U2 · 00:03 · Speaker 2 · The main issue today is the archive.\n- U3 · 00:06 · Speaker 1 · We could consider an additional data set.\n- U4 · 00:09 · Speaker 2 · Should we ask someone to check the sample records?\n- U5 · 00:13 · Speaker 1 · No decision was made and we have not assigned any tasks.\n"
+}

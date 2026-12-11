@@ -1,0 +1,165 @@
+{
+  "recording": {
+    "filename": "AMI-ES2004a.wav",
+    "label": "AMI ES2004a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "3bc84603dbd41cea652a4abd6f40ee431b19923ea5c5ba233c41b6029f36ecb3",
+    "duration_s": 55.0,
+    "recording_id": "ES2004a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004a/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.062,
+      "diarization_s": 1.59,
+      "transcription_s": 2.644,
+      "llm_and_checks_s": 2.639
+    },
+    "speaker_turns": [
+      {
+        "start": 15.387,
+        "end": 16.636,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 45.475,
+        "end": 54.976,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 46.58,
+        "end": 54.78,
+        "speaker": "Speaker 2",
+        "text": "Hello everybody, I'm Sarah, the project manager, and this is our first meeting."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "Hello everybody, I'm Sarah, the project manager, and this is our first meeting."
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2004a.wav",
+    "kind": "AMI",
+    "label": "AMI ES2004a · 00:35–01:30",
+    "sha256": "3bc84603dbd41cea652a4abd6f40ee431b19923ea5c5ba233c41b6029f36ecb3",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.062,
+      "diarization_s": 1.59,
+      "transcription_s": 2.644,
+      "llm_and_checks_s": 2.639
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 1,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 1,
+    "wer": {
+      "errors": 19,
+      "words": 32
+    },
+    "der": {
+      "miss": 708,
+      "false_alarm": 0,
+      "confusion": 0,
+      "reference_frames": 1246
+    }
+  },
+  "reference": {
+    "text": "God . Jesus , it's gonna fall off . Okay . Yep , yep . Okay . Okay Tu tu tu tu . Hello everybody Hi , good morning . Um . I'm Sarah , the Project Manager and this is our first meeting",
+    "turns": [
+      {
+        "speaker": "B",
+        "start": 9.479999999999997,
+        "end": 12.136000000000003
+      },
+      {
+        "speaker": "B",
+        "start": 45.272000000000006,
+        "end": 55.0
+      },
+      {
+        "speaker": "D",
+        "start": 7.017000000000003,
+        "end": 8.386000000000003
+      },
+      {
+        "speaker": "D",
+        "start": 14.613,
+        "end": 18.228
+      },
+      {
+        "speaker": "A",
+        "start": 28.063000000000002,
+        "end": 31.415999999999997
+      },
+      {
+        "speaker": "A",
+        "start": 36.087,
+        "end": 37.623999999999995
+      },
+      {
+        "speaker": "A",
+        "start": 45.443,
+        "end": 46.985
+      },
+      {
+        "speaker": "A",
+        "start": 48.2,
+        "end": 49.331999999999994
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2004a.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Hello everybody, I'm Sarah, the project manager, and this is our first meeting. [U1, 00:46]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:46 · Speaker 2 · Hello everybody, I'm Sarah, the project manager, and this is our first meeting.\n"
+}

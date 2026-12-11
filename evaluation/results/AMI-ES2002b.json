@@ -1,0 +1,158 @@
+{
+  "recording": {
+    "filename": "AMI-ES2002b.wav",
+    "label": "AMI ES2002b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "03fadb44d548d8eee83647ddbefa3095c75174c6fef6a993418edf455b987ffc",
+    "duration_s": 55.0,
+    "recording_id": "ES2002b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002b/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 2.649,
+      "transcription_s": 8.095,
+      "llm_and_checks_s": 5.979
+    },
+    "speaker_turns": [
+      {
+        "start": 0.031,
+        "end": 29.191,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 0.96,
+        "speaker": "Speaker 1",
+        "text": "to go, okay."
+      },
+      {
+        "id": 2,
+        "start": 2.6,
+        "end": 8.14,
+        "speaker": "Speaker 1",
+        "text": "So hopefully, if I've been working away, and I've put the minutes of the last meeting in the project folder."
+      },
+      {
+        "id": 3,
+        "start": 10.54,
+        "end": 15.64,
+        "speaker": "Speaker 1",
+        "text": "So I guess just to recap on what we did last time,"
+      },
+      {
+        "id": 4,
+        "start": 16.4,
+        "end": 16.4,
+        "speaker": "Speaker 1",
+        "text": "I"
+      },
+      {
+        "id": 5,
+        "start": 18.0,
+        "end": 29.22,
+        "speaker": "Speaker 1",
+        "text": "got to know each other a little bit and got familiar with all the equipment and started to discuss a bit about the project new cost-wise, how much money we had to spend."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 3,
+          "text": "So I guess just to recap on what we did last time,"
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        3
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          3
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2002b.wav",
+    "kind": "AMI",
+    "label": "AMI ES2002b · 00:35–01:30",
+    "sha256": "03fadb44d548d8eee83647ddbefa3095c75174c6fef6a993418edf455b987ffc",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 2.649,
+      "transcription_s": 8.095,
+      "llm_and_checks_s": 5.979
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 1,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 1,
+    "wer": {
+      "errors": 18,
+      "words": 83
+    },
+    "der": {
+      "miss": 128,
+      "false_alarm": 0,
+      "confusion": 0,
+      "reference_frames": 1586
+    }
+  },
+  "reference": {
+    "text": "to go ? Okay Okay . Um so hopefully . you've all been working away , and I've put the minutes of the last meeting in the project folder . Um so I guess just to to recap on uh what we did last time . Um kind of uh got to know each other a little bit and uh got familiar with all the equipment and started to discuss um a bit about the project , you know , cost-wise how much how much money we had to s",
+    "turns": [
+      {
+        "speaker": "B",
+        "start": 0,
+        "end": 29.211
+      },
+      {
+        "speaker": "D",
+        "start": 1.4309999999999974,
+        "end": 3.9309999999999974
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2002b.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- So I guess just to recap on what we did last time, [U3, 00:10]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · to go, okay.\n- U2 · 00:02 · Speaker 1 · So hopefully, if I've been working away, and I've put the minutes of the last meeting in the project folder.\n- U3 · 00:10 · Speaker 1 · So I guess just to recap on what we did last time,\n- U4 · 00:16 · Speaker 1 · I\n- U5 · 00:18 · Speaker 1 · got to know each other a little bit and got familiar with all the equipment and started to discuss a bit about the project new cost-wise, how much money we had to spend.\n"
+}

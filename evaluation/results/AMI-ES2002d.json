@@ -1,0 +1,423 @@
+{
+  "recording": {
+    "filename": "AMI-ES2002d.wav",
+    "label": "AMI ES2002d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "77456f749ff18e8052e7f59b8738d18fc54940e7d26b3e3e032007ecc7af31aa",
+    "duration_s": 55.0,
+    "recording_id": "ES2002d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002d/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.066,
+      "diarization_s": 3.823,
+      "transcription_s": 13.24,
+      "llm_and_checks_s": 15.66
+    },
+    "speaker_turns": [
+      {
+        "start": 0.031,
+        "end": 33.545,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 35.063,
+        "end": 35.502,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 35.823,
+        "end": 42.978,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 42.033,
+        "end": 42.455,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 42.978,
+        "end": 54.976,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 49.897,
+        "end": 50.42,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 14.66,
+        "speaker": "Speaker 1",
+        "text": "to recap, we said we were going to have a snowman-shaped remote control with no LCD display, no need for torque back, it was hopefully going to be kinetic power and battery with rubber buttons, maybe backlighting the buttons with some"
+      },
+      {
+        "id": 2,
+        "start": 14.66,
+        "end": 17.48,
+        "speaker": "Speaker 1",
+        "text": "internal LEDs to shine through the casing,"
+      },
+      {
+        "id": 3,
+        "start": 18.38,
+        "end": 19.5,
+        "speaker": "Speaker 1",
+        "text": "hopefully a jog dial,"
+      },
+      {
+        "id": 4,
+        "start": 20.28,
+        "end": 22.42,
+        "speaker": "Speaker 1",
+        "text": "incorporating the slogan somewhere as well."
+      },
+      {
+        "id": 5,
+        "start": 23.3,
+        "end": 23.96,
+        "speaker": "Speaker 1",
+        "text": "Anything I missed?"
+      },
+      {
+        "id": 6,
+        "start": 26.5,
+        "end": 26.9,
+        "speaker": "Speaker 1",
+        "text": "Okay."
+      },
+      {
+        "id": 7,
+        "start": 26.9,
+        "end": 27.3,
+        "speaker": "Speaker 1",
+        "text": "So,"
+      },
+      {
+        "id": 8,
+        "start": 28.22,
+        "end": 31.5,
+        "speaker": "Speaker 1",
+        "text": "if you want to present your prototype,"
+      },
+      {
+        "id": 9,
+        "start": 32.78,
+        "end": 33.3,
+        "speaker": "Speaker 1",
+        "text": "go ahead."
+      },
+      {
+        "id": 10,
+        "start": 35.92,
+        "end": 36.2,
+        "speaker": "Speaker 2",
+        "text": "This is it."
+      },
+      {
+        "id": 11,
+        "start": 37.08,
+        "end": 38.22,
+        "speaker": "Speaker 2",
+        "text": "Ninja Homo, made in Japan."
+      },
+      {
+        "id": 12,
+        "start": 40.32,
+        "end": 41.44,
+        "speaker": "Speaker 2",
+        "text": "There are a few things we've made."
+      },
+      {
+        "id": 13,
+        "start": 42.66,
+        "end": 42.96,
+        "speaker": "Speaker 2",
+        "text": "We're going to"
+      },
+      {
+        "id": 14,
+        "start": 42.96,
+        "end": 43.88,
+        "speaker": "Speaker 3",
+        "text": "look at the expense sheet."
+      },
+      {
+        "id": 15,
+        "start": 44.48,
+        "end": 49.66,
+        "speaker": "Speaker 3",
+        "text": "And it's going to be quite a lot expensive to have it open up and have lots of buttons and stuff inside."
+      },
+      {
+        "id": 16,
+        "start": 51.44,
+        "end": 53.0,
+        "speaker": "Speaker 3",
+        "text": "This is going to be an LCD screen."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "to recap, we said we were going to have a snowman-shaped remote control with no LCD display, no need for torque back, it was hopefully going to be kinetic power and battery with rubber buttons, maybe backlighting the buttons with some"
+        },
+        {
+          "evidence_id": 2,
+          "text": "internal LEDs to shine through the casing,"
+        },
+        {
+          "evidence_id": 3,
+          "text": "hopefully a jog dial,"
+        },
+        {
+          "evidence_id": 4,
+          "text": "incorporating the slogan somewhere as well."
+        },
+        {
+          "evidence_id": 5,
+          "text": "Anything I missed?"
+        },
+        {
+          "evidence_id": 6,
+          "text": "Okay."
+        },
+        {
+          "evidence_id": 7,
+          "text": "So,"
+        },
+        {
+          "evidence_id": 8,
+          "text": "if you want to present your prototype,"
+        },
+        {
+          "evidence_id": 9,
+          "text": "go ahead."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 10,
+          "text": "This is it."
+        },
+        {
+          "evidence_id": 11,
+          "text": "Ninja Homo, made in Japan."
+        },
+        {
+          "evidence_id": 12,
+          "text": "There are a few things we've made."
+        },
+        {
+          "evidence_id": 13,
+          "text": "We're going to"
+        },
+        {
+          "evidence_id": 14,
+          "text": "look at the expense sheet."
+        },
+        {
+          "evidence_id": 15,
+          "text": "And it's going to be quite a lot expensive to have it open up and have lots of buttons and stuff inside."
+        },
+        {
+          "evidence_id": 16,
+          "text": "This is going to be an LCD screen."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 10,
+          "text": "This is it."
+        },
+        {
+          "evidence_id": 11,
+          "text": "Ninja Homo, made in Japan."
+        },
+        {
+          "evidence_id": 12,
+          "text": "There are a few things we've made."
+        },
+        {
+          "evidence_id": 13,
+          "text": "We're going to"
+        },
+        {
+          "evidence_id": 14,
+          "text": "look at the expense sheet."
+        },
+        {
+          "evidence_id": 15,
+          "text": "And it's going to be quite a lot expensive to have it open up and have lots of buttons and stuff inside."
+        },
+        {
+          "evidence_id": 16,
+          "text": "This is going to be an LCD screen."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "discussion": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "discussion": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2002d.wav",
+    "kind": "AMI",
+    "label": "AMI ES2002d · 00:35–01:30",
+    "sha256": "77456f749ff18e8052e7f59b8738d18fc54940e7d26b3e3e032007ecc7af31aa",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.066,
+      "diarization_s": 3.823,
+      "transcription_s": 13.24,
+      "llm_and_checks_s": 15.66
+    },
+    "withheld": 0,
+    "speaker_count": 3,
+    "entries": {
+      "summary": 9,
+      "discussion": 7,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 7
+    },
+    "linked": 23,
+    "wer": {
+      "errors": 49,
+      "words": 152
+    },
+    "der": {
+      "miss": 176,
+      "false_alarm": 22,
+      "confusion": 264,
+      "reference_frames": 2856
+    }
+  },
+  "reference": {
+    "text": "to recap , we said we were gonna have a snowman shaped remote control with no L_C_D_ display , no need for talk-back , it was hopefully gonna be kinetic power and battery uh with rubber buttons , maybe backlighting the buttons with some internal L_E_D_s to shine through the casing , um hopefully a jog-dial , and incorporating the slogan somewhere as well . Anything I've missed No . ? Okay um so uh if you want to present your prototype go ahead . Uh-oh . This is it Ninja Homer , made in Japan . ? Um , there are a few changes we've made . Um Okay . , well look at the expense sheet , and uh Mm . it turned to be quite a lot expensive to have open up and have lots of buttons and stuff inside Mm-hmm , so . instead we've um this is gonna be an L_C_D_ screen , um just a a very very",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 35.11,
+        "end": 55.0
+      },
+      {
+        "speaker": "A",
+        "start": 24.259999999999998,
+        "end": 24.39
+      },
+      {
+        "speaker": "A",
+        "start": 36.75,
+        "end": 39.016000000000005
+      },
+      {
+        "speaker": "B",
+        "start": 0,
+        "end": 33.34
+      },
+      {
+        "speaker": "B",
+        "start": 41.93000000000001,
+        "end": 42.459999999999994
+      },
+      {
+        "speaker": "B",
+        "start": 44.56999999999999,
+        "end": 45.19
+      },
+      {
+        "speaker": "B",
+        "start": 49.93000000000001,
+        "end": 50.28
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2002d.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- to recap, we said we were going to have a snowman-shaped remote control with no LCD display, no need for torque back, it was hopefully going to be kinetic power and battery with rubber buttons, maybe backlighting the buttons with some [U1, 00:00]\n- internal LEDs to shine through the casing, [U2, 00:14]\n- hopefully a jog dial, [U3, 00:18]\n- incorporating the slogan somewhere as well. [U4, 00:20]\n- Anything I missed? [U5, 00:23]\n- Okay. [U6, 00:26]\n- So, [U7, 00:26]\n- if you want to present your prototype, [U8, 00:28]\n- go ahead. [U9, 00:32]\n\n## Discussion\n\n- This is it. [U10, 00:35]\n- Ninja Homo, made in Japan. [U11, 00:37]\n- There are a few things we've made. [U12, 00:40]\n- We're going to [U13, 00:42]\n- look at the expense sheet. [U14, 00:42]\n- And it's going to be quite a lot expensive to have it open up and have lots of buttons and stuff inside. [U15, 00:44]\n- This is going to be an LCD screen. [U16, 00:51]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- This is it. [U10, 00:35]\n- Ninja Homo, made in Japan. [U11, 00:37]\n- There are a few things we've made. [U12, 00:40]\n- We're going to [U13, 00:42]\n- look at the expense sheet. [U14, 00:42]\n- And it's going to be quite a lot expensive to have it open up and have lots of buttons and stuff inside. [U15, 00:44]\n- This is going to be an LCD screen. [U16, 00:51]\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · to recap, we said we were going to have a snowman-shaped remote control with no LCD display, no need for torque back, it was hopefully going to be kinetic power and battery with rubber buttons, maybe backlighting the buttons with some\n- U2 · 00:14 · Speaker 1 · internal LEDs to shine through the casing,\n- U3 · 00:18 · Speaker 1 · hopefully a jog dial,\n- U4 · 00:20 · Speaker 1 · incorporating the slogan somewhere as well.\n- U5 · 00:23 · Speaker 1 · Anything I missed?\n- U6 · 00:26 · Speaker 1 · Okay.\n- U7 · 00:26 · Speaker 1 · So,\n- U8 · 00:28 · Speaker 1 · if you want to present your prototype,\n- U9 · 00:32 · Speaker 1 · go ahead.\n- U10 · 00:35 · Speaker 2 · This is it.\n- U11 · 00:37 · Speaker 2 · Ninja Homo, made in Japan.\n- U12 · 00:40 · Speaker 2 · There are a few things we've made.\n- U13 · 00:42 · Speaker 2 · We're going to\n- U14 · 00:42 · Speaker 3 · look at the expense sheet.\n- U15 · 00:44 · Speaker 3 · And it's going to be quite a lot expensive to have it open up and have lots of buttons and stuff inside.\n- U16 · 00:51 · Speaker 3 · This is going to be an LCD screen.\n"
+}

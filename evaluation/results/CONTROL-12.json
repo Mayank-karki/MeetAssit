@@ -1,0 +1,301 @@
+{
+  "recording": {
+    "filename": "CONTROL-12.wav",
+    "label": "Release planning · Open proposals",
+    "kind": "Controlled",
+    "sha256": "2d5f989f65916119681009d60383976ec51666c2189b1e09d4a2800300148503",
+    "duration_s": 16.560625,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.5046875,
+        "speaker": 0,
+        "text": "We could consider a public beta.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.2046875,
+        "end": 11.902375,
+        "speaker": 1,
+        "text": "Should we ask someone to write the release notes?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 12.602375,
+        "end": 15.860625,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 16.561,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.707,
+      "transcription_s": 4.288,
+      "llm_and_checks_s": 5.19
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.17,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.878,
+        "end": 5.853,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.595,
+        "end": 8.468,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.177,
+        "end": 11.827,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 12.569,
+        "end": 15.809,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.34,
+        "end": 2.92,
+        "speaker": null,
+        "text": "We are meeting to review the software release."
+      },
+      {
+        "id": 2,
+        "start": 3.98,
+        "end": 5.6,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the installer."
+      },
+      {
+        "id": 3,
+        "start": 6.58,
+        "end": 8.24,
+        "speaker": "Speaker 1",
+        "text": "We could consider a public beta."
+      },
+      {
+        "id": 4,
+        "start": 9.32,
+        "end": 11.56,
+        "speaker": "Speaker 2",
+        "text": "Should we ask someone to write the release notes?"
+      },
+      {
+        "id": 5,
+        "start": 12.46,
+        "end": 15.52,
+        "speaker": "Speaker 1",
+        "text": "No decision was made and we have not assigned any tasks."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the software release."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the installer."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to write the release notes?"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 3,
+          "text": "We could consider a public beta."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [
+        2,
+        4
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        3
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [
+          2,
+          4
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          3
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-12.wav",
+    "kind": "Controlled",
+    "label": "Release planning · Open proposals",
+    "sha256": "2d5f989f65916119681009d60383976ec51666c2189b1e09d4a2800300148503",
+    "duration_s": 16.561,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.707,
+      "transcription_s": 4.288,
+      "llm_and_checks_s": 5.19
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 1,
+      "discussion": 2,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 4,
+    "wer": {
+      "errors": 0,
+      "words": 41
+    },
+    "der": {
+      "miss": 14,
+      "false_alarm": 6,
+      "confusion": 0,
+      "reference_frames": 618
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        2
+      ],
+      "summary": [
+        0
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      },
+      "summary": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "fields": []
+  },
+  "reference": {
+    "text": "We are meeting to review the software release. The main issue today is the installer. We could consider a public beta. Should we ask someone to write the release notes? No decision was made and we have not assigned any tasks.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.5046875,
+        "speaker": 0,
+        "text": "We could consider a public beta.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.2046875,
+        "end": 11.902375,
+        "speaker": 1,
+        "text": "Should we ask someone to write the release notes?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 12.602375,
+        "end": 15.860625,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-12.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the software release. [U1, 00:00]\n\n## Discussion\n\n- The main issue today is the installer. [U2, 00:03]\n- Should we ask someone to write the release notes? [U4, 00:09]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- We could consider a public beta. [U3, 00:06]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the software release.\n- U2 · 00:03 · Speaker 2 · The main issue today is the installer.\n- U3 · 00:06 · Speaker 1 · We could consider a public beta.\n- U4 · 00:09 · Speaker 2 · Should we ask someone to write the release notes?\n- U5 · 00:12 · Speaker 1 · No decision was made and we have not assigned any tasks.\n"
+}

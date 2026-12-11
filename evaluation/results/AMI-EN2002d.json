@@ -1,0 +1,460 @@
+{
+  "recording": {
+    "filename": "AMI-EN2002d.wav",
+    "label": "AMI EN2002d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "32a1488ef69659aaa35f547facea17091aa68205cd42558f8e7ffac0939a24c7",
+    "duration_s": 55.0,
+    "recording_id": "EN2002d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002d/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.063,
+      "diarization_s": 2.255,
+      "transcription_s": 8.623,
+      "llm_and_checks_s": 9.878
+    },
+    "speaker_turns": [
+      {
+        "start": 0.031,
+        "end": 0.47,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 6.275,
+        "end": 7.118,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 7.118,
+        "end": 12.552,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 7.658,
+        "end": 9.633,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 14.29,
+        "end": 18.29,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 14.965,
+        "end": 18.678,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 30.862,
+        "end": 46.403,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 34.152,
+        "end": 35.03,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 35.317,
+        "end": 35.975,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 35.975,
+        "end": 40.025,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 40.025,
+        "end": 40.885,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 49.238,
+        "end": 51.28,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 50.993,
+        "end": 51.466,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.0,
+        "end": 0.46,
+        "speaker": "Speaker 1",
+        "text": "Like this?"
+      },
+      {
+        "id": 2,
+        "start": 6.31,
+        "end": 7.27,
+        "speaker": "Speaker 1",
+        "text": "Look at my..."
+      },
+      {
+        "id": 3,
+        "start": 8.51,
+        "end": 9.29,
+        "speaker": null,
+        "text": "It's stuck."
+      },
+      {
+        "id": 4,
+        "start": 10.31,
+        "end": 10.73,
+        "speaker": "Speaker 2",
+        "text": "Yeah."
+      },
+      {
+        "id": 5,
+        "start": 14.76,
+        "end": 16.64,
+        "speaker": "Speaker 3",
+        "text": "Ah, that sabotage now."
+      },
+      {
+        "id": 6,
+        "start": 30.55,
+        "end": 31.11,
+        "speaker": "Speaker 3",
+        "text": "Okay."
+      },
+      {
+        "id": 7,
+        "start": 32.23,
+        "end": 34.07,
+        "speaker": "Speaker 3",
+        "text": "Keep an eye if I'm dropping this."
+      },
+      {
+        "id": 8,
+        "start": 34.23,
+        "end": 35.51,
+        "speaker": null,
+        "text": "It seems to seem..."
+      },
+      {
+        "id": 9,
+        "start": 35.51,
+        "end": 37.85,
+        "speaker": null,
+        "text": "Oh, as I said, it doesn't seem very..."
+      },
+      {
+        "id": 10,
+        "start": 37.85,
+        "end": 39.39,
+        "speaker": null,
+        "text": "Yeah, mine doesn't stick today either."
+      },
+      {
+        "id": 11,
+        "start": 40.07,
+        "end": 40.67,
+        "speaker": null,
+        "text": "It seems slippery."
+      },
+      {
+        "id": 12,
+        "start": 40.89,
+        "end": 41.21,
+        "speaker": "Speaker 3",
+        "text": "Perhaps."
+      },
+      {
+        "id": 13,
+        "start": 41.81,
+        "end": 45.57,
+        "speaker": "Speaker 3",
+        "text": "Maybe if I set it here on this..."
+      },
+      {
+        "id": 14,
+        "start": 49.22,
+        "end": 49.66,
+        "speaker": "Speaker 3",
+        "text": "Are they on?"
+      },
+      {
+        "id": 15,
+        "start": 50.9,
+        "end": 51.28,
+        "speaker": "Speaker 3",
+        "text": "Yeah."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "Like this?"
+        },
+        {
+          "evidence_id": 4,
+          "text": "Yeah."
+        },
+        {
+          "evidence_id": 5,
+          "text": "Ah, that sabotage now."
+        },
+        {
+          "evidence_id": 6,
+          "text": "Okay."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "Look at my..."
+        },
+        {
+          "evidence_id": 3,
+          "text": "It's stuck."
+        },
+        {
+          "evidence_id": 7,
+          "text": "Keep an eye if I'm dropping this."
+        },
+        {
+          "evidence_id": 8,
+          "text": "It seems to seem..."
+        },
+        {
+          "evidence_id": 9,
+          "text": "Oh, as I said, it doesn't seem very..."
+        },
+        {
+          "evidence_id": 10,
+          "text": "Yeah, mine doesn't stick today either."
+        },
+        {
+          "evidence_id": 11,
+          "text": "It seems slippery."
+        },
+        {
+          "evidence_id": 12,
+          "text": "Perhaps."
+        },
+        {
+          "evidence_id": 13,
+          "text": "Maybe if I set it here on this..."
+        },
+        {
+          "evidence_id": 14,
+          "text": "Are they on?"
+        },
+        {
+          "evidence_id": 15,
+          "text": "Yeah."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "discussion": [
+        2,
+        3,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          4,
+          5,
+          6
+        ],
+        "discussion": [
+          2,
+          3,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-EN2002d.wav",
+    "kind": "AMI",
+    "label": "AMI EN2002d · 00:35–01:30",
+    "sha256": "32a1488ef69659aaa35f547facea17091aa68205cd42558f8e7ffac0939a24c7",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.063,
+      "diarization_s": 2.255,
+      "transcription_s": 8.623,
+      "llm_and_checks_s": 9.878
+    },
+    "withheld": 0,
+    "speaker_count": 3,
+    "entries": {
+      "summary": 4,
+      "discussion": 11,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 15,
+    "wer": {
+      "errors": 33,
+      "words": 74
+    },
+    "der": {
+      "miss": 766,
+      "false_alarm": 64,
+      "confusion": 490,
+      "reference_frames": 2747
+    }
+  },
+  "reference": {
+    "text": "Like this ? Where did my oh wanna , it's go today . it's stuck here . Ooh I sabotaged Yeah . . it . Okay . Keep an eye if I'm dropping this 'cause just seem Ooh ah , there you go , as I said , it doesn't seem very s Yeah . Doesn't , mine wanna doesn't stay stick today . either . Yeah , seems slippery Perhaps . sweater , or maybe if I set it here on the this brand thing . Are they on , yeah . On Yeah . .",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 7.015000000000001,
+        "end": 8.503
+      },
+      {
+        "speaker": "D",
+        "start": 14.006,
+        "end": 17.393
+      },
+      {
+        "speaker": "D",
+        "start": 34.024,
+        "end": 34.631
+      },
+      {
+        "speaker": "D",
+        "start": 36.528999999999996,
+        "end": 37.294
+      },
+      {
+        "speaker": "D",
+        "start": 39.712999999999994,
+        "end": 40.903999999999996
+      },
+      {
+        "speaker": "D",
+        "start": 46.068,
+        "end": 46.32899999999999
+      },
+      {
+        "speaker": "D",
+        "start": 52.441,
+        "end": 53.708
+      },
+      {
+        "speaker": "C",
+        "start": 7.2719999999999985,
+        "end": 9.003999999999998
+      },
+      {
+        "speaker": "C",
+        "start": 15.000999999999998,
+        "end": 17.735999999999997
+      },
+      {
+        "speaker": "C",
+        "start": 35.464,
+        "end": 39.149
+      },
+      {
+        "speaker": "C",
+        "start": 50.983999999999995,
+        "end": 51.541
+      },
+      {
+        "speaker": "B",
+        "start": 0,
+        "end": 0.5300000000000011
+      },
+      {
+        "speaker": "B",
+        "start": 14.963999999999999,
+        "end": 18.93
+      },
+      {
+        "speaker": "B",
+        "start": 35.983999999999995,
+        "end": 36.730000000000004
+      },
+      {
+        "speaker": "B",
+        "start": 37.855000000000004,
+        "end": 39.626000000000005
+      },
+      {
+        "speaker": "A",
+        "start": 6.2479999999999976,
+        "end": 12.616
+      },
+      {
+        "speaker": "A",
+        "start": 16.409,
+        "end": 18.313000000000002
+      },
+      {
+        "speaker": "A",
+        "start": 30.855000000000004,
+        "end": 51.516999999999996
+      },
+      {
+        "speaker": "A",
+        "start": 53.724999999999994,
+        "end": 55.0
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-EN2002d.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Like this? [U1, 00:00]\n- Yeah. [U4, 00:10]\n- Ah, that sabotage now. [U5, 00:14]\n- Okay. [U6, 00:30]\n\n## Discussion\n\n- Look at my... [U2, 00:06]\n- It's stuck. [U3, 00:08]\n- Keep an eye if I'm dropping this. [U7, 00:32]\n- It seems to seem... [U8, 00:34]\n- Oh, as I said, it doesn't seem very... [U9, 00:35]\n- Yeah, mine doesn't stick today either. [U10, 00:37]\n- It seems slippery. [U11, 00:40]\n- Perhaps. [U12, 00:40]\n- Maybe if I set it here on this... [U13, 00:41]\n- Are they on? [U14, 00:49]\n- Yeah. [U15, 00:50]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · Like this?\n- U2 · 00:06 · Speaker 1 · Look at my...\n- U3 · 00:08 · Unclear speaker · It's stuck.\n- U4 · 00:10 · Speaker 2 · Yeah.\n- U5 · 00:14 · Speaker 3 · Ah, that sabotage now.\n- U6 · 00:30 · Speaker 3 · Okay.\n- U7 · 00:32 · Speaker 3 · Keep an eye if I'm dropping this.\n- U8 · 00:34 · Unclear speaker · It seems to seem...\n- U9 · 00:35 · Unclear speaker · Oh, as I said, it doesn't seem very...\n- U10 · 00:37 · Unclear speaker · Yeah, mine doesn't stick today either.\n- U11 · 00:40 · Unclear speaker · It seems slippery.\n- U12 · 00:40 · Speaker 3 · Perhaps.\n- U13 · 00:41 · Speaker 3 · Maybe if I set it here on this...\n- U14 · 00:49 · Speaker 3 · Are they on?\n- U15 · 00:50 · Speaker 3 · Yeah.\n"
+}

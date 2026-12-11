@@ -1,0 +1,279 @@
+{
+  "recording": {
+    "filename": "AMI-EN2002c.wav",
+    "label": "AMI EN2002c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "0866281dc43fbb7cd926fd97ad20aff1080a8256407e1ce90748eb4517729df9",
+    "duration_s": 55.0,
+    "recording_id": "EN2002c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002c/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 2.144,
+      "transcription_s": 2.734,
+      "llm_and_checks_s": 6.822
+    },
+    "speaker_turns": [
+      {
+        "start": 2.798,
+        "end": 3.203,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 11.422,
+        "end": 15.134,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 14.982,
+        "end": 15.657,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 18.273,
+        "end": 21.04,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 19.943,
+        "end": 24.432,
+        "speaker": "Speaker 4"
+      },
+      {
+        "start": 26.305,
+        "end": 30.17,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 32.06,
+        "end": 33.207,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 32.093,
+        "end": 32.549,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 32.549,
+        "end": 32.92,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 41.172,
+        "end": 41.51,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 2.38,
+        "end": 2.98,
+        "speaker": null,
+        "text": "okay"
+      },
+      {
+        "id": 2,
+        "start": 10.86,
+        "end": 16.6,
+        "speaker": null,
+        "text": "all right to journal take a look at comments did"
+      },
+      {
+        "id": 3,
+        "start": 18.39,
+        "end": 20.27,
+        "speaker": "Speaker 3",
+        "text": "we get 7 out of 10 for the other one yeah"
+      },
+      {
+        "id": 4,
+        "start": 20.27,
+        "end": 25.65,
+        "speaker": "Speaker 4",
+        "text": "oh okay"
+      },
+      {
+        "id": 5,
+        "start": 26.99,
+        "end": 28.41,
+        "speaker": "Speaker 1",
+        "text": "okay"
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 3,
+          "text": "we get 7 out of 10 for the other one yeah"
+        },
+        {
+          "evidence_id": 4,
+          "text": "oh okay"
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        3,
+        4
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          3,
+          4
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-EN2002c.wav",
+    "kind": "AMI",
+    "label": "AMI EN2002c · 00:35–01:30",
+    "sha256": "0866281dc43fbb7cd926fd97ad20aff1080a8256407e1ce90748eb4517729df9",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 2.144,
+      "transcription_s": 2.734,
+      "llm_and_checks_s": 6.822
+    },
+    "withheld": 0,
+    "speaker_count": 4,
+    "entries": {
+      "summary": 2,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 2,
+    "wer": {
+      "errors": 22,
+      "words": 41
+    },
+    "der": {
+      "miss": 477,
+      "false_alarm": 9,
+      "confusion": 290,
+      "reference_frames": 1379
+    }
+  },
+  "reference": {
+    "text": "Okay . Right . Hmm . Did you wanna take a look at comments . There's more uh Did we get seven out of ten for the other one Yep Yeah . ? . It's going uh . Oh ? Okay . Okay Excellent . . Sure Okay . Okay , right . , see ya . Okay .",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 14.920000000000002,
+        "end": 15.819000000000003
+      },
+      {
+        "speaker": "A",
+        "start": 18.232,
+        "end": 21.634
+      },
+      {
+        "speaker": "A",
+        "start": 23.735999999999997,
+        "end": 24.68
+      },
+      {
+        "speaker": "A",
+        "start": 28.862000000000002,
+        "end": 29.793000000000006
+      },
+      {
+        "speaker": "A",
+        "start": 32.534000000000006,
+        "end": 33.007999999999996
+      },
+      {
+        "speaker": "C",
+        "start": 12.008000000000003,
+        "end": 16.607999999999997
+      },
+      {
+        "speaker": "C",
+        "start": 20.584000000000003,
+        "end": 21.357
+      },
+      {
+        "speaker": "C",
+        "start": 26.247999999999998,
+        "end": 27.145000000000003
+      },
+      {
+        "speaker": "C",
+        "start": 28.552,
+        "end": 30.507999999999996
+      },
+      {
+        "speaker": "C",
+        "start": 32.087999999999994,
+        "end": 33.343999999999994
+      },
+      {
+        "speaker": "C",
+        "start": 41.111999999999995,
+        "end": 41.544
+      },
+      {
+        "speaker": "B",
+        "start": 2.216000000000001,
+        "end": 3.735999999999997
+      },
+      {
+        "speaker": "B",
+        "start": 11.357999999999997,
+        "end": 11.814999999999998
+      },
+      {
+        "speaker": "B",
+        "start": 19.83,
+        "end": 24.445
+      },
+      {
+        "speaker": "B",
+        "start": 27.031999999999996,
+        "end": 30.744
+      },
+      {
+        "speaker": "B",
+        "start": 32.040000000000006,
+        "end": 32.778999999999996
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-EN2002c.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- we get 7 out of 10 for the other one yeah [U3, 00:18]\n- oh okay [U4, 00:20]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:02 · Unclear speaker · okay\n- U2 · 00:10 · Unclear speaker · all right to journal take a look at comments did\n- U3 · 00:18 · Speaker 3 · we get 7 out of 10 for the other one yeah\n- U4 · 00:20 · Speaker 4 · oh okay\n- U5 · 00:26 · Speaker 1 · okay\n"
+}

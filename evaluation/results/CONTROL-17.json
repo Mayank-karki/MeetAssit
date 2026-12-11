@@ -1,0 +1,301 @@
+{
+  "recording": {
+    "filename": "CONTROL-17.wav",
+    "label": "Fieldwork briefing · Open proposals",
+    "kind": "Controlled",
+    "sha256": "3318d0c926e1a86cb5dd9878b4c3edd9d8b09d6baaffe49160a01825c29484c9",
+    "duration_s": 17.5206875,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.558875,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.258875,
+        "end": 6.1485625,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8485625,
+        "end": 8.9496875,
+        "speaker": 0,
+        "text": "We could consider the west entrance.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.6496875,
+        "end": 12.3119375,
+        "speaker": 1,
+        "text": "Should we ask someone to print the consent forms?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.0119375,
+        "end": 16.8206875,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.521,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.87,
+      "transcription_s": 4.367,
+      "llm_and_checks_s": 5.527
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.457,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.199,
+        "end": 6.14,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 6.832,
+        "end": 8.975,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.599,
+        "end": 12.383,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.907,
+        "end": 16.973,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 3.36,
+        "speaker": null,
+        "text": "We are meeting to review the survey fieldwork."
+      },
+      {
+        "id": 2,
+        "start": 4.28,
+        "end": 5.98,
+        "speaker": "Speaker 1",
+        "text": "The main issue today is the route map."
+      },
+      {
+        "id": 3,
+        "start": 6.86,
+        "end": 8.66,
+        "speaker": "Speaker 1",
+        "text": "We could consider the west entrance."
+      },
+      {
+        "id": 4,
+        "start": 9.74,
+        "end": 12.0,
+        "speaker": "Speaker 1",
+        "text": "Should we ask someone to print the consent forms?"
+      },
+      {
+        "id": 5,
+        "start": 12.86,
+        "end": 16.46,
+        "speaker": "Speaker 1",
+        "text": "No decision was made and we have not assigned any tasks."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the survey fieldwork."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the route map."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We could consider the west entrance."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to print the consent forms?"
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [
+        2,
+        3
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        4
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [
+          2,
+          3
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          4
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-17.wav",
+    "kind": "Controlled",
+    "label": "Fieldwork briefing · Open proposals",
+    "sha256": "3318d0c926e1a86cb5dd9878b4c3edd9d8b09d6baaffe49160a01825c29484c9",
+    "duration_s": 17.521,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.87,
+      "transcription_s": 4.367,
+      "llm_and_checks_s": 5.527
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 1,
+      "discussion": 2,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 4,
+    "wer": {
+      "errors": 0,
+      "words": 42
+    },
+    "der": {
+      "miss": 5,
+      "false_alarm": 25,
+      "confusion": 228,
+      "reference_frames": 666
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        3
+      ],
+      "summary": [
+        0
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      },
+      "summary": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "fields": []
+  },
+  "reference": {
+    "text": "We are meeting to review the survey fieldwork. The main issue today is the route map. We could consider the west entrance. Should we ask someone to print the consent forms? No decision was made and we have not assigned any tasks.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.558875,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.258875,
+        "end": 6.1485625,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8485625,
+        "end": 8.9496875,
+        "speaker": 0,
+        "text": "We could consider the west entrance.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.6496875,
+        "end": 12.3119375,
+        "speaker": 1,
+        "text": "Should we ask someone to print the consent forms?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.0119375,
+        "end": 16.8206875,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-17.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the survey fieldwork. [U1, 00:00]\n\n## Discussion\n\n- The main issue today is the route map. [U2, 00:04]\n- We could consider the west entrance. [U3, 00:06]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- Should we ask someone to print the consent forms? [U4, 00:09]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the survey fieldwork.\n- U2 · 00:04 · Speaker 1 · The main issue today is the route map.\n- U3 · 00:06 · Speaker 1 · We could consider the west entrance.\n- U4 · 00:09 · Speaker 1 · Should we ask someone to print the consent forms?\n- U5 · 00:12 · Speaker 1 · No decision was made and we have not assigned any tasks.\n"
+}

@@ -1,0 +1,1770 @@
+[
+  {
+    "filename": "CONTROL-01.wav",
+    "label": "Design review · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "38fb81eccf58989c1a0491f7e49310eb02212af8330132454e19dea1ef7a03dd",
+    "duration_s": 16.080625,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.6343125,
+        "speaker": 0,
+        "text": "We have decided to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.3343125,
+        "end": 12.9979375,
+        "speaker": 1,
+        "text": "I will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Friday"
+      },
+      {
+        "start": 13.6979375,
+        "end": 15.380625,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-02.wav",
+    "label": "Design review · Open proposals",
+    "kind": "Controlled",
+    "sha256": "39e36ceb5308ae6f669ca73a730fa5851b951795e2c079d5d683bcd0b6351059",
+    "duration_s": 17.810125,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.5215625,
+        "speaker": 0,
+        "text": "We could consider the high contrast option.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 10.2215625,
+        "end": 13.19975,
+        "speaker": 1,
+        "text": "Should we ask someone to prepare the screen mockups?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.89975,
+        "end": 17.110125,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-03.wav",
+    "label": "Design review · Named assignment",
+    "kind": "Controlled",
+    "sha256": "b8349f14f240cbab04c8f52758a3ebd7c7bae7f435c999d33242d6c1a3b96878",
+    "duration_s": 16.9984375,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.9766875,
+        "speaker": 0,
+        "text": "Our final decision is to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.6766875,
+        "end": 13.4235,
+        "speaker": 0,
+        "text": "Maya will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Friday"
+      },
+      {
+        "start": 14.1235,
+        "end": 16.2984375,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-04.wav",
+    "label": "Design review · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "9287a39848350258c1463ead9a651a60e253b2325e5b26f39d14d3f65842fe7c",
+    "duration_s": 17.9064375,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.55175,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.25175,
+        "end": 9.8075,
+        "speaker": 0,
+        "text": "We approved the high contrast option yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 10.5075,
+        "end": 14.4778125,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 15.1778125,
+        "end": 17.2064375,
+        "speaker": 1,
+        "text": "I will prepare the screen mockups.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-05.wav",
+    "label": "Design review · Shared task",
+    "kind": "Controlled",
+    "sha256": "5910ef944ab600fc877409b881f0fa30ef897f23f8ff6cec83cdf99a720eccaf",
+    "duration_s": 16.9055,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.55175,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.25175,
+        "end": 9.0260625,
+        "speaker": 1,
+        "text": "We approved the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.7260625,
+        "end": 12.4970625,
+        "speaker": 0,
+        "text": "The team will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "due": "Friday"
+      },
+      {
+        "start": 13.1970625,
+        "end": 16.2055,
+        "speaker": 1,
+        "text": "We might look at the high contrast option next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-06.wav",
+    "label": "Lab planning · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "63f83e1f2b657d463e70a5905ca9898e04680511659e5376899de9cf7f2ba633",
+    "duration_s": 16.1793125,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0276875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7276875,
+        "end": 9.44625,
+        "speaker": 0,
+        "text": "We have decided to use the morning lab slot.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.14625,
+        "end": 12.9626875,
+        "speaker": 1,
+        "text": "I will update the equipment list by Tuesday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Tuesday"
+      },
+      {
+        "start": 13.6626875,
+        "end": 15.4793125,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-07.wav",
+    "label": "Lab planning · Open proposals",
+    "kind": "Controlled",
+    "sha256": "41f07b5ab1957864a3779bf2d297ada71380ae8e8bc8854f75c67a8a57e713d1",
+    "duration_s": 17.6425625,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 8.97225,
+        "speaker": 0,
+        "text": "We could consider a second lab slot.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.67225,
+        "end": 12.7111875,
+        "speaker": 1,
+        "text": "Should we ask someone to update the equipment list?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.4111875,
+        "end": 16.9425625,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-08.wav",
+    "label": "Lab planning · Named assignment",
+    "kind": "Controlled",
+    "sha256": "bc73817f93fc5a304b35b675f22fdc96ec213304f06f99bb8716bd1f9347b6e5",
+    "duration_s": 17.444125,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 9.8840625,
+        "speaker": 0,
+        "text": "Our final decision is to use the morning lab slot.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.5840625,
+        "end": 13.5606875,
+        "speaker": 0,
+        "text": "Maya will update the equipment list by Tuesday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Tuesday"
+      },
+      {
+        "start": 14.2606875,
+        "end": 16.744125,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-09.wav",
+    "label": "Lab planning · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "71ac743f9523c0b5e188b786d60873fa2b2ef9acdd29e0bdc35a85d6252b1e1d",
+    "duration_s": 18.1074375,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 9.3675,
+        "speaker": 0,
+        "text": "We approved a second lab slot yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 10.0675,
+        "end": 14.64325,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the morning lab slot.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 15.34325,
+        "end": 17.4074375,
+        "speaker": 1,
+        "text": "I will update the equipment list.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-10.wav",
+    "label": "Lab planning · Shared task",
+    "kind": "Controlled",
+    "sha256": "761015ad060ccb3e13373cb63313b0af1140f40f4d4392c4b1ed40c39bd8f828",
+    "duration_s": 17.0069375,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 8.829,
+        "speaker": 1,
+        "text": "We approved the morning lab slot.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.529,
+        "end": 12.5331875,
+        "speaker": 0,
+        "text": "The team will update the equipment list by Tuesday.",
+        "salient": true,
+        "action": true,
+        "due": "Tuesday"
+      },
+      {
+        "start": 13.2331875,
+        "end": 16.3069375,
+        "speaker": 1,
+        "text": "We might look at a second lab slot next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-11.wav",
+    "label": "Release planning · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "f8b98c9bb62d070fdddb027f032633116d39bbc0c82ba6a914fd8cfc916e3a34",
+    "duration_s": 15.096875,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.914125,
+        "speaker": 0,
+        "text": "We have decided to use a staged rollout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.614125,
+        "end": 11.8723125,
+        "speaker": 1,
+        "text": "I will write the release notes by Wednesday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Wednesday"
+      },
+      {
+        "start": 12.5723125,
+        "end": 14.396875,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-12.wav",
+    "label": "Release planning · Open proposals",
+    "kind": "Controlled",
+    "sha256": "2d5f989f65916119681009d60383976ec51666c2189b1e09d4a2800300148503",
+    "duration_s": 16.560625,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.5046875,
+        "speaker": 0,
+        "text": "We could consider a public beta.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.2046875,
+        "end": 11.902375,
+        "speaker": 1,
+        "text": "Should we ask someone to write the release notes?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 12.602375,
+        "end": 15.860625,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-13.wav",
+    "label": "Release planning · Named assignment",
+    "kind": "Controlled",
+    "sha256": "fd48765d34cef7ebf41cd5e0867efd1d51c9ad1ed4250ba73ae494045628118c",
+    "duration_s": 15.958625,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 9.2621875,
+        "speaker": 0,
+        "text": "Our final decision is to use a staged rollout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.9621875,
+        "end": 12.4361875,
+        "speaker": 0,
+        "text": "Maya will write the release notes by Wednesday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Wednesday"
+      },
+      {
+        "start": 13.1361875,
+        "end": 15.258625,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-14.wav",
+    "label": "Release planning · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "985847441197b61608fe32aa98de34d7e97ddba1c7cce9b7bfc693fcd6bd5ae8",
+    "duration_s": 16.5186875,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.7963125,
+        "speaker": 0,
+        "text": "We approved a public beta yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 9.4963125,
+        "end": 13.358875,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use a staged rollout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 14.058875,
+        "end": 15.8186875,
+        "speaker": 1,
+        "text": "I will write the release notes.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-15.wav",
+    "label": "Release planning · Shared task",
+    "kind": "Controlled",
+    "sha256": "424fd5c70a00d58cd65ae676786d4c01f34c2fd577bdbe311eead90c45eb0189",
+    "duration_s": 15.2900625,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.328875,
+        "speaker": 1,
+        "text": "We approved a staged rollout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.028875,
+        "end": 11.5798125,
+        "speaker": 0,
+        "text": "The team will write the release notes by Wednesday.",
+        "salient": true,
+        "action": true,
+        "due": "Wednesday"
+      },
+      {
+        "start": 12.2798125,
+        "end": 14.5900625,
+        "speaker": 1,
+        "text": "We might look at a public beta next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-16.wav",
+    "label": "Fieldwork briefing · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "27417d72bd7e6620f6584a65cbdcd35478f54ab571505dc951d6089516725e60",
+    "duration_s": 15.9358125,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 9.5105,
+        "speaker": 0,
+        "text": "We have decided to use the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.2105,
+        "end": 12.57575,
+        "speaker": 1,
+        "text": "I will print the consent forms by Thursday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Thursday"
+      },
+      {
+        "start": 13.27575,
+        "end": 15.2358125,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-17.wav",
+    "label": "Fieldwork briefing · Open proposals",
+    "kind": "Controlled",
+    "sha256": "3318d0c926e1a86cb5dd9878b4c3edd9d8b09d6baaffe49160a01825c29484c9",
+    "duration_s": 17.5206875,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.558875,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.258875,
+        "end": 6.1485625,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8485625,
+        "end": 8.9496875,
+        "speaker": 0,
+        "text": "We could consider the west entrance.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.6496875,
+        "end": 12.3119375,
+        "speaker": 1,
+        "text": "Should we ask someone to print the consent forms?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.0119375,
+        "end": 16.8206875,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-18.wav",
+    "label": "Fieldwork briefing · Named assignment",
+    "kind": "Controlled",
+    "sha256": "9f52ff8ba63ba06c15e3235e8b4a2f27a472c3fd7a03fc9a1d3a1defa9ec719d",
+    "duration_s": 16.9156875,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.558875,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.258875,
+        "end": 6.1485625,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8485625,
+        "end": 9.938,
+        "speaker": 0,
+        "text": "Our final decision is to use the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.638,
+        "end": 13.5654375,
+        "speaker": 0,
+        "text": "Maya will print the consent forms by Thursday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Thursday"
+      },
+      {
+        "start": 14.2654375,
+        "end": 16.2156875,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-19.wav",
+    "label": "Fieldwork briefing · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "0ddf7b3bb1a33b5b5792e111a72f7e3a80f180808b86df06bf872acc0e7a9066",
+    "duration_s": 16.868,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 9.164625,
+        "speaker": 0,
+        "text": "We approved the west entrance yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 9.864625,
+        "end": 13.7136875,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 14.4136875,
+        "end": 16.168,
+        "speaker": 1,
+        "text": "I will print the consent forms.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-20.wav",
+    "label": "Fieldwork briefing · Shared task",
+    "kind": "Controlled",
+    "sha256": "d59326f82a60f1eeab647e3a2c985b210a0354cd1c2fe8886b5b9bc1a57ca977",
+    "duration_s": 15.9791875,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 8.502125,
+        "speaker": 1,
+        "text": "We approved the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.202125,
+        "end": 12.16725,
+        "speaker": 0,
+        "text": "The team will print the consent forms by Thursday.",
+        "salient": true,
+        "action": true,
+        "due": "Thursday"
+      },
+      {
+        "start": 12.86725,
+        "end": 15.2791875,
+        "speaker": 1,
+        "text": "We might look at the west entrance next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-21.wav",
+    "label": "Library workshop · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "2ab9c76224cbd00b57180efaa7fe02c94bc36c1f948c986808886809910cb174",
+    "duration_s": 14.402625,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 8.6616875,
+        "speaker": 0,
+        "text": "We have decided to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.3616875,
+        "end": 11.3666875,
+        "speaker": 1,
+        "text": "I will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Monday"
+      },
+      {
+        "start": 12.0666875,
+        "end": 13.702625,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-22.wav",
+    "label": "Library workshop · Open proposals",
+    "kind": "Controlled",
+    "sha256": "7eab4f6ab86ff8a2071d71fde47df5eceef06a55f5967b3699bbc62a27a34dc4",
+    "duration_s": 15.9795,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 7.962375,
+        "speaker": 0,
+        "text": "We could consider a video recording.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 8.662375,
+        "end": 11.3765625,
+        "speaker": 1,
+        "text": "Should we ask someone to send the attendance sheet?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 12.0765625,
+        "end": 15.2795,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-23.wav",
+    "label": "Library workshop · Named assignment",
+    "kind": "Controlled",
+    "sha256": "5d7ae170167a80164e465566927ce0daa238b110423e69315b5d999ba4f34963",
+    "duration_s": 15.699375,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 9.0954375,
+        "speaker": 0,
+        "text": "Our final decision is to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.7954375,
+        "end": 12.29625,
+        "speaker": 0,
+        "text": "Maya will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Monday"
+      },
+      {
+        "start": 12.99625,
+        "end": 14.999375,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-24.wav",
+    "label": "Library workshop · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "664b903e58fc981751142b1f12ba5cbfb727aa26f2138835733b045d4b4da5c0",
+    "duration_s": 15.8256875,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 8.2320625,
+        "speaker": 0,
+        "text": "We approved a video recording yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 8.9320625,
+        "end": 12.8785625,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 13.5785625,
+        "end": 15.1256875,
+        "speaker": 1,
+        "text": "I will send the attendance sheet.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-25.wav",
+    "label": "Library workshop · Shared task",
+    "kind": "Controlled",
+    "sha256": "3c08534c1d93dd8e71eee896aa32b17f71809ff386c48f1e81913b6ed3c44ba6",
+    "duration_s": 14.846625,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 7.8695625,
+        "speaker": 1,
+        "text": "We approved the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 8.5695625,
+        "end": 11.120625,
+        "speaker": 0,
+        "text": "The team will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "due": "Monday"
+      },
+      {
+        "start": 11.820625,
+        "end": 14.146625,
+        "speaker": 1,
+        "text": "We might look at a video recording next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-26.wav",
+    "label": "Data review · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "fb2cbaecd2ff8666f49046b891dc6f88eb8f5908d871ae5e96a6274121fa1b0f",
+    "duration_s": 16.2378125,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.521875,
+        "speaker": 0,
+        "text": "We have decided to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.221875,
+        "end": 12.9838125,
+        "speaker": 1,
+        "text": "I will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Saturday"
+      },
+      {
+        "start": 13.6838125,
+        "end": 15.5378125,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-27.wav",
+    "label": "Data review · Open proposals",
+    "kind": "Controlled",
+    "sha256": "49e9beff5afc4e6f9ff7f171da7a2dc47d16e4d7a1d779844bd396d6759be35e",
+    "duration_s": 17.8999375,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.1430625,
+        "speaker": 0,
+        "text": "We could consider an additional dataset.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.8430625,
+        "end": 12.7470625,
+        "speaker": 1,
+        "text": "Should we ask someone to check the sample records?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.4470625,
+        "end": 17.1999375,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-28.wav",
+    "label": "Data review · Named assignment",
+    "kind": "Controlled",
+    "sha256": "4b315f3331f758b57c223d41d50afa58cd16d6d89280ba27448daecb1110edb3",
+    "duration_s": 17.1253125,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.9508125,
+        "speaker": 0,
+        "text": "Our final decision is to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.6508125,
+        "end": 13.50775,
+        "speaker": 0,
+        "text": "Maya will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Saturday"
+      },
+      {
+        "start": 14.20775,
+        "end": 16.4253125,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-29.wav",
+    "label": "Data review · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "e4db238c529945f2dc766de81ea69d44627c07b8eb85cda032d1ba6bc655ae87",
+    "duration_s": 18.08225,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.5239375,
+        "speaker": 0,
+        "text": "We approved an additional dataset yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 10.2239375,
+        "end": 14.5915625,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 15.2915625,
+        "end": 17.38225,
+        "speaker": 1,
+        "text": "I will check the sample records.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  {
+    "filename": "CONTROL-30.wav",
+    "label": "Data review · Shared task",
+    "kind": "Controlled",
+    "sha256": "45d38577ce8dfd48114c9ad8d82e08cc7451af54ead96b8f2cb249d7925cfee1",
+    "duration_s": 16.8126875,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 8.8718125,
+        "speaker": 1,
+        "text": "We approved the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.5718125,
+        "end": 12.47875,
+        "speaker": 0,
+        "text": "The team will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "due": "Saturday"
+      },
+      {
+        "start": 13.17875,
+        "end": 16.1126875,
+        "speaker": 1,
+        "text": "We might look at an additional dataset next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  {
+    "filename": "AMI-EN2002a.wav",
+    "label": "AMI EN2002a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "5aa82f0027138c09d622b9f2ca842f1296542e456871f723e03c8cd6675e9fb6",
+    "duration_s": 55.0,
+    "recording_id": "EN2002a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002a/audio/"
+  },
+  {
+    "filename": "AMI-EN2002b.wav",
+    "label": "AMI EN2002b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "2fe7092e65bd3363f2d25494b4695e2f664ba1fc11b30821fbd44d8af7c3d933",
+    "duration_s": 55.0,
+    "recording_id": "EN2002b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002b/audio/"
+  },
+  {
+    "filename": "AMI-EN2002c.wav",
+    "label": "AMI EN2002c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "0866281dc43fbb7cd926fd97ad20aff1080a8256407e1ce90748eb4517729df9",
+    "duration_s": 55.0,
+    "recording_id": "EN2002c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002c/audio/"
+  },
+  {
+    "filename": "AMI-EN2002d.wav",
+    "label": "AMI EN2002d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "32a1488ef69659aaa35f547facea17091aa68205cd42558f8e7ffac0939a24c7",
+    "duration_s": 55.0,
+    "recording_id": "EN2002d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002d/audio/"
+  },
+  {
+    "filename": "AMI-ES2002a.wav",
+    "label": "AMI ES2002a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "d89f605f13d18ae40e54834c44386ba972084ea1eff1bc00df2ef2c844378e0a",
+    "duration_s": 55.0,
+    "recording_id": "ES2002a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002a/audio/"
+  },
+  {
+    "filename": "AMI-ES2002b.wav",
+    "label": "AMI ES2002b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "03fadb44d548d8eee83647ddbefa3095c75174c6fef6a993418edf455b987ffc",
+    "duration_s": 55.0,
+    "recording_id": "ES2002b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002b/audio/"
+  },
+  {
+    "filename": "AMI-ES2002c.wav",
+    "label": "AMI ES2002c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "23550f4aa083c1140de13b1696bbd8f2ddd9c0de26a5e240bcd28a69712f488c",
+    "duration_s": 55.0,
+    "recording_id": "ES2002c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002c/audio/"
+  },
+  {
+    "filename": "AMI-ES2002d.wav",
+    "label": "AMI ES2002d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "77456f749ff18e8052e7f59b8738d18fc54940e7d26b3e3e032007ecc7af31aa",
+    "duration_s": 55.0,
+    "recording_id": "ES2002d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002d/audio/"
+  },
+  {
+    "filename": "AMI-ES2004a.wav",
+    "label": "AMI ES2004a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "3bc84603dbd41cea652a4abd6f40ee431b19923ea5c5ba233c41b6029f36ecb3",
+    "duration_s": 55.0,
+    "recording_id": "ES2004a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004a/audio/"
+  },
+  {
+    "filename": "AMI-ES2004b.wav",
+    "label": "AMI ES2004b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "ce6be8e94c9ecc49467340befe23ac29f53f71bf14308cfc0ae4ed19d5dc60c7",
+    "duration_s": 55.0,
+    "recording_id": "ES2004b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004b/audio/"
+  },
+  {
+    "filename": "AMI-ES2004c.wav",
+    "label": "AMI ES2004c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "f8c8729c88f8e7937325e3b41b884fcefabf7eac5a763989421cfa89543648e2",
+    "duration_s": 55.0,
+    "recording_id": "ES2004c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004c/audio/"
+  },
+  {
+    "filename": "AMI-ES2004d.wav",
+    "label": "AMI ES2004d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "cfd4d62dd102687bef23f180bf5bd8628a0dd5eafdd8cdbb6e5bdfabcde4b8bd",
+    "duration_s": 55.0,
+    "recording_id": "ES2004d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004d/audio/"
+  },
+  {
+    "filename": "AMI-IS1009a.wav",
+    "label": "AMI IS1009a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "f83f2665a303951295a7822029d8bffa693c8370537b2efbedafec98d6853fb6",
+    "duration_s": 55.0,
+    "recording_id": "IS1009a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009a/audio/"
+  },
+  {
+    "filename": "AMI-IS1009b.wav",
+    "label": "AMI IS1009b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "45c6802f602bbe8c958bbdb53c87452d5d889bf4086a834ea5c8020ef2e62fe4",
+    "duration_s": 55.0,
+    "recording_id": "IS1009b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009b/audio/"
+  },
+  {
+    "filename": "AMI-IS1009c.wav",
+    "label": "AMI IS1009c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "0058e551244814fba875b68b91e49b5dfa4aec59dc40d40ec8878b78ceb7d51d",
+    "duration_s": 55.0,
+    "recording_id": "IS1009c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009c/audio/"
+  },
+  {
+    "filename": "AMI-IS1009d.wav",
+    "label": "AMI IS1009d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "b40993b115a6c9e3e5d5d57c9f894472273e28fd2f6da65e5894391e4ba99f64",
+    "duration_s": 55.0,
+    "recording_id": "IS1009d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009d/audio/"
+  },
+  {
+    "filename": "AMI-TS3003a.wav",
+    "label": "AMI TS3003a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "d7b5f89895a6d26ec52e1695fc54cca574e77816f8c12d242e3170b493b72830",
+    "duration_s": 55.0,
+    "recording_id": "TS3003a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003a/audio/"
+  },
+  {
+    "filename": "AMI-TS3003b.wav",
+    "label": "AMI TS3003b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "e74ba9d80c4a43d9c9824c1c506afe68f7fe22f4437bbddb5d82e307f4a2ce92",
+    "duration_s": 55.0,
+    "recording_id": "TS3003b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003b/audio/"
+  },
+  {
+    "filename": "AMI-TS3003c.wav",
+    "label": "AMI TS3003c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "f6297bb80fccdcb3cb4a319e435123e0b5745a7a086a3f02020536e2487f3bd9",
+    "duration_s": 55.0,
+    "recording_id": "TS3003c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003c/audio/"
+  },
+  {
+    "filename": "AMI-TS3003d.wav",
+    "label": "AMI TS3003d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "b52defa88732bf43f4017a26c51712637e3254dcad2aa993bc964e8ea4b0eef0",
+    "duration_s": 55.0,
+    "recording_id": "TS3003d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003d/audio/"
+  }
+]

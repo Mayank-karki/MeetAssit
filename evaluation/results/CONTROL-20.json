@@ -1,0 +1,358 @@
+{
+  "recording": {
+    "filename": "CONTROL-20.wav",
+    "label": "Fieldwork briefing · Shared task",
+    "kind": "Controlled",
+    "sha256": "d59326f82a60f1eeab647e3a2c985b210a0354cd1c2fe8886b5b9bc1a57ca977",
+    "duration_s": 15.9791875,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 8.502125,
+        "speaker": 1,
+        "text": "We approved the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.202125,
+        "end": 12.16725,
+        "speaker": 0,
+        "text": "The team will print the consent forms by Thursday.",
+        "salient": true,
+        "action": true,
+        "due": "Thursday"
+      },
+      {
+        "start": 12.86725,
+        "end": 15.2791875,
+        "speaker": 1,
+        "text": "We might look at the west entrance next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 15.979,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.075,
+      "diarization_s": 0.527,
+      "transcription_s": 4.284,
+      "llm_and_checks_s": 6.697
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.44,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.216,
+        "end": 6.089,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 6.815,
+        "end": 8.452,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.177,
+        "end": 12.13,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.805,
+        "end": 15.117,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 3.36,
+        "speaker": null,
+        "text": "We are meeting to review the survey fieldwork."
+      },
+      {
+        "id": 2,
+        "start": 4.3,
+        "end": 5.96,
+        "speaker": "Speaker 1",
+        "text": "The main issue today is the route map."
+      },
+      {
+        "id": 3,
+        "start": 6.84,
+        "end": 8.22,
+        "speaker": "Speaker 1",
+        "text": "We approved the east entrance."
+      },
+      {
+        "id": 4,
+        "start": 9.2,
+        "end": 11.8,
+        "speaker": "Speaker 1",
+        "text": "The team will print the consent forms by Thursday."
+      },
+      {
+        "id": 5,
+        "start": 12.86,
+        "end": 15.02,
+        "speaker": "Speaker 1",
+        "text": "We might look at the west entrance next month."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the survey fieldwork."
+        },
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the route map."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We approved the east entrance."
+        },
+        {
+          "evidence_id": 4,
+          "text": "The team will print the consent forms by Thursday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the route map."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We approved the east entrance."
+        },
+        {
+          "evidence_id": 4,
+          "text": "The team will print the consent forms by Thursday."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "We approved the east entrance."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "The team will print the consent forms by Thursday.",
+          "owner": null,
+          "due": "Thursday"
+        }
+      ],
+      "open_items": [
+        {
+          "evidence_id": 5,
+          "text": "We might look at the west entrance next month."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2
+      ],
+      "discussion": [
+        2,
+        3,
+        4
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": [
+        5
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2
+        ],
+        "discussion": [
+          2,
+          3,
+          4
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [
+          5
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-20.wav",
+    "kind": "Controlled",
+    "label": "Fieldwork briefing · Shared task",
+    "sha256": "d59326f82a60f1eeab647e3a2c985b210a0354cd1c2fe8886b5b9bc1a57ca977",
+    "duration_s": 15.979,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.075,
+      "diarization_s": 0.527,
+      "transcription_s": 4.284,
+      "llm_and_checks_s": 6.697
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 4,
+      "discussion": 3,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 1
+    },
+    "linked": 10,
+    "wer": {
+      "errors": 0,
+      "words": 39
+    },
+    "der": {
+      "miss": 21,
+      "false_alarm": 8,
+      "confusion": 283,
+      "reference_frames": 589
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [
+        4
+      ],
+      "summary": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the survey fieldwork. The main issue today is the route map. We approved the east entrance. The team will print the consent forms by Thursday. We might look at the west entrance next month.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 8.502125,
+        "speaker": 1,
+        "text": "We approved the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.202125,
+        "end": 12.16725,
+        "speaker": 0,
+        "text": "The team will print the consent forms by Thursday.",
+        "salient": true,
+        "action": true,
+        "due": "Thursday"
+      },
+      {
+        "start": 12.86725,
+        "end": 15.2791875,
+        "speaker": 1,
+        "text": "We might look at the west entrance next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-20.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the survey fieldwork. [U1, 00:00]\n- The main issue today is the route map. [U2, 00:04]\n- We approved the east entrance. [U3, 00:06]\n- The team will print the consent forms by Thursday. [U4, 00:09]\n\n## Discussion\n\n- The main issue today is the route map. [U2, 00:04]\n- We approved the east entrance. [U3, 00:06]\n- The team will print the consent forms by Thursday. [U4, 00:09]\n\n## Decisions\n\n- We approved the east entrance. [U3, 00:06]\n\n## Action items\n\n- The team will print the consent forms by Thursday. [U4, 00:09] · Owner: Unclear · Due: Thursday\n\n## Open items\n\n- We might look at the west entrance next month. [U5, 00:12]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the survey fieldwork.\n- U2 · 00:04 · Speaker 1 · The main issue today is the route map.\n- U3 · 00:06 · Speaker 1 · We approved the east entrance.\n- U4 · 00:09 · Speaker 1 · The team will print the consent forms by Thursday.\n- U5 · 00:12 · Speaker 1 · We might look at the west entrance next month.\n"
+}

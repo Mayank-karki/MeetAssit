@@ -1,0 +1,388 @@
+{
+  "recording": {
+    "filename": "AMI-EN2002b.wav",
+    "label": "AMI EN2002b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "2fe7092e65bd3363f2d25494b4695e2f664ba1fc11b30821fbd44d8af7c3d933",
+    "duration_s": 55.0,
+    "recording_id": "EN2002b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/EN2002b/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.061,
+      "diarization_s": 2.541,
+      "transcription_s": 9.108,
+      "llm_and_checks_s": 9.424
+    },
+    "speaker_turns": [
+      {
+        "start": 2.005,
+        "end": 2.512,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 2.782,
+        "end": 3.828,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 3.997,
+        "end": 8.603,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 7.0,
+        "end": 8.317,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 9.937,
+        "end": 10.865,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 10.747,
+        "end": 11.911,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 13.244,
+        "end": 19.336,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 19.69,
+        "end": 23.453,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 24.415,
+        "end": 27.52,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 47.433,
+        "end": 49.137,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 49.846,
+        "end": 50.808,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 50.808,
+        "end": 53.963,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.69,
+        "end": 1.29,
+        "speaker": null,
+        "text": "Okay."
+      },
+      {
+        "id": 2,
+        "start": 1.91,
+        "end": 2.31,
+        "speaker": "Speaker 1",
+        "text": "Okay."
+      },
+      {
+        "id": 3,
+        "start": 4.11,
+        "end": 4.29,
+        "speaker": "Speaker 1",
+        "text": "Okay."
+      },
+      {
+        "id": 4,
+        "start": 4.85,
+        "end": 6.27,
+        "speaker": "Speaker 1",
+        "text": "I like to take notes this time, I guess."
+      },
+      {
+        "id": 5,
+        "start": 6.89,
+        "end": 7.13,
+        "speaker": "Speaker 1",
+        "text": "What?"
+      },
+      {
+        "id": 6,
+        "start": 7.41,
+        "end": 8.55,
+        "speaker": null,
+        "text": "I'll take notes this time, I guess."
+      },
+      {
+        "id": 7,
+        "start": 9.81,
+        "end": 10.81,
+        "speaker": "Speaker 1",
+        "text": "Actually, I suppose I'll use this."
+      },
+      {
+        "id": 8,
+        "start": 10.81,
+        "end": 11.67,
+        "speaker": "Speaker 2",
+        "text": "I'll make funny drawings."
+      },
+      {
+        "id": 9,
+        "start": 14.01,
+        "end": 23.31,
+        "speaker": "Speaker 1",
+        "text": "Actually, I guess first thing, I just sort of did a really sort of brief, you know, version of what we have to do."
+      },
+      {
+        "id": 10,
+        "start": 23.81,
+        "end": 23.91,
+        "speaker": null,
+        "text": "Yeah."
+      },
+      {
+        "id": 11,
+        "start": 25.31,
+        "end": 25.71,
+        "speaker": "Speaker 3",
+        "text": "Thank"
+      },
+      {
+        "id": 12,
+        "start": 27.08,
+        "end": 27.48,
+        "speaker": "Speaker 3",
+        "text": "you."
+      },
+      {
+        "id": 13,
+        "start": 47.38,
+        "end": 49.02,
+        "speaker": "Speaker 2",
+        "text": "Very interesting start of the meeting."
+      },
+      {
+        "id": 14,
+        "start": 49.02,
+        "end": 50.12,
+        "speaker": null,
+        "text": "Okay."
+      },
+      {
+        "id": 15,
+        "start": 50.12,
+        "end": 50.28,
+        "speaker": "Speaker 1",
+        "text": "Okay."
+      },
+      {
+        "id": 16,
+        "start": 50.82,
+        "end": 53.84,
+        "speaker": "Speaker 2",
+        "text": "I lost something down the leading."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 9,
+          "text": "Actually, I guess first thing, I just sort of did a really sort of brief, you know, version of what we have to do."
+        },
+        {
+          "evidence_id": 13,
+          "text": "Very interesting start of the meeting."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 5,
+          "text": "What?"
+        },
+        {
+          "evidence_id": 10,
+          "text": "Yeah."
+        },
+        {
+          "evidence_id": 11,
+          "text": "Thank"
+        },
+        {
+          "evidence_id": 14,
+          "text": "Okay."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        9,
+        13
+      ],
+      "discussion": [
+        5,
+        10,
+        11,
+        14
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          9,
+          13
+        ],
+        "discussion": [
+          5,
+          10,
+          11,
+          14
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-EN2002b.wav",
+    "kind": "AMI",
+    "label": "AMI EN2002b · 00:35–01:30",
+    "sha256": "2fe7092e65bd3363f2d25494b4695e2f664ba1fc11b30821fbd44d8af7c3d933",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.061,
+      "diarization_s": 2.541,
+      "transcription_s": 9.108,
+      "llm_and_checks_s": 9.424
+    },
+    "withheld": 0,
+    "speaker_count": 3,
+    "entries": {
+      "summary": 2,
+      "discussion": 4,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 39,
+      "words": 80
+    },
+    "der": {
+      "miss": 734,
+      "false_alarm": 10,
+      "confusion": 209,
+      "reference_frames": 2142
+    }
+  },
+  "reference": {
+    "text": "Okay . Okay . Mm 'kay Yeah . L . I could take notes this time , I guess What . I'll takes notes ? Th this okay time , I guess . Yeah . . Actually , I suppose I'll use I'll this make . funny drawings . Um actually first thing I just sorta did a really sorta brief um , yeah , version of what we have to do Yep . . Um actually I can just take that if you Thank want you . . Very interesting start of the meeting Yeah . . Everyone's looking down reading .",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 3.9919999999999973,
+        "end": 8.854
+      },
+      {
+        "speaker": "D",
+        "start": 9.927999999999997,
+        "end": 11.314
+      },
+      {
+        "speaker": "D",
+        "start": 12.453000000000003,
+        "end": 27.470999999999997
+      },
+      {
+        "speaker": "D",
+        "start": 50.212,
+        "end": 52.878
+      },
+      {
+        "speaker": "A",
+        "start": 0.9410000000000025,
+        "end": 1.5309999999999988
+      },
+      {
+        "speaker": "A",
+        "start": 2.799999999999997,
+        "end": 3.5150000000000006
+      },
+      {
+        "speaker": "A",
+        "start": 6.631999999999998,
+        "end": 9.149000000000001
+      },
+      {
+        "speaker": "A",
+        "start": 10.792000000000002,
+        "end": 12.113
+      },
+      {
+        "speaker": "A",
+        "start": 23.652,
+        "end": 24.067999999999998
+      },
+      {
+        "speaker": "A",
+        "start": 26.927999999999997,
+        "end": 27.651000000000003
+      },
+      {
+        "speaker": "A",
+        "start": 46.664,
+        "end": 54.744
+      },
+      {
+        "speaker": "B",
+        "start": 1.975999999999999,
+        "end": 3.6880000000000024
+      },
+      {
+        "speaker": "B",
+        "start": 49.751999999999995,
+        "end": 51.304
+      },
+      {
+        "speaker": "C",
+        "start": 4.695999999999998,
+        "end": 5.042999999999999
+      },
+      {
+        "speaker": "C",
+        "start": 50.792,
+        "end": 51.766000000000005
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-EN2002b.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Actually, I guess first thing, I just sort of did a really sort of brief, you know, version of what we have to do. [U9, 00:14]\n- Very interesting start of the meeting. [U13, 00:47]\n\n## Discussion\n\n- What? [U5, 00:06]\n- Yeah. [U10, 00:23]\n- Thank [U11, 00:25]\n- Okay. [U14, 00:49]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · Okay.\n- U2 · 00:01 · Speaker 1 · Okay.\n- U3 · 00:04 · Speaker 1 · Okay.\n- U4 · 00:04 · Speaker 1 · I like to take notes this time, I guess.\n- U5 · 00:06 · Speaker 1 · What?\n- U6 · 00:07 · Unclear speaker · I'll take notes this time, I guess.\n- U7 · 00:09 · Speaker 1 · Actually, I suppose I'll use this.\n- U8 · 00:10 · Speaker 2 · I'll make funny drawings.\n- U9 · 00:14 · Speaker 1 · Actually, I guess first thing, I just sort of did a really sort of brief, you know, version of what we have to do.\n- U10 · 00:23 · Unclear speaker · Yeah.\n- U11 · 00:25 · Speaker 3 · Thank\n- U12 · 00:27 · Speaker 3 · you.\n- U13 · 00:47 · Speaker 2 · Very interesting start of the meeting.\n- U14 · 00:49 · Unclear speaker · Okay.\n- U15 · 00:50 · Speaker 1 · Okay.\n- U16 · 00:50 · Speaker 2 · I lost something down the leading.\n"
+}

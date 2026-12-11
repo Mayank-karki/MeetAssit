@@ -1,0 +1,330 @@
+{
+  "recording": {
+    "filename": "CONTROL-26.wav",
+    "label": "Data review · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "fb2cbaecd2ff8666f49046b891dc6f88eb8f5908d871ae5e96a6274121fa1b0f",
+    "duration_s": 16.2378125,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.521875,
+        "speaker": 0,
+        "text": "We have decided to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.221875,
+        "end": 12.9838125,
+        "speaker": 1,
+        "text": "I will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Saturday"
+      },
+      {
+        "start": 13.6838125,
+        "end": 15.5378125,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 16.238,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.072,
+      "diarization_s": 0.647,
+      "transcription_s": 3.903,
+      "llm_and_checks_s": 5.088
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.187,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.811,
+        "end": 6.055,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.781,
+        "end": 9.498,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 10.156,
+        "end": 12.94,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 13.649,
+        "end": 15.573,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.92,
+        "speaker": null,
+        "text": "We are meeting to review the data review."
+      },
+      {
+        "id": 2,
+        "start": 3.84,
+        "end": 5.76,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the archive."
+      },
+      {
+        "id": 3,
+        "start": 6.76,
+        "end": 9.18,
+        "speaker": "Speaker 1",
+        "text": "We have decided to use the smaller export."
+      },
+      {
+        "id": 4,
+        "start": 10.18,
+        "end": 12.62,
+        "speaker": "Speaker 2",
+        "text": "I will check the sample records by Saturday."
+      },
+      {
+        "id": 5,
+        "start": 13.68,
+        "end": 15.38,
+        "speaker": "Speaker 1",
+        "text": "We can stop here for today."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the data review."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We have decided to use the smaller export."
+        },
+        {
+          "evidence_id": 4,
+          "text": "I will check the sample records by Saturday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the archive."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "We have decided to use the smaller export."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "I will check the sample records by Saturday.",
+          "owner": "Speaker 2",
+          "due": "Saturday"
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        3
+      ],
+      "discussion": [
+        2
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          3
+        ],
+        "discussion": [
+          2
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-26.wav",
+    "kind": "Controlled",
+    "label": "Data review · Confirmed outcome",
+    "sha256": "fb2cbaecd2ff8666f49046b891dc6f88eb8f5908d871ae5e96a6274121fa1b0f",
+    "duration_s": 16.238,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.072,
+      "diarization_s": 0.647,
+      "transcription_s": 3.903,
+      "llm_and_checks_s": 5.088
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 1,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 0,
+      "words": 37
+    },
+    "der": {
+      "miss": 4,
+      "false_alarm": 11,
+      "confusion": 0,
+      "reference_frames": 602
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the data review. The main issue today is the archive. We have decided to use the smaller export. I will check the sample records by Saturday. We can stop here for today.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.521875,
+        "speaker": 0,
+        "text": "We have decided to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.221875,
+        "end": 12.9838125,
+        "speaker": 1,
+        "text": "I will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Saturday"
+      },
+      {
+        "start": 13.6838125,
+        "end": 15.5378125,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-26.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the data review. [U1, 00:00]\n- We have decided to use the smaller export. [U3, 00:06]\n- I will check the sample records by Saturday. [U4, 00:10]\n\n## Discussion\n\n- The main issue today is the archive. [U2, 00:03]\n\n## Decisions\n\n- We have decided to use the smaller export. [U3, 00:06]\n\n## Action items\n\n- I will check the sample records by Saturday. [U4, 00:10] · Owner: Speaker 2 · Due: Saturday\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the data review.\n- U2 · 00:03 · Speaker 2 · The main issue today is the archive.\n- U3 · 00:06 · Speaker 1 · We have decided to use the smaller export.\n- U4 · 00:10 · Speaker 2 · I will check the sample records by Saturday.\n- U5 · 00:13 · Speaker 1 · We can stop here for today.\n"
+}

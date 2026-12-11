@@ -1,0 +1,334 @@
+{
+  "recording": {
+    "filename": "AMI-IS1009b.wav",
+    "label": "AMI IS1009b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "45c6802f602bbe8c958bbdb53c87452d5d889bf4086a834ea5c8020ef2e62fe4",
+    "duration_s": 55.0,
+    "recording_id": "IS1009b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009b/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.079,
+      "diarization_s": 4.107,
+      "transcription_s": 16.876,
+      "llm_and_checks_s": 8.693
+    },
+    "speaker_turns": [
+      {
+        "start": 2.191,
+        "end": 4.368,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.705,
+        "end": 7.844,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 8.165,
+        "end": 8.502,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.147,
+        "end": 23.707,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 25.765,
+        "end": 32.228,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 40.885,
+        "end": 42.1,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 43.417,
+        "end": 51.652,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 51.196,
+        "end": 51.567,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 1.87,
+        "end": 3.59,
+        "speaker": "Speaker 1",
+        "text": "Okay, is everybody ready?"
+      },
+      {
+        "id": 2,
+        "start": 4.61,
+        "end": 8.67,
+        "speaker": null,
+        "text": "Yeah, just put on my microphone here and I'll be right with you, mm-hmm"
+      },
+      {
+        "id": 3,
+        "start": 10.07,
+        "end": 10.75,
+        "speaker": null,
+        "text": "Okay"
+      },
+      {
+        "id": 4,
+        "start": 13.79,
+        "end": 20.49,
+        "speaker": "Speaker 3",
+        "text": "I Take it you'll have received instructions as to what you were supposed to do."
+      },
+      {
+        "id": 5,
+        "start": 20.49,
+        "end": 21.41,
+        "speaker": "Speaker 3",
+        "text": "Yes, and"
+      },
+      {
+        "id": 6,
+        "start": 25.26,
+        "end": 29.0,
+        "speaker": null,
+        "text": "I Think the marketing manager probably should go first"
+      },
+      {
+        "id": 7,
+        "start": 29.78,
+        "end": 31.78,
+        "speaker": "Speaker 3",
+        "text": "Addressing the needs and desires"
+      },
+      {
+        "id": 8,
+        "start": 40.75,
+        "end": 42.07,
+        "speaker": "Speaker 2",
+        "text": "Okay, you want me to start right now?"
+      },
+      {
+        "id": 9,
+        "start": 43.51,
+        "end": 44.09,
+        "speaker": "Speaker 2",
+        "text": "Yeah, mm-hmm."
+      },
+      {
+        "id": 10,
+        "start": 44.59,
+        "end": 51.27,
+        "speaker": "Speaker 2",
+        "text": "Okay, well could you put my slides up because I think it might be helpful if we looked at the slides at the same time."
+      },
+      {
+        "id": 11,
+        "start": 51.59,
+        "end": 51.59,
+        "speaker": "Speaker 2",
+        "text": "Okay."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "Okay, is everybody ready?"
+        },
+        {
+          "evidence_id": 4,
+          "text": "I Take it you'll have received instructions as to what you were supposed to do."
+        },
+        {
+          "evidence_id": 6,
+          "text": "I Think the marketing manager probably should go first"
+        },
+        {
+          "evidence_id": 7,
+          "text": "Addressing the needs and desires"
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 8,
+          "text": "Okay, you want me to start right now?"
+        },
+        {
+          "evidence_id": 9,
+          "text": "Yeah, mm-hmm."
+        },
+        {
+          "evidence_id": 10,
+          "text": "Okay, well could you put my slides up because I think it might be helpful if we looked at the slides at the same time."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "discussion": [
+        8,
+        9,
+        10
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          4,
+          6,
+          7
+        ],
+        "discussion": [
+          8,
+          9,
+          10
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-IS1009b.wav",
+    "kind": "AMI",
+    "label": "AMI IS1009b · 00:35–01:30",
+    "sha256": "45c6802f602bbe8c958bbdb53c87452d5d889bf4086a834ea5c8020ef2e62fe4",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.079,
+      "diarization_s": 4.107,
+      "transcription_s": 16.876,
+      "llm_and_checks_s": 8.693
+    },
+    "withheld": 0,
+    "speaker_count": 3,
+    "entries": {
+      "summary": 4,
+      "discussion": 3,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 7,
+    "wer": {
+      "errors": 11,
+      "words": 97
+    },
+    "der": {
+      "miss": 132,
+      "false_alarm": 37,
+      "confusion": 148,
+      "reference_frames": 1769
+    }
+  },
+  "reference": {
+    "text": "Okay , is everybody ready ? Yeah ? Yeah I'd to just put on my microphone here and I'll be right with you . Mm-hmm . Okay ? Um I take it you all have received instructions as to what you were supposed to do Mm ? Yes . and um I think the Marketing Manager probably should go first , addressing the needs and desires . Okay you want me to start right now ? Yeah , mm-hmm . Okay . Well , could you um put my slides up 'cause I think it might be helpful if uh we looked at the slides at the same time Okay . .",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 2.036999999999999,
+        "end": 3.735999999999997
+      },
+      {
+        "speaker": "A",
+        "start": 8.136000000000003,
+        "end": 8.536000000000001
+      },
+      {
+        "speaker": "A",
+        "start": 12.152000000000001,
+        "end": 23.72
+      },
+      {
+        "speaker": "A",
+        "start": 25.768,
+        "end": 32.415000000000006
+      },
+      {
+        "speaker": "A",
+        "start": 43.400000000000006,
+        "end": 44.104
+      },
+      {
+        "speaker": "A",
+        "start": 44.93000000000001,
+        "end": 45.292
+      },
+      {
+        "speaker": "A",
+        "start": 51.256,
+        "end": 51.672
+      },
+      {
+        "speaker": "C",
+        "start": 4.039999999999999,
+        "end": 4.311999999999998
+      },
+      {
+        "speaker": "C",
+        "start": 20.104,
+        "end": 20.549999999999997
+      },
+      {
+        "speaker": "B",
+        "start": 20.648000000000003,
+        "end": 21.144
+      },
+      {
+        "speaker": "D",
+        "start": 4.712000000000003,
+        "end": 7.832000000000001
+      },
+      {
+        "speaker": "D",
+        "start": 10.024000000000001,
+        "end": 10.408000000000001
+      },
+      {
+        "speaker": "D",
+        "start": 40.391000000000005,
+        "end": 42.072
+      },
+      {
+        "speaker": "D",
+        "start": 44.29600000000001,
+        "end": 51.480000000000004
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-IS1009b.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Okay, is everybody ready? [U1, 00:01]\n- I Take it you'll have received instructions as to what you were supposed to do. [U4, 00:13]\n- I Think the marketing manager probably should go first [U6, 00:25]\n- Addressing the needs and desires [U7, 00:29]\n\n## Discussion\n\n- Okay, you want me to start right now? [U8, 00:40]\n- Yeah, mm-hmm. [U9, 00:43]\n- Okay, well could you put my slides up because I think it might be helpful if we looked at the slides at the same time. [U10, 00:44]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:01 · Speaker 1 · Okay, is everybody ready?\n- U2 · 00:04 · Unclear speaker · Yeah, just put on my microphone here and I'll be right with you, mm-hmm\n- U3 · 00:10 · Unclear speaker · Okay\n- U4 · 00:13 · Speaker 3 · I Take it you'll have received instructions as to what you were supposed to do.\n- U5 · 00:20 · Speaker 3 · Yes, and\n- U6 · 00:25 · Unclear speaker · I Think the marketing manager probably should go first\n- U7 · 00:29 · Speaker 3 · Addressing the needs and desires\n- U8 · 00:40 · Speaker 2 · Okay, you want me to start right now?\n- U9 · 00:43 · Speaker 2 · Yeah, mm-hmm.\n- U10 · 00:44 · Speaker 2 · Okay, well could you put my slides up because I think it might be helpful if we looked at the slides at the same time.\n- U11 · 00:51 · Speaker 2 · Okay.\n"
+}

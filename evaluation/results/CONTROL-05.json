@@ -1,0 +1,354 @@
+{
+  "recording": {
+    "filename": "CONTROL-05.wav",
+    "label": "Design review · Shared task",
+    "kind": "Controlled",
+    "sha256": "5910ef944ab600fc877409b881f0fa30ef897f23f8ff6cec83cdf99a720eccaf",
+    "duration_s": 16.9055,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.55175,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.25175,
+        "end": 9.0260625,
+        "speaker": 1,
+        "text": "We approved the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.7260625,
+        "end": 12.4970625,
+        "speaker": 0,
+        "text": "The team will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "due": "Friday"
+      },
+      {
+        "start": 13.1970625,
+        "end": 16.2055,
+        "speaker": 1,
+        "text": "We might look at the high contrast option next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 16.905,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.644,
+      "transcription_s": 5.21,
+      "llm_and_checks_s": 8.863
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.018,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.727,
+        "end": 6.477,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 7.203,
+        "end": 8.958,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 9.683,
+        "end": 12.451,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 13.16,
+        "end": 16.13,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.8,
+        "speaker": null,
+        "text": "We are meeting to review interface design."
+      },
+      {
+        "id": 2,
+        "start": 3.84,
+        "end": 6.16,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the navigation diagram."
+      },
+      {
+        "id": 3,
+        "start": 7.14,
+        "end": 8.76,
+        "speaker": "Speaker 2",
+        "text": "We approved the compact layout."
+      },
+      {
+        "id": 4,
+        "start": 9.68,
+        "end": 12.18,
+        "speaker": "Speaker 1",
+        "text": "The team will prepare the screen mock-ups by Friday."
+      },
+      {
+        "id": 5,
+        "start": 13.12,
+        "end": 15.9,
+        "speaker": "Speaker 2",
+        "text": "We might look at the high contrast option next month."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review interface design."
+        },
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the navigation diagram."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We approved the compact layout."
+        },
+        {
+          "evidence_id": 4,
+          "text": "The team will prepare the screen mock-ups by Friday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the navigation diagram."
+        },
+        {
+          "evidence_id": 5,
+          "text": "We might look at the high contrast option next month."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "We approved the compact layout."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "The team will prepare the screen mock-ups by Friday.",
+          "owner": null,
+          "due": "Friday"
+        }
+      ],
+      "open_items": [
+        {
+          "evidence_id": 5,
+          "text": "We might look at the high contrast option next month."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "discussion": [
+        2,
+        5
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": [
+        5
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2,
+          3
+        ],
+        "discussion": [
+          2,
+          5
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [
+          5
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-05.wav",
+    "kind": "Controlled",
+    "label": "Design review · Shared task",
+    "sha256": "5910ef944ab600fc877409b881f0fa30ef897f23f8ff6cec83cdf99a720eccaf",
+    "duration_s": 16.905,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.644,
+      "transcription_s": 5.21,
+      "llm_and_checks_s": 8.863
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 4,
+      "discussion": 2,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 1
+    },
+    "linked": 9,
+    "wer": {
+      "errors": 2,
+      "words": 39
+    },
+    "der": {
+      "miss": 14,
+      "false_alarm": 9,
+      "confusion": 0,
+      "reference_frames": 635
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [
+        4
+      ],
+      "summary": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review interface design. The main issue today is the navigation diagram. We approved the compact layout. The team will prepare the screen mockups by Friday. We might look at the high contrast option next month.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.55175,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.25175,
+        "end": 9.0260625,
+        "speaker": 1,
+        "text": "We approved the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.7260625,
+        "end": 12.4970625,
+        "speaker": 0,
+        "text": "The team will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "due": "Friday"
+      },
+      {
+        "start": 13.1970625,
+        "end": 16.2055,
+        "speaker": 1,
+        "text": "We might look at the high contrast option next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-05.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review interface design. [U1, 00:00]\n- The main issue today is the navigation diagram. [U2, 00:03]\n- We approved the compact layout. [U3, 00:07]\n- The team will prepare the screen mock-ups by Friday. [U4, 00:09]\n\n## Discussion\n\n- The main issue today is the navigation diagram. [U2, 00:03]\n- We might look at the high contrast option next month. [U5, 00:13]\n\n## Decisions\n\n- We approved the compact layout. [U3, 00:07]\n\n## Action items\n\n- The team will prepare the screen mock-ups by Friday. [U4, 00:09] · Owner: Unclear · Due: Friday\n\n## Open items\n\n- We might look at the high contrast option next month. [U5, 00:13]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review interface design.\n- U2 · 00:03 · Speaker 2 · The main issue today is the navigation diagram.\n- U3 · 00:07 · Speaker 2 · We approved the compact layout.\n- U4 · 00:09 · Speaker 1 · The team will prepare the screen mock-ups by Friday.\n- U5 · 00:13 · Speaker 2 · We might look at the high contrast option next month.\n"
+}

@@ -1,0 +1,246 @@
+{
+  "recording": {
+    "filename": "AMI-TS3003b.wav",
+    "label": "AMI TS3003b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "e74ba9d80c4a43d9c9824c1c506afe68f7fe22f4437bbddb5d82e307f4a2ce92",
+    "duration_s": 55.0,
+    "recording_id": "TS3003b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003b/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.117,
+      "diarization_s": 6.338,
+      "transcription_s": 8.67,
+      "llm_and_checks_s": 10.157
+    },
+    "speaker_turns": [
+      {
+        "start": 6.072,
+        "end": 7.287,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 15.91,
+        "end": 16.282,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 22.103,
+        "end": 25.867,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 26.153,
+        "end": 26.963,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 28.752,
+        "end": 36.413,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 36.802,
+        "end": 37.156,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 37.662,
+        "end": 54.976,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 5.74,
+        "end": 7.14,
+        "speaker": "Speaker 1",
+        "text": "Okay, good afternoon."
+      },
+      {
+        "id": 2,
+        "start": 22.26,
+        "end": 24.5,
+        "speaker": "Speaker 1",
+        "text": "Okay, everybody found this place again."
+      },
+      {
+        "id": 3,
+        "start": 25.0,
+        "end": 26.8,
+        "speaker": "Speaker 1",
+        "text": "Yeah, that's nice"
+      },
+      {
+        "id": 4,
+        "start": 28.26,
+        "end": 31.88,
+        "speaker": null,
+        "text": "Okay, so this is our second meeting and"
+      },
+      {
+        "id": 5,
+        "start": 34.08,
+        "end": 35.38,
+        "speaker": "Speaker 1",
+        "text": "Still failing"
+      },
+      {
+        "id": 6,
+        "start": 36.6,
+        "end": 41.12,
+        "speaker": "Speaker 1",
+        "text": "Yeah, and now we're going into the functional design"
+      },
+      {
+        "id": 7,
+        "start": 43.48,
+        "end": 46.53,
+        "speaker": "Speaker 1",
+        "text": "Important thing of this phase is that we're going to"
+      },
+      {
+        "id": 8,
+        "start": 48.89,
+        "end": 54.85,
+        "speaker": "Speaker 1",
+        "text": "to try to get an agreement about the user requirements, technical things."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "Okay, good afternoon."
+        },
+        {
+          "evidence_id": 2,
+          "text": "Okay, everybody found this place again."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Okay, so this is our second meeting and"
+        },
+        {
+          "evidence_id": 5,
+          "text": "Still failing"
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 6,
+          "text": "Yeah, and now we're going into the functional design"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "discussion": [
+        6
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "discussion": [
+          6
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-TS3003b.wav",
+    "kind": "AMI",
+    "label": "AMI TS3003b · 00:35–01:30",
+    "sha256": "e74ba9d80c4a43d9c9824c1c506afe68f7fe22f4437bbddb5d82e307f4a2ce92",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.117,
+      "diarization_s": 6.338,
+      "transcription_s": 8.67,
+      "llm_and_checks_s": 10.157
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 4,
+      "discussion": 1,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 5,
+    "wer": {
+      "errors": 11,
+      "words": 54
+    },
+    "der": {
+      "miss": 177,
+      "false_alarm": 95,
+      "confusion": 18,
+      "reference_frames": 1655
+    }
+  },
+  "reference": {
+    "text": "Okay . Everybody found his place again ? Yeah Yes . ? That's nice . Okay so this is our second meeting . And uh still failing ? Yeah . Uh now we're going um into the functional design . Um important thing of this phase is that we're going to uh try to get an agreement about the user requirements , technical function",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 21.762,
+        "end": 36.138999999999996
+      },
+      {
+        "speaker": "A",
+        "start": 37.72,
+        "end": 55.0
+      },
+      {
+        "speaker": "D",
+        "start": 25.418999999999997,
+        "end": 26.261000000000003
+      },
+      {
+        "speaker": "D",
+        "start": 36.732,
+        "end": 37.337999999999994
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-TS3003b.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Okay, good afternoon. [U1, 00:05]\n- Okay, everybody found this place again. [U2, 00:22]\n- Okay, so this is our second meeting and [U4, 00:28]\n- Still failing [U5, 00:34]\n\n## Discussion\n\n- Yeah, and now we're going into the functional design [U6, 00:36]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:05 · Speaker 1 · Okay, good afternoon.\n- U2 · 00:22 · Speaker 1 · Okay, everybody found this place again.\n- U3 · 00:25 · Speaker 1 · Yeah, that's nice\n- U4 · 00:28 · Unclear speaker · Okay, so this is our second meeting and\n- U5 · 00:34 · Speaker 1 · Still failing\n- U6 · 00:36 · Speaker 1 · Yeah, and now we're going into the functional design\n- U7 · 00:43 · Speaker 1 · Important thing of this phase is that we're going to\n- U8 · 00:48 · Speaker 1 · to try to get an agreement about the user requirements, technical things.\n"
+}

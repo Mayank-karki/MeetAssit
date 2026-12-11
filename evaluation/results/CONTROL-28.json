@@ -1,0 +1,336 @@
+{
+  "recording": {
+    "filename": "CONTROL-28.wav",
+    "label": "Data review · Named assignment",
+    "kind": "Controlled",
+    "sha256": "4b315f3331f758b57c223d41d50afa58cd16d6d89280ba27448daecb1110edb3",
+    "duration_s": 17.1253125,
+    "voices": [
+      "Rishi",
+      "Moira"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.9508125,
+        "speaker": 0,
+        "text": "Our final decision is to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.6508125,
+        "end": 13.50775,
+        "speaker": 0,
+        "text": "Maya will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Saturday"
+      },
+      {
+        "start": 14.20775,
+        "end": 16.4253125,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.125,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.072,
+      "diarization_s": 0.742,
+      "transcription_s": 3.828,
+      "llm_and_checks_s": 4.412
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.153,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.811,
+        "end": 6.089,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.781,
+        "end": 13.497,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 14.155,
+        "end": 16.349,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.94,
+        "speaker": null,
+        "text": "We are meeting to review the data review."
+      },
+      {
+        "id": 2,
+        "start": 3.9,
+        "end": 5.76,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the archive."
+      },
+      {
+        "id": 3,
+        "start": 6.9,
+        "end": 9.68,
+        "speaker": "Speaker 1",
+        "text": "Our final decision is to use the smaller export."
+      },
+      {
+        "id": 4,
+        "start": 10.86,
+        "end": 13.2,
+        "speaker": "Speaker 1",
+        "text": "Maya will check the sample records by Saturday."
+      },
+      {
+        "id": 5,
+        "start": 14.2,
+        "end": 16.16,
+        "speaker": "Speaker 2",
+        "text": "There is no other task for this meeting."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the data review."
+        },
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the archive."
+        },
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the smaller export."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Maya will check the sample records by Saturday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the archive."
+        },
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the smaller export."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the smaller export."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "Maya will check the sample records by Saturday.",
+          "owner": "Maya",
+          "due": "Saturday"
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2
+      ],
+      "discussion": [
+        2,
+        3
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2
+        ],
+        "discussion": [
+          2,
+          3
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-28.wav",
+    "kind": "Controlled",
+    "label": "Data review · Named assignment",
+    "sha256": "4b315f3331f758b57c223d41d50afa58cd16d6d89280ba27448daecb1110edb3",
+    "duration_s": 17.125,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.072,
+      "diarization_s": 0.742,
+      "transcription_s": 3.828,
+      "llm_and_checks_s": 4.412
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 4,
+      "discussion": 2,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 8,
+    "wer": {
+      "errors": 0,
+      "words": 40
+    },
+    "der": {
+      "miss": 4,
+      "false_alarm": 40,
+      "confusion": 0,
+      "reference_frames": 646
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the data review. The main issue today is the archive. Our final decision is to use the smaller export. Maya will check the sample records by Saturday. There is no other task for this meeting.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.1474375,
+        "speaker": 0,
+        "text": "We are meeting to review the data review.",
+        "salient": true
+      },
+      {
+        "start": 3.8474375,
+        "end": 6.0876875,
+        "speaker": 1,
+        "text": "The main issue today is the archive.",
+        "salient": false
+      },
+      {
+        "start": 6.7876875,
+        "end": 9.9508125,
+        "speaker": 0,
+        "text": "Our final decision is to use the smaller export.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.6508125,
+        "end": 13.50775,
+        "speaker": 0,
+        "text": "Maya will check the sample records by Saturday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Saturday"
+      },
+      {
+        "start": 14.20775,
+        "end": 16.4253125,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-28.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the data review. [U1, 00:00]\n- The main issue today is the archive. [U2, 00:03]\n- Our final decision is to use the smaller export. [U3, 00:06]\n- Maya will check the sample records by Saturday. [U4, 00:10]\n\n## Discussion\n\n- The main issue today is the archive. [U2, 00:03]\n- Our final decision is to use the smaller export. [U3, 00:06]\n\n## Decisions\n\n- Our final decision is to use the smaller export. [U3, 00:06]\n\n## Action items\n\n- Maya will check the sample records by Saturday. [U4, 00:10] · Owner: Maya · Due: Saturday\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the data review.\n- U2 · 00:03 · Speaker 2 · The main issue today is the archive.\n- U3 · 00:06 · Speaker 1 · Our final decision is to use the smaller export.\n- U4 · 00:10 · Speaker 1 · Maya will check the sample records by Saturday.\n- U5 · 00:14 · Speaker 2 · There is no other task for this meeting.\n"
+}

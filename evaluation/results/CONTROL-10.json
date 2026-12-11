@@ -1,0 +1,347 @@
+{
+  "recording": {
+    "filename": "CONTROL-10.wav",
+    "label": "Lab planning · Shared task",
+    "kind": "Controlled",
+    "sha256": "761015ad060ccb3e13373cb63313b0af1140f40f4d4392c4b1ed40c39bd8f828",
+    "duration_s": 17.0069375,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 8.829,
+        "speaker": 1,
+        "text": "We approved the morning lab slot.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.529,
+        "end": 12.5331875,
+        "speaker": 0,
+        "text": "The team will update the equipment list by Tuesday.",
+        "salient": true,
+        "action": true,
+        "due": "Tuesday"
+      },
+      {
+        "start": 13.2331875,
+        "end": 16.3069375,
+        "speaker": 1,
+        "text": "We might look at a second lab slot next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.007,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.073,
+      "diarization_s": 0.837,
+      "transcription_s": 4.572,
+      "llm_and_checks_s": 6.874
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 2.9,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.642,
+        "end": 6.325,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.697,
+        "end": 8.806,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 9.498,
+        "end": 12.518,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 13.193,
+        "end": 16.349,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.72,
+        "speaker": null,
+        "text": "We are meeting to review the robotics lab."
+      },
+      {
+        "id": 2,
+        "start": 3.78,
+        "end": 5.76,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the spare motors."
+      },
+      {
+        "id": 3,
+        "start": 6.74,
+        "end": 8.66,
+        "speaker": "Speaker 2",
+        "text": "We approved the morning lab slot."
+      },
+      {
+        "id": 4,
+        "start": 9.52,
+        "end": 12.14,
+        "speaker": "Speaker 1",
+        "text": "The team will update the equipment list by Tuesday."
+      },
+      {
+        "id": 5,
+        "start": 13.22,
+        "end": 16.04,
+        "speaker": "Speaker 2",
+        "text": "We might look at a second lab slot next month."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the robotics lab."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We approved the morning lab slot."
+        },
+        {
+          "evidence_id": 4,
+          "text": "The team will update the equipment list by Tuesday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the spare motors."
+        },
+        {
+          "evidence_id": 4,
+          "text": "The team will update the equipment list by Tuesday."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "We approved the morning lab slot."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "The team will update the equipment list by Tuesday.",
+          "owner": null,
+          "due": "Tuesday"
+        }
+      ],
+      "open_items": [
+        {
+          "evidence_id": 5,
+          "text": "We might look at a second lab slot next month."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        3
+      ],
+      "discussion": [
+        2,
+        4
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": [
+        5
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          3
+        ],
+        "discussion": [
+          2,
+          4
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [
+          5
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-10.wav",
+    "kind": "Controlled",
+    "label": "Lab planning · Shared task",
+    "sha256": "761015ad060ccb3e13373cb63313b0af1140f40f4d4392c4b1ed40c39bd8f828",
+    "duration_s": 17.007,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.073,
+      "diarization_s": 0.837,
+      "transcription_s": 4.572,
+      "llm_and_checks_s": 6.874
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 2,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 1
+    },
+    "linked": 8,
+    "wer": {
+      "errors": 0,
+      "words": 41
+    },
+    "der": {
+      "miss": 4,
+      "false_alarm": 22,
+      "confusion": 0,
+      "reference_frames": 640
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [
+        4
+      ],
+      "summary": [
+        0,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the robotics lab. The main issue today is the spare motors. We approved the morning lab slot. The team will update the equipment list by Tuesday. We might look at a second lab slot next month.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 8.829,
+        "speaker": 1,
+        "text": "We approved the morning lab slot.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.529,
+        "end": 12.5331875,
+        "speaker": 0,
+        "text": "The team will update the equipment list by Tuesday.",
+        "salient": true,
+        "action": true,
+        "due": "Tuesday"
+      },
+      {
+        "start": 13.2331875,
+        "end": 16.3069375,
+        "speaker": 1,
+        "text": "We might look at a second lab slot next month.",
+        "salient": false,
+        "open": true
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-10.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the robotics lab. [U1, 00:00]\n- We approved the morning lab slot. [U3, 00:06]\n- The team will update the equipment list by Tuesday. [U4, 00:09]\n\n## Discussion\n\n- The main issue today is the spare motors. [U2, 00:03]\n- The team will update the equipment list by Tuesday. [U4, 00:09]\n\n## Decisions\n\n- We approved the morning lab slot. [U3, 00:06]\n\n## Action items\n\n- The team will update the equipment list by Tuesday. [U4, 00:09] · Owner: Unclear · Due: Tuesday\n\n## Open items\n\n- We might look at a second lab slot next month. [U5, 00:13]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the robotics lab.\n- U2 · 00:03 · Speaker 2 · The main issue today is the spare motors.\n- U3 · 00:06 · Speaker 2 · We approved the morning lab slot.\n- U4 · 00:09 · Speaker 1 · The team will update the equipment list by Tuesday.\n- U5 · 00:13 · Speaker 2 · We might look at a second lab slot next month.\n"
+}

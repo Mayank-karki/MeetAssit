@@ -1,0 +1,307 @@
+{
+  "recording": {
+    "filename": "CONTROL-02.wav",
+    "label": "Design review · Open proposals",
+    "kind": "Controlled",
+    "sha256": "39e36ceb5308ae6f669ca73a730fa5851b951795e2c079d5d683bcd0b6351059",
+    "duration_s": 17.810125,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.5215625,
+        "speaker": 0,
+        "text": "We could consider the high contrast option.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 10.2215625,
+        "end": 13.19975,
+        "speaker": 1,
+        "text": "Should we ask someone to prepare the screen mockups?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.89975,
+        "end": 17.110125,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.81,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.095,
+      "diarization_s": 0.807,
+      "transcription_s": 4.398,
+      "llm_and_checks_s": 5.817
+    },
+    "speaker_turns": [
+      {
+        "start": 0.672,
+        "end": 3.018,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.743,
+        "end": 6.46,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 7.22,
+        "end": 9.464,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 10.207,
+        "end": 13.16,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 13.852,
+        "end": 17.092,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.82,
+        "speaker": null,
+        "text": "We are meeting to review interface design."
+      },
+      {
+        "id": 2,
+        "start": 3.84,
+        "end": 6.16,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the navigation diagram."
+      },
+      {
+        "id": 3,
+        "start": 7.22,
+        "end": 9.32,
+        "speaker": "Speaker 1",
+        "text": "We could consider the high contrast option."
+      },
+      {
+        "id": 4,
+        "start": 10.26,
+        "end": 12.9,
+        "speaker": "Speaker 2",
+        "text": "Should we ask someone to prepare the screen mock-ups?"
+      },
+      {
+        "id": 5,
+        "start": 13.88,
+        "end": 16.8,
+        "speaker": "Speaker 1",
+        "text": "No decision was made and we have not assigned any tasks."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review interface design."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the navigation diagram."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We could consider the high contrast option."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to prepare the screen mock-ups?"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 5,
+          "text": "No decision was made and we have not assigned any tasks."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [
+        2,
+        3,
+        4
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        5
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [
+          2,
+          3,
+          4
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          5
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-02.wav",
+    "kind": "Controlled",
+    "label": "Design review · Open proposals",
+    "sha256": "39e36ceb5308ae6f669ca73a730fa5851b951795e2c079d5d683bcd0b6351059",
+    "duration_s": 17.81,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.095,
+      "diarization_s": 0.807,
+      "transcription_s": 4.398,
+      "llm_and_checks_s": 5.817
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 1,
+      "discussion": 3,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 5,
+    "wer": {
+      "errors": 2,
+      "words": 42
+    },
+    "der": {
+      "miss": 11,
+      "false_alarm": 5,
+      "confusion": 0,
+      "reference_frames": 681
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        4
+      ],
+      "summary": [
+        0
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 2
+      },
+      "summary": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "fields": []
+  },
+  "reference": {
+    "text": "We are meeting to review interface design. The main issue today is the navigation diagram. We could consider the high contrast option. Should we ask someone to prepare the screen mockups? No decision was made and we have not assigned any tasks.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.5215625,
+        "speaker": 0,
+        "text": "We could consider the high contrast option.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 10.2215625,
+        "end": 13.19975,
+        "speaker": 1,
+        "text": "Should we ask someone to prepare the screen mockups?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.89975,
+        "end": 17.110125,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-02.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review interface design. [U1, 00:00]\n\n## Discussion\n\n- The main issue today is the navigation diagram. [U2, 00:03]\n- We could consider the high contrast option. [U3, 00:07]\n- Should we ask someone to prepare the screen mock-ups? [U4, 00:10]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- No decision was made and we have not assigned any tasks. [U5, 00:13]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review interface design.\n- U2 · 00:03 · Speaker 2 · The main issue today is the navigation diagram.\n- U3 · 00:07 · Speaker 1 · We could consider the high contrast option.\n- U4 · 00:10 · Speaker 2 · Should we ask someone to prepare the screen mock-ups?\n- U5 · 00:13 · Speaker 1 · No decision was made and we have not assigned any tasks.\n"
+}

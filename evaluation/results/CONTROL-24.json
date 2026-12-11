@@ -1,0 +1,342 @@
+{
+  "recording": {
+    "filename": "CONTROL-24.wav",
+    "label": "Library workshop · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "664b903e58fc981751142b1f12ba5cbfb727aa26f2138835733b045d4b4da5c0",
+    "duration_s": 15.8256875,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 8.2320625,
+        "speaker": 0,
+        "text": "We approved a video recording yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 8.9320625,
+        "end": 12.8785625,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 13.5785625,
+        "end": 15.1256875,
+        "speaker": 1,
+        "text": "I will send the attendance sheet.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 15.826,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.079,
+      "diarization_s": 0.727,
+      "transcription_s": 4.402,
+      "llm_and_checks_s": 5.909
+    },
+    "speaker_turns": [
+      {
+        "start": 0.672,
+        "end": 2.815,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.676,
+        "end": 5.347,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.005,
+        "end": 8.182,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 8.907,
+        "end": 12.873,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 13.463,
+        "end": 15.1,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.7,
+        "speaker": null,
+        "text": "We are meeting to review the training workshop."
+      },
+      {
+        "id": 2,
+        "start": 3.8,
+        "end": 5.16,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the slides."
+      },
+      {
+        "id": 3,
+        "start": 6.06,
+        "end": 7.9,
+        "speaker": "Speaker 1",
+        "text": "We approved a video recording yesterday."
+      },
+      {
+        "id": 4,
+        "start": 8.82,
+        "end": 9.8,
+        "speaker": "Speaker 2",
+        "text": "That was cancelled."
+      },
+      {
+        "id": 5,
+        "start": 10.28,
+        "end": 12.74,
+        "speaker": "Speaker 2",
+        "text": "We have now decided to use the library meeting room."
+      },
+      {
+        "id": 6,
+        "start": 13.46,
+        "end": 15.0,
+        "speaker": "Speaker 2",
+        "text": "I will send the attendance sheet."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the training workshop."
+        },
+        {
+          "evidence_id": 5,
+          "text": "We have now decided to use the library meeting room."
+        },
+        {
+          "evidence_id": 6,
+          "text": "I will send the attendance sheet."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the slides."
+        },
+        {
+          "evidence_id": 4,
+          "text": "That was cancelled."
+        }
+      ],
+      "decisions": [],
+      "actions": [
+        {
+          "evidence_id": 6,
+          "text": "I will send the attendance sheet.",
+          "owner": "Speaker 2",
+          "due": null
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        5
+      ],
+      "discussion": [
+        2,
+        4
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        6
+      ],
+      "open_items": []
+    },
+    "withheld": [
+      {
+        "category": "decisions",
+        "id": 3,
+        "reason": "next utterance revokes commitment"
+      }
+    ],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          5
+        ],
+        "discussion": [
+          2,
+          4
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          6
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-24.wav",
+    "kind": "Controlled",
+    "label": "Library workshop · Reversed outcome",
+    "sha256": "664b903e58fc981751142b1f12ba5cbfb727aa26f2138835733b045d4b4da5c0",
+    "duration_s": 15.826,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.079,
+      "diarization_s": 0.727,
+      "transcription_s": 4.402,
+      "llm_and_checks_s": 5.909
+    },
+    "withheld": 1,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 2,
+      "decisions": 0,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 1,
+      "words": 40
+    },
+    "der": {
+      "miss": 12,
+      "false_alarm": 11,
+      "confusion": 0,
+      "reference_frames": 581
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [
+        4
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        3,
+        4
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 4,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the training workshop. The main issue today is the slides. We approved a video recording yesterday. That was canceled. We have now decided to use the library meeting room. I will send the attendance sheet.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 8.2320625,
+        "speaker": 0,
+        "text": "We approved a video recording yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 8.9320625,
+        "end": 12.8785625,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 13.5785625,
+        "end": 15.1256875,
+        "speaker": 1,
+        "text": "I will send the attendance sheet.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-24.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the training workshop. [U1, 00:00]\n- We have now decided to use the library meeting room. [U5, 00:10]\n- I will send the attendance sheet. [U6, 00:13]\n\n## Discussion\n\n- The main issue today is the slides. [U2, 00:03]\n- That was cancelled. [U4, 00:08]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\n- I will send the attendance sheet. [U6, 00:13] · Owner: Speaker 2 · Due: Unstated\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the training workshop.\n- U2 · 00:03 · Speaker 2 · The main issue today is the slides.\n- U3 · 00:06 · Speaker 1 · We approved a video recording yesterday.\n- U4 · 00:08 · Speaker 2 · That was cancelled.\n- U5 · 00:10 · Speaker 2 · We have now decided to use the library meeting room.\n- U6 · 00:13 · Speaker 2 · I will send the attendance sheet.\n"
+}

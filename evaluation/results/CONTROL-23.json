@@ -1,0 +1,330 @@
+{
+  "recording": {
+    "filename": "CONTROL-23.wav",
+    "label": "Library workshop · Named assignment",
+    "kind": "Controlled",
+    "sha256": "5d7ae170167a80164e465566927ce0daa238b110423e69315b5d999ba4f34963",
+    "duration_s": 15.699375,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 9.0954375,
+        "speaker": 0,
+        "text": "Our final decision is to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.7954375,
+        "end": 12.29625,
+        "speaker": 0,
+        "text": "Maya will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Monday"
+      },
+      {
+        "start": 12.99625,
+        "end": 14.999375,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 15.699,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 0.598,
+      "transcription_s": 4.454,
+      "llm_and_checks_s": 8.462
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 2.866,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.693,
+        "end": 5.347,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.005,
+        "end": 8.992,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.751,
+        "end": 12.265,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.957,
+        "end": 14.999,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.7,
+        "speaker": null,
+        "text": "We are meeting to review the training workshop."
+      },
+      {
+        "id": 2,
+        "start": 3.82,
+        "end": 5.16,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the slides."
+      },
+      {
+        "id": 3,
+        "start": 6.04,
+        "end": 9.2,
+        "speaker": "Speaker 1",
+        "text": "Our final decision is to use the library meeting room."
+      },
+      {
+        "id": 4,
+        "start": 9.96,
+        "end": 11.96,
+        "speaker": "Speaker 1",
+        "text": "Maya will send the attendance sheet by Monday."
+      },
+      {
+        "id": 5,
+        "start": 13.0,
+        "end": 14.8,
+        "speaker": "Speaker 2",
+        "text": "There is no other task for this meeting."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the training workshop."
+        },
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the library meeting room."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Maya will send the attendance sheet by Monday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the slides."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the library meeting room."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "Maya will send the attendance sheet by Monday.",
+          "owner": "Maya",
+          "due": "Monday"
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        3
+      ],
+      "discussion": [
+        2
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          3
+        ],
+        "discussion": [
+          2
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-23.wav",
+    "kind": "Controlled",
+    "label": "Library workshop · Named assignment",
+    "sha256": "5d7ae170167a80164e465566927ce0daa238b110423e69315b5d999ba4f34963",
+    "duration_s": 15.699,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 0.598,
+      "transcription_s": 4.454,
+      "llm_and_checks_s": 8.462
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 1,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 0,
+      "words": 41
+    },
+    "der": {
+      "miss": 14,
+      "false_alarm": 7,
+      "confusion": 0,
+      "reference_frames": 575
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the training workshop. The main issue today is the slides. Our final decision is to use the library meeting room. Maya will send the attendance sheet by Monday. There is no other task for this meeting.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 9.0954375,
+        "speaker": 0,
+        "text": "Our final decision is to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.7954375,
+        "end": 12.29625,
+        "speaker": 0,
+        "text": "Maya will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Monday"
+      },
+      {
+        "start": 12.99625,
+        "end": 14.999375,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-23.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the training workshop. [U1, 00:00]\n- Our final decision is to use the library meeting room. [U3, 00:06]\n- Maya will send the attendance sheet by Monday. [U4, 00:09]\n\n## Discussion\n\n- The main issue today is the slides. [U2, 00:03]\n\n## Decisions\n\n- Our final decision is to use the library meeting room. [U3, 00:06]\n\n## Action items\n\n- Maya will send the attendance sheet by Monday. [U4, 00:09] · Owner: Maya · Due: Monday\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the training workshop.\n- U2 · 00:03 · Speaker 2 · The main issue today is the slides.\n- U3 · 00:06 · Speaker 1 · Our final decision is to use the library meeting room.\n- U4 · 00:09 · Speaker 1 · Maya will send the attendance sheet by Monday.\n- U5 · 00:13 · Speaker 2 · There is no other task for this meeting.\n"
+}

@@ -1,0 +1,216 @@
+{
+  "recording": {
+    "filename": "AMI-ES2004b.wav",
+    "label": "AMI ES2004b · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "ce6be8e94c9ecc49467340befe23ac29f53f71bf14308cfc0ae4ed19d5dc60c7",
+    "duration_s": 55.0,
+    "recording_id": "ES2004b",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004b/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.067,
+      "diarization_s": 2.311,
+      "transcription_s": 4.064,
+      "llm_and_checks_s": 8.216000000000001
+    },
+    "speaker_turns": [
+      {
+        "start": 2.005,
+        "end": 4.756,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 26.423,
+        "end": 28.735,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 31.739,
+        "end": 43.957,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 45.307,
+        "end": 46.994,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 47.348,
+        "end": 47.99,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 50.926,
+        "end": 53.963,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 3.47,
+        "end": 4.71,
+        "speaker": "Speaker 1",
+        "text": "Okay, that's fine."
+      },
+      {
+        "id": 2,
+        "start": 32.14,
+        "end": 32.44,
+        "speaker": "Speaker 1",
+        "text": "Right, okay."
+      },
+      {
+        "id": 3,
+        "start": 40.01,
+        "end": 41.69,
+        "speaker": "Speaker 1",
+        "text": "Right, our agenda for today,"
+      },
+      {
+        "id": 4,
+        "start": 42.59,
+        "end": 43.63,
+        "speaker": "Speaker 1",
+        "text": "do you want us to give you a second?"
+      },
+      {
+        "id": 5,
+        "start": 45.23,
+        "end": 46.43,
+        "speaker": "Speaker 1",
+        "text": "No, that's okay, sorry."
+      },
+      {
+        "id": 6,
+        "start": 50.76,
+        "end": 53.4,
+        "speaker": "Speaker 1",
+        "text": "I'll go over what we decided last meeting."
+      }
+    ],
+    "minutes": {
+      "summary": [],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2004b.wav",
+    "kind": "AMI",
+    "label": "AMI ES2004b · 00:35–01:30",
+    "sha256": "ce6be8e94c9ecc49467340befe23ac29f53f71bf14308cfc0ae4ed19d5dc60c7",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.067,
+      "diarization_s": 2.311,
+      "transcription_s": 4.064,
+      "llm_and_checks_s": 8.216000000000001
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 0,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 0,
+    "wer": {
+      "errors": 29,
+      "words": 60
+    },
+    "der": {
+      "miss": 384,
+      "false_alarm": 129,
+      "confusion": 47,
+      "reference_frames": 1390
+    }
+  },
+  "reference": {
+    "text": "Alright , okay . Okay , that's fine . Oh God . Are we done ? Right , okay um , this is our second meeting and I might be a bit all over the place . Um , right our agenda for today , do you want us to give you a second ? Uh , no that's okay , sorry Okay . , um I'll go over what we decided last meeting , Mm-hmm .",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 12.685000000000002,
+        "end": 14.283999999999999
+      },
+      {
+        "speaker": "D",
+        "start": 45.016000000000005,
+        "end": 47.31999999999999
+      },
+      {
+        "speaker": "C",
+        "start": 37.604,
+        "end": 38.69799999999999
+      },
+      {
+        "speaker": "B",
+        "start": 1.7409999999999997,
+        "end": 5.1640000000000015
+      },
+      {
+        "speaker": "B",
+        "start": 20.336,
+        "end": 21.573
+      },
+      {
+        "speaker": "B",
+        "start": 31.784000000000006,
+        "end": 44.269999999999996
+      },
+      {
+        "speaker": "B",
+        "start": 46.245000000000005,
+        "end": 48.536
+      },
+      {
+        "speaker": "B",
+        "start": 50.855999999999995,
+        "end": 53.742999999999995
+      },
+      {
+        "speaker": "A",
+        "start": 54.104,
+        "end": 54.553
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2004b.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\nNo supported entries identified.\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:03 · Speaker 1 · Okay, that's fine.\n- U2 · 00:32 · Speaker 1 · Right, okay.\n- U3 · 00:40 · Speaker 1 · Right, our agenda for today,\n- U4 · 00:42 · Speaker 1 · do you want us to give you a second?\n- U5 · 00:45 · Speaker 1 · No, that's okay, sorry.\n- U6 · 00:50 · Speaker 1 · I'll go over what we decided last meeting.\n"
+}

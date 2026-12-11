@@ -1,0 +1,269 @@
+{
+  "recording": {
+    "filename": "AMI-IS1009d.wav",
+    "label": "AMI IS1009d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "b40993b115a6c9e3e5d5d57c9f894472273e28fd2f6da65e5894391e4ba99f64",
+    "duration_s": 55.0,
+    "recording_id": "IS1009d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009d/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.106,
+      "diarization_s": 4.717,
+      "transcription_s": 12.721,
+      "llm_and_checks_s": 24.91
+    },
+    "speaker_turns": [
+      {
+        "start": 4.418,
+        "end": 7.422,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 8.165,
+        "end": 19.505,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 20.753,
+        "end": 54.976,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 4.02,
+        "end": 6.0,
+        "speaker": null,
+        "text": "Well, hi everyone again."
+      },
+      {
+        "id": 2,
+        "start": 6.0,
+        "end": 6.58,
+        "speaker": "Speaker 1",
+        "text": "Hello."
+      },
+      {
+        "id": 3,
+        "start": 7.2,
+        "end": 7.2,
+        "speaker": "Speaker 1",
+        "text": "Hello"
+      },
+      {
+        "id": 4,
+        "start": 8.64,
+        "end": 19.62,
+        "speaker": "Speaker 1",
+        "text": "Like before we I have to renew the meetings from then the minutes from the last meeting and So here we go"
+      },
+      {
+        "id": 5,
+        "start": 21.22,
+        "end": 28.42,
+        "speaker": "Speaker 1",
+        "text": "It was discussed in the last meeting which was opened by the presentation from the interface"
+      },
+      {
+        "id": 6,
+        "start": 30.24,
+        "end": 31.16,
+        "speaker": "Speaker 1",
+        "text": "Designer"
+      },
+      {
+        "id": 7,
+        "start": 33.16,
+        "end": 43.32,
+        "speaker": "Speaker 1",
+        "text": "that looks would be very important on this new remote and it is to send messages of course to the TV."
+      },
+      {
+        "id": 8,
+        "start": 44.12,
+        "end": 49.72,
+        "speaker": "Speaker 1",
+        "text": "It should have nine channel buttons and next button, volume buttons, subtitle buttons,"
+      },
+      {
+        "id": 9,
+        "start": 50.54,
+        "end": 54.4,
+        "speaker": "Speaker 1",
+        "text": "switch to control, features, color contrast, sharpness etc."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 4,
+          "text": "Like before we I have to renew the meetings from then the minutes from the last meeting and So here we go"
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 5,
+          "text": "It was discussed in the last meeting which was opened by the presentation from the interface"
+        },
+        {
+          "evidence_id": 6,
+          "text": "Designer"
+        },
+        {
+          "evidence_id": 7,
+          "text": "that looks would be very important on this new remote and it is to send messages of course to the TV."
+        },
+        {
+          "evidence_id": 8,
+          "text": "It should have nine channel buttons and next button, volume buttons, subtitle buttons,"
+        },
+        {
+          "evidence_id": 9,
+          "text": "switch to control, features, color contrast, sharpness etc."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        4
+      ],
+      "discussion": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          4
+        ],
+        "discussion": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-IS1009d.wav",
+    "kind": "AMI",
+    "label": "AMI IS1009d · 00:35–01:30",
+    "sha256": "b40993b115a6c9e3e5d5d57c9f894472273e28fd2f6da65e5894391e4ba99f64",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.106,
+      "diarization_s": 4.717,
+      "transcription_s": 12.721,
+      "llm_and_checks_s": 24.91
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 1,
+      "discussion": 5,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 19,
+      "words": 100
+    },
+    "der": {
+      "miss": 255,
+      "false_alarm": 44,
+      "confusion": 52,
+      "reference_frames": 2639
+    }
+  },
+  "reference": {
+    "text": "Well hi everyone again Hello Hello . . . Hello Um like before we uh I have to redo the meetings from n th the minutes from the last meeting Mm-hmm . and so here we go . Uh it was discussed in the last meeting uh which was opened by the presentation from the interface um Designer designer . that uh looks would be very important on this new remote and um it is to send messages of course to the T_V_ . It should have nine channel buttons , a next button , volume buttons , subtitle buttons , switch to control features , colour contrast , sharpness etcetera .",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 4.134999999999998,
+        "end": 6.374000000000002
+      },
+      {
+        "speaker": "A",
+        "start": 8.04,
+        "end": 19.432000000000002
+      },
+      {
+        "speaker": "A",
+        "start": 20.887999999999998,
+        "end": 29.671999999999997
+      },
+      {
+        "speaker": "A",
+        "start": 30.375,
+        "end": 55.0
+      },
+      {
+        "speaker": "D",
+        "start": 5.960000000000001,
+        "end": 8.216000000000001
+      },
+      {
+        "speaker": "D",
+        "start": 15.863999999999997,
+        "end": 16.392000000000003
+      },
+      {
+        "speaker": "D",
+        "start": 32.29600000000001,
+        "end": 32.712
+      },
+      {
+        "speaker": "C",
+        "start": 6.091000000000001,
+        "end": 6.600000000000001
+      },
+      {
+        "speaker": "B",
+        "start": 6.116999999999997,
+        "end": 6.68
+      },
+      {
+        "speaker": "B",
+        "start": 30.616,
+        "end": 32.056
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-IS1009d.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Like before we I have to renew the meetings from then the minutes from the last meeting and So here we go [U4, 00:08]\n\n## Discussion\n\n- It was discussed in the last meeting which was opened by the presentation from the interface [U5, 00:21]\n- Designer [U6, 00:30]\n- that looks would be very important on this new remote and it is to send messages of course to the TV. [U7, 00:33]\n- It should have nine channel buttons and next button, volume buttons, subtitle buttons, [U8, 00:44]\n- switch to control, features, color contrast, sharpness etc. [U9, 00:50]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:04 · Unclear speaker · Well, hi everyone again.\n- U2 · 00:06 · Speaker 1 · Hello.\n- U3 · 00:07 · Speaker 1 · Hello\n- U4 · 00:08 · Speaker 1 · Like before we I have to renew the meetings from then the minutes from the last meeting and So here we go\n- U5 · 00:21 · Speaker 1 · It was discussed in the last meeting which was opened by the presentation from the interface\n- U6 · 00:30 · Speaker 1 · Designer\n- U7 · 00:33 · Speaker 1 · that looks would be very important on this new remote and it is to send messages of course to the TV.\n- U8 · 00:44 · Speaker 1 · It should have nine channel buttons and next button, volume buttons, subtitle buttons,\n- U9 · 00:50 · Speaker 1 · switch to control, features, color contrast, sharpness etc.\n"
+}

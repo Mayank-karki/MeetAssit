@@ -1,0 +1,277 @@
+{
+  "recording": {
+    "filename": "AMI-IS1009a.wav",
+    "label": "AMI IS1009a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "f83f2665a303951295a7822029d8bffa693c8370537b2efbedafec98d6853fb6",
+    "duration_s": 55.0,
+    "recording_id": "IS1009a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009a/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.098,
+      "diarization_s": 3.455,
+      "transcription_s": 8.552,
+      "llm_and_checks_s": 12.765
+    },
+    "speaker_turns": [
+      {
+        "start": 19.96,
+        "end": 31.587,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 26.896,
+        "end": 27.537,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 31.587,
+        "end": 46.437,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 41.122,
+        "end": 41.476,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 46.066,
+        "end": 46.69,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 46.69,
+        "end": 47.213,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 48.293,
+        "end": 54.976,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 52.478,
+        "end": 52.867,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 19.82,
+        "end": 21.5,
+        "speaker": "Speaker 1",
+        "text": "Okay, okay, everybody ready?"
+      },
+      {
+        "id": 2,
+        "start": 21.94,
+        "end": 22.68,
+        "speaker": "Speaker 1",
+        "text": "I think so."
+      },
+      {
+        "id": 3,
+        "start": 23.24,
+        "end": 30.24,
+        "speaker": "Speaker 1",
+        "text": "I think the first thing we do is introduce ourselves Yeah, that's a good man with name and what your function is."
+      },
+      {
+        "id": 4,
+        "start": 30.24,
+        "end": 31.68,
+        "speaker": "Speaker 1",
+        "text": "So maybe we start"
+      },
+      {
+        "id": 5,
+        "start": 31.68,
+        "end": 36.32,
+        "speaker": "Speaker 2",
+        "text": "with you Yeah, my name is Francina and I'm an user interface."
+      },
+      {
+        "id": 6,
+        "start": 36.48,
+        "end": 45.84,
+        "speaker": "Speaker 2",
+        "text": "My role is The main responsibilities user interface and my role is to design a television remote control"
+      },
+      {
+        "id": 7,
+        "start": 46.58,
+        "end": 47.06,
+        "speaker": "Speaker 2",
+        "text": "Okay"
+      },
+      {
+        "id": 8,
+        "start": 48.34,
+        "end": 49.96,
+        "speaker": "Speaker 3",
+        "text": "And I'm a marketing person."
+      },
+      {
+        "id": 9,
+        "start": 50.34,
+        "end": 54.56,
+        "speaker": "Speaker 3",
+        "text": "I want to figure out how to sell them and your name is my name is Eileen"
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 3,
+          "text": "I think the first thing we do is introduce ourselves Yeah, that's a good man with name and what your function is."
+        },
+        {
+          "evidence_id": 4,
+          "text": "So maybe we start"
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        3,
+        4
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          3,
+          4
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-IS1009a.wav",
+    "kind": "AMI",
+    "label": "AMI IS1009a · 00:35–01:30",
+    "sha256": "f83f2665a303951295a7822029d8bffa693c8370537b2efbedafec98d6853fb6",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.098,
+      "diarization_s": 3.455,
+      "transcription_s": 8.552,
+      "llm_and_checks_s": 12.765
+    },
+    "withheld": 0,
+    "speaker_count": 3,
+    "entries": {
+      "summary": 2,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 2,
+    "wer": {
+      "errors": 19,
+      "words": 99
+    },
+    "der": {
+      "miss": 120,
+      "false_alarm": 109,
+      "confusion": 181,
+      "reference_frames": 1796
+    }
+  },
+  "reference": {
+    "text": "Okay Okay . Everybody . ready Yeah . I think so ? Uh . I think the first thing we do is introduce ourselves Yeah , that's a good and plan . everybody's name and what your function is ? So maybe we start Okay with you ? . Yeah , my name is Francina . And I'm uh an user interface my role is uh the main responsibility is user interface Mm-hmm . . And my role is to design uh a television remote control . Mm-hmm . Okay . And I'm a marketing person . I wanna figure out how to sell them . Mm-hmm . And your name is ? My name is Eileen .",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 19.927999999999997,
+        "end": 25.880000000000003
+      },
+      {
+        "speaker": "A",
+        "start": 26.984,
+        "end": 32.328
+      },
+      {
+        "speaker": "A",
+        "start": 41.048,
+        "end": 41.528000000000006
+      },
+      {
+        "speaker": "A",
+        "start": 46.007999999999996,
+        "end": 47.19199999999999
+      },
+      {
+        "speaker": "A",
+        "start": 52.42400000000001,
+        "end": 53.623999999999995
+      },
+      {
+        "speaker": "C",
+        "start": 21.863999999999997,
+        "end": 22.088
+      },
+      {
+        "speaker": "B",
+        "start": 31.608000000000004,
+        "end": 45.879999999999995
+      },
+      {
+        "speaker": "D",
+        "start": 20.68,
+        "end": 21.101999999999997
+      },
+      {
+        "speaker": "D",
+        "start": 22.232,
+        "end": 22.744
+      },
+      {
+        "speaker": "D",
+        "start": 26.311999999999998,
+        "end": 27.637
+      },
+      {
+        "speaker": "D",
+        "start": 48.024,
+        "end": 51.976
+      },
+      {
+        "speaker": "D",
+        "start": 53.688,
+        "end": 54.727999999999994
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-IS1009a.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- I think the first thing we do is introduce ourselves Yeah, that's a good man with name and what your function is. [U3, 00:23]\n- So maybe we start [U4, 00:30]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:19 · Speaker 1 · Okay, okay, everybody ready?\n- U2 · 00:21 · Speaker 1 · I think so.\n- U3 · 00:23 · Speaker 1 · I think the first thing we do is introduce ourselves Yeah, that's a good man with name and what your function is.\n- U4 · 00:30 · Speaker 1 · So maybe we start\n- U5 · 00:31 · Speaker 2 · with you Yeah, my name is Francina and I'm an user interface.\n- U6 · 00:36 · Speaker 2 · My role is The main responsibilities user interface and my role is to design a television remote control\n- U7 · 00:46 · Speaker 2 · Okay\n- U8 · 00:48 · Speaker 3 · And I'm a marketing person.\n- U9 · 00:50 · Speaker 3 · I want to figure out how to sell them and your name is my name is Eileen\n"
+}

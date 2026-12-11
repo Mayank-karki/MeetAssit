@@ -1,0 +1,307 @@
+{
+  "recording": {
+    "filename": "CONTROL-04.wav",
+    "label": "Design review · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "9287a39848350258c1463ead9a651a60e253b2325e5b26f39d14d3f65842fe7c",
+    "duration_s": 17.9064375,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.55175,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.25175,
+        "end": 9.8075,
+        "speaker": 0,
+        "text": "We approved the high contrast option yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 10.5075,
+        "end": 14.4778125,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 15.1778125,
+        "end": 17.2064375,
+        "speaker": 1,
+        "text": "I will prepare the screen mockups.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.906,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.08,
+      "diarization_s": 0.83,
+      "transcription_s": 4.199,
+      "llm_and_checks_s": 4.023
+    },
+    "speaker_turns": [
+      {
+        "start": 0.672,
+        "end": 3.018,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.743,
+        "end": 6.46,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 7.237,
+        "end": 9.785,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 10.493,
+        "end": 14.442,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 15.1,
+        "end": 17.159,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 11.5,
+        "speaker": null,
+        "text": "We are meeting to review interface design the main issue today is the navigation diagram We approved the high contrast option yesterday That was cancelled."
+      },
+      {
+        "id": 2,
+        "start": 11.8,
+        "end": 14.28,
+        "speaker": "Speaker 2",
+        "text": "We have now decided to use the compact layout."
+      },
+      {
+        "id": 3,
+        "start": 14.74,
+        "end": 16.98,
+        "speaker": "Speaker 2",
+        "text": "I will prepare the screen mock-ups"
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review interface design the main issue today is the navigation diagram We approved the high contrast option yesterday That was cancelled."
+        },
+        {
+          "evidence_id": 2,
+          "text": "We have now decided to use the compact layout."
+        },
+        {
+          "evidence_id": 3,
+          "text": "I will prepare the screen mock-ups"
+        }
+      ],
+      "discussion": [],
+      "decisions": [
+        {
+          "evidence_id": 2,
+          "text": "We have now decided to use the compact layout."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 3,
+          "text": "I will prepare the screen mock-ups",
+          "owner": "Speaker 2",
+          "due": null
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2
+      ],
+      "discussion": [],
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2
+        ],
+        "discussion": [],
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-04.wav",
+    "kind": "Controlled",
+    "label": "Design review · Reversed outcome",
+    "sha256": "9287a39848350258c1463ead9a651a60e253b2325e5b26f39d14d3f65842fe7c",
+    "duration_s": 17.906,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.08,
+      "diarization_s": 0.83,
+      "transcription_s": 4.199,
+      "llm_and_checks_s": 4.023
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 0,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 5,
+    "wer": {
+      "errors": 3,
+      "words": 40
+    },
+    "der": {
+      "miss": 11,
+      "false_alarm": 6,
+      "confusion": 0,
+      "reference_frames": 685
+    },
+    "matched_turns": {
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": [],
+      "summary": [
+        1,
+        3,
+        4
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 2,
+        "fp": 1,
+        "fn": 1
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 4,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review interface design. The main issue today is the navigation diagram. We approved the high contrast option yesterday. That was canceled. We have now decided to use the compact layout. I will prepare the screen mockups.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.55175,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.25175,
+        "end": 9.8075,
+        "speaker": 0,
+        "text": "We approved the high contrast option yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 10.5075,
+        "end": 14.4778125,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 15.1778125,
+        "end": 17.2064375,
+        "speaker": 1,
+        "text": "I will prepare the screen mockups.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-04.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review interface design the main issue today is the navigation diagram We approved the high contrast option yesterday That was cancelled. [U1, 00:00]\n- We have now decided to use the compact layout. [U2, 00:11]\n- I will prepare the screen mock-ups [U3, 00:14]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\n- We have now decided to use the compact layout. [U2, 00:11]\n\n## Action items\n\n- I will prepare the screen mock-ups [U3, 00:14] · Owner: Speaker 2 · Due: Unstated\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review interface design the main issue today is the navigation diagram We approved the high contrast option yesterday That was cancelled.\n- U2 · 00:11 · Speaker 2 · We have now decided to use the compact layout.\n- U3 · 00:14 · Speaker 2 · I will prepare the screen mock-ups\n"
+}

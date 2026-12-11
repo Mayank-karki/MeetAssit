@@ -1,0 +1,307 @@
+{
+  "recording": {
+    "filename": "CONTROL-22.wav",
+    "label": "Library workshop · Open proposals",
+    "kind": "Controlled",
+    "sha256": "7eab4f6ab86ff8a2071d71fde47df5eceef06a55f5967b3699bbc62a27a34dc4",
+    "duration_s": 15.9795,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 7.962375,
+        "speaker": 0,
+        "text": "We could consider a video recording.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 8.662375,
+        "end": 11.3765625,
+        "speaker": 1,
+        "text": "Should we ask someone to send the attendance sheet?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 12.0765625,
+        "end": 15.2795,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 15.979,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 0.579,
+      "transcription_s": 4.517,
+      "llm_and_checks_s": 5.759
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 2.849,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.676,
+        "end": 5.363,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.005,
+        "end": 7.912,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 8.637,
+        "end": 11.371,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 12.029,
+        "end": 15.252,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.7,
+        "speaker": null,
+        "text": "We are meeting to review the training workshop."
+      },
+      {
+        "id": 2,
+        "start": 3.82,
+        "end": 5.16,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the slides."
+      },
+      {
+        "id": 3,
+        "start": 6.06,
+        "end": 7.7,
+        "speaker": "Speaker 1",
+        "text": "We could consider a video recording."
+      },
+      {
+        "id": 4,
+        "start": 8.78,
+        "end": 11.24,
+        "speaker": "Speaker 2",
+        "text": "Should we ask someone to send the attendance sheet?"
+      },
+      {
+        "id": 5,
+        "start": 12.02,
+        "end": 14.92,
+        "speaker": "Speaker 1",
+        "text": "No decision was made and we have not assigned any tasks."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the training workshop."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the slides."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We could consider a video recording."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to send the attendance sheet?"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to send the attendance sheet?"
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [
+        2,
+        3,
+        4
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        4
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [
+          2,
+          3,
+          4
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          4
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-22.wav",
+    "kind": "Controlled",
+    "label": "Library workshop · Open proposals",
+    "sha256": "7eab4f6ab86ff8a2071d71fde47df5eceef06a55f5967b3699bbc62a27a34dc4",
+    "duration_s": 15.979,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.071,
+      "diarization_s": 0.579,
+      "transcription_s": 4.517,
+      "llm_and_checks_s": 5.759
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 1,
+      "discussion": 3,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 5,
+    "wer": {
+      "errors": 0,
+      "words": 41
+    },
+    "der": {
+      "miss": 10,
+      "false_alarm": 8,
+      "confusion": 0,
+      "reference_frames": 589
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        3
+      ],
+      "summary": [
+        0
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      },
+      "summary": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "fields": []
+  },
+  "reference": {
+    "text": "We are meeting to review the training workshop. The main issue today is the slides. We could consider a video recording. Should we ask someone to send the attendance sheet? No decision was made and we have not assigned any tasks.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 7.962375,
+        "speaker": 0,
+        "text": "We could consider a video recording.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 8.662375,
+        "end": 11.3765625,
+        "speaker": 1,
+        "text": "Should we ask someone to send the attendance sheet?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 12.0765625,
+        "end": 15.2795,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-22.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the training workshop. [U1, 00:00]\n\n## Discussion\n\n- The main issue today is the slides. [U2, 00:03]\n- We could consider a video recording. [U3, 00:06]\n- Should we ask someone to send the attendance sheet? [U4, 00:08]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- Should we ask someone to send the attendance sheet? [U4, 00:08]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the training workshop.\n- U2 · 00:03 · Speaker 2 · The main issue today is the slides.\n- U3 · 00:06 · Speaker 1 · We could consider a video recording.\n- U4 · 00:08 · Speaker 2 · Should we ask someone to send the attendance sheet?\n- U5 · 00:12 · Speaker 1 · No decision was made and we have not assigned any tasks.\n"
+}

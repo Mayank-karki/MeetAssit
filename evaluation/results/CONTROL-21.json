@@ -1,0 +1,330 @@
+{
+  "recording": {
+    "filename": "CONTROL-21.wav",
+    "label": "Library workshop · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "2ab9c76224cbd00b57180efaa7fe02c94bc36c1f948c986808886809910cb174",
+    "duration_s": 14.402625,
+    "voices": [
+      "Karen",
+      "Aman"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 8.6616875,
+        "speaker": 0,
+        "text": "We have decided to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.3616875,
+        "end": 11.3666875,
+        "speaker": 1,
+        "text": "I will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Monday"
+      },
+      {
+        "start": 12.0666875,
+        "end": 13.702625,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 14.403,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.474,
+      "transcription_s": 4.287,
+      "llm_and_checks_s": 6.075
+    },
+    "speaker_turns": [
+      {
+        "start": 0.672,
+        "end": 2.849,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.676,
+        "end": 5.347,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.005,
+        "end": 8.587,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.295,
+        "end": 11.354,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 12.029,
+        "end": 13.632,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.7,
+        "speaker": null,
+        "text": "We are meeting to review the training workshop."
+      },
+      {
+        "id": 2,
+        "start": 3.8,
+        "end": 5.14,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the slides."
+      },
+      {
+        "id": 3,
+        "start": 6.02,
+        "end": 8.46,
+        "speaker": "Speaker 1",
+        "text": "We have decided to use the library meeting room."
+      },
+      {
+        "id": 4,
+        "start": 9.34,
+        "end": 11.18,
+        "speaker": "Speaker 2",
+        "text": "I will send the attendance sheet by Monday."
+      },
+      {
+        "id": 5,
+        "start": 12.04,
+        "end": 13.44,
+        "speaker": "Speaker 1",
+        "text": "We can stop here for today."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the training workshop."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We have decided to use the library meeting room."
+        },
+        {
+          "evidence_id": 4,
+          "text": "I will send the attendance sheet by Monday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the slides."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "We have decided to use the library meeting room."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "I will send the attendance sheet by Monday.",
+          "owner": "Speaker 2",
+          "due": "Monday"
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        3
+      ],
+      "discussion": [
+        2
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          3
+        ],
+        "discussion": [
+          2
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-21.wav",
+    "kind": "Controlled",
+    "label": "Library workshop · Confirmed outcome",
+    "sha256": "2ab9c76224cbd00b57180efaa7fe02c94bc36c1f948c986808886809910cb174",
+    "duration_s": 14.403,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.474,
+      "transcription_s": 4.287,
+      "llm_and_checks_s": 6.075
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 1,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 0,
+      "words": 38
+    },
+    "der": {
+      "miss": 14,
+      "false_alarm": 8,
+      "confusion": 0,
+      "reference_frames": 510
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the training workshop. The main issue today is the slides. We have decided to use the library meeting room. I will send the attendance sheet by Monday. We can stop here for today.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.981375,
+        "speaker": 0,
+        "text": "We are meeting to review the training workshop.",
+        "salient": true
+      },
+      {
+        "start": 3.681375,
+        "end": 5.3320625,
+        "speaker": 1,
+        "text": "The main issue today is the slides.",
+        "salient": false
+      },
+      {
+        "start": 6.0320625,
+        "end": 8.6616875,
+        "speaker": 0,
+        "text": "We have decided to use the library meeting room.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.3616875,
+        "end": 11.3666875,
+        "speaker": 1,
+        "text": "I will send the attendance sheet by Monday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Monday"
+      },
+      {
+        "start": 12.0666875,
+        "end": 13.702625,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-21.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the training workshop. [U1, 00:00]\n- We have decided to use the library meeting room. [U3, 00:06]\n- I will send the attendance sheet by Monday. [U4, 00:09]\n\n## Discussion\n\n- The main issue today is the slides. [U2, 00:03]\n\n## Decisions\n\n- We have decided to use the library meeting room. [U3, 00:06]\n\n## Action items\n\n- I will send the attendance sheet by Monday. [U4, 00:09] · Owner: Speaker 2 · Due: Monday\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the training workshop.\n- U2 · 00:03 · Speaker 2 · The main issue today is the slides.\n- U3 · 00:06 · Speaker 1 · We have decided to use the library meeting room.\n- U4 · 00:09 · Speaker 2 · I will send the attendance sheet by Monday.\n- U5 · 00:12 · Speaker 1 · We can stop here for today.\n"
+}

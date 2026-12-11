@@ -1,0 +1,284 @@
+{
+  "recording": {
+    "filename": "AMI-ES2002a.wav",
+    "label": "AMI ES2002a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "d89f605f13d18ae40e54834c44386ba972084ea1eff1bc00df2ef2c844378e0a",
+    "duration_s": 55.0,
+    "recording_id": "ES2002a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002a/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.063,
+      "diarization_s": 3.365,
+      "transcription_s": 7.486,
+      "llm_and_checks_s": 7.776
+    },
+    "speaker_turns": [
+      {
+        "start": 3.119,
+        "end": 4.064,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.84,
+        "end": 7.962,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 9.785,
+        "end": 11.084,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 13.16,
+        "end": 13.987,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 15.387,
+        "end": 16.096,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 18.526,
+        "end": 19.133,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 20.939,
+        "end": 42.404,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 42.404,
+        "end": 45.661,
+        "speaker": "Speaker 3"
+      },
+      {
+        "start": 45.779,
+        "end": 46.268,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 47.062,
+        "end": 49.475,
+        "speaker": "Speaker 4"
+      },
+      {
+        "start": 50.943,
+        "end": 51.702,
+        "speaker": "Speaker 4"
+      },
+      {
+        "start": 51.702,
+        "end": 53.677,
+        "speaker": "Speaker 5"
+      },
+      {
+        "start": 54.301,
+        "end": 54.976,
+        "speaker": "Speaker 3"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 18.34,
+        "end": 18.7,
+        "speaker": "Speaker 2",
+        "text": "Well,"
+      },
+      {
+        "id": 2,
+        "start": 21.85,
+        "end": 37.43,
+        "speaker": "Speaker 2",
+        "text": "this is the kick off meeting for our project, and this is just what we're going to be doing over the next 25 minutes, so first of all, just to kind of make sure that we know each other."
+      },
+      {
+        "id": 3,
+        "start": 37.93,
+        "end": 39.35,
+        "speaker": "Speaker 2",
+        "text": "I'm Laura and I'm the project manager."
+      },
+      {
+        "id": 4,
+        "start": 40.21,
+        "end": 42.33,
+        "speaker": "Speaker 2",
+        "text": "Do you want to introduce yourself again?"
+      },
+      {
+        "id": 5,
+        "start": 42.65,
+        "end": 45.55,
+        "speaker": "Speaker 3",
+        "text": "I'm David and I'm supposed to be an industrial designer."
+      },
+      {
+        "id": 6,
+        "start": 46.91,
+        "end": 51.39,
+        "speaker": "Speaker 4",
+        "text": "I'm Andrew and I'm a marketing expert."
+      },
+      {
+        "id": 7,
+        "start": 52.27,
+        "end": 53.45,
+        "speaker": "Speaker 5",
+        "text": "I'm Greg and I'm a huge interface."
+      },
+      {
+        "id": 8,
+        "start": 54.33,
+        "end": 54.53,
+        "speaker": "Speaker 3",
+        "text": "Great."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 2,
+          "text": "this is the kick off meeting for our project, and this is just what we're going to be doing over the next 25 minutes, so first of all, just to kind of make sure that we know each other."
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        2
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          2
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2002a.wav",
+    "kind": "AMI",
+    "label": "AMI ES2002a · 00:35–01:30",
+    "sha256": "d89f605f13d18ae40e54834c44386ba972084ea1eff1bc00df2ef2c844378e0a",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.063,
+      "diarization_s": 3.365,
+      "transcription_s": 7.486,
+      "llm_and_checks_s": 7.776
+    },
+    "withheld": 0,
+    "speaker_count": 5,
+    "entries": {
+      "summary": 1,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 1,
+    "wer": {
+      "errors": 24,
+      "words": 94
+    },
+    "der": {
+      "miss": 261,
+      "false_alarm": 309,
+      "confusion": 39,
+      "reference_frames": 1880
+    }
+  },
+  "reference": {
+    "text": "Okay . Right . Um well this is the kick-off meeting for our our project . Um and um this is just what we're gonna be doing over the next twenty five minutes Mm-hmm . . Um so first of all , just to kind of make sure that we all know each other , I'm Laura and I'm the project manager . Do Great you . want to introduce yourself again ? Hi , I'm David and I'm supposed to be an industrial designer Okay . . And I'm Andrew and I'm uh our marketing Um expert . I'm Craig and I'm User Interface . Great",
+    "turns": [
+      {
+        "speaker": "B",
+        "start": 15.162999999999997,
+        "end": 16.198
+      },
+      {
+        "speaker": "B",
+        "start": 18.487000000000002,
+        "end": 19.269
+      },
+      {
+        "speaker": "B",
+        "start": 20.415,
+        "end": 42.456
+      },
+      {
+        "speaker": "B",
+        "start": 45.736000000000004,
+        "end": 46.29600000000001
+      },
+      {
+        "speaker": "B",
+        "start": 54.28,
+        "end": 55.0
+      },
+      {
+        "speaker": "D",
+        "start": 31.941999999999993,
+        "end": 32.754999999999995
+      },
+      {
+        "speaker": "D",
+        "start": 39.709999999999994,
+        "end": 40.413
+      },
+      {
+        "speaker": "D",
+        "start": 46.575,
+        "end": 49.57599999999999
+      },
+      {
+        "speaker": "D",
+        "start": 51.048,
+        "end": 51.912000000000006
+      },
+      {
+        "speaker": "A",
+        "start": 42.408,
+        "end": 45.955
+      },
+      {
+        "speaker": "C",
+        "start": 50.509,
+        "end": 53.982
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2002a.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- this is the kick off meeting for our project, and this is just what we're going to be doing over the next 25 minutes, so first of all, just to kind of make sure that we know each other. [U2, 00:21]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:18 · Speaker 2 · Well,\n- U2 · 00:21 · Speaker 2 · this is the kick off meeting for our project, and this is just what we're going to be doing over the next 25 minutes, so first of all, just to kind of make sure that we know each other.\n- U3 · 00:37 · Speaker 2 · I'm Laura and I'm the project manager.\n- U4 · 00:40 · Speaker 2 · Do you want to introduce yourself again?\n- U5 · 00:42 · Speaker 3 · I'm David and I'm supposed to be an industrial designer.\n- U6 · 00:46 · Speaker 4 · I'm Andrew and I'm a marketing expert.\n- U7 · 00:52 · Speaker 5 · I'm Greg and I'm a huge interface.\n- U8 · 00:54 · Speaker 3 · Great.\n"
+}

@@ -1,0 +1,3232 @@
+{
+  "totals": {
+    "Controlled": {
+      "recordings": 30,
+      "completed": 30,
+      "audio_seconds": 497.638,
+      "output_entries": {
+        "summary": 85,
+        "discussion": 51,
+        "decisions": 23,
+        "actions": 24,
+        "open_items": 12
+      },
+      "linked": 195,
+      "withheld": 1,
+      "median_s": 10.915,
+      "min_s": 9.054,
+      "max_s": 16.284,
+      "wer": {
+        "errors": 24,
+        "words": 1194
+      },
+      "der": {
+        "miss": 275,
+        "false_alarm": 443,
+        "reference_frames": 18581,
+        "confusion": 1163
+      },
+      "scored_speech_recordings": 30,
+      "classification": {
+        "decisions": {
+          "tp": 23,
+          "fn": 1
+        },
+        "actions": {
+          "tp": 24
+        },
+        "open_items": {
+          "fp": 3,
+          "fn": 9,
+          "tp": 9
+        },
+        "summary": {
+          "tp": 77,
+          "fp": 8,
+          "fn": 13
+        }
+      },
+      "fields": {
+        "owner_ok": 22,
+        "due_ok": 24,
+        "matched_actions": 24
+      }
+    },
+    "AMI": {
+      "recordings": 20,
+      "completed": 20,
+      "audio_seconds": 1100.0,
+      "output_entries": {
+        "summary": 50,
+        "discussion": 40,
+        "open_items": 11,
+        "decisions": 1
+      },
+      "linked": 102,
+      "withheld": 6,
+      "median_s": 24.793,
+      "min_s": 6.935,
+      "max_s": 42.454,
+      "wer": {
+        "errors": 476,
+        "words": 1800
+      },
+      "der": {
+        "miss": 7155,
+        "false_alarm": 1246,
+        "confusion": 1926,
+        "reference_frames": 42211
+      },
+      "scored_speech_recordings": 20
+    }
+  },
+  "recordings": [
+    {
+      "filename": "CONTROL-01.wav",
+      "kind": "Controlled",
+      "label": "Design review · Confirmed outcome",
+      "sha256": "38fb81eccf58989c1a0491f7e49310eb02212af8330132454e19dea1ef7a03dd",
+      "duration_s": 16.081,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.102,
+        "diarization_s": 1.195,
+        "transcription_s": 5.288,
+        "llm_and_checks_s": 9.699
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 4,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 7,
+      "wer": {
+        "errors": 2,
+        "words": 37
+      },
+      "der": {
+        "miss": 12,
+        "false_alarm": 7,
+        "confusion": 0,
+        "reference_frames": 594
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-02.wav",
+      "kind": "Controlled",
+      "label": "Design review · Open proposals",
+      "sha256": "39e36ceb5308ae6f669ca73a730fa5851b951795e2c079d5d683bcd0b6351059",
+      "duration_s": 17.81,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.095,
+        "diarization_s": 0.807,
+        "transcription_s": 4.398,
+        "llm_and_checks_s": 5.817
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 1,
+        "discussion": 3,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 5,
+      "wer": {
+        "errors": 2,
+        "words": 42
+      },
+      "der": {
+        "miss": 11,
+        "false_alarm": 5,
+        "confusion": 0,
+        "reference_frames": 681
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "summary": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": []
+    },
+    {
+      "filename": "CONTROL-03.wav",
+      "kind": "Controlled",
+      "label": "Design review · Named assignment",
+      "sha256": "b8349f14f240cbab04c8f52758a3ebd7c7bae7f435c999d33242d6c1a3b96878",
+      "duration_s": 16.998,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.073,
+        "diarization_s": 0.76,
+        "transcription_s": 4.417,
+        "llm_and_checks_s": 7.114
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 4,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 7,
+      "wer": {
+        "errors": 2,
+        "words": 40
+      },
+      "der": {
+        "miss": 8,
+        "false_alarm": 8,
+        "confusion": 0,
+        "reference_frames": 640
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-04.wav",
+      "kind": "Controlled",
+      "label": "Design review · Reversed outcome",
+      "sha256": "9287a39848350258c1463ead9a651a60e253b2325e5b26f39d14d3f65842fe7c",
+      "duration_s": 17.906,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.08,
+        "diarization_s": 0.83,
+        "transcription_s": 4.199,
+        "llm_and_checks_s": 4.023
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 0,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 5,
+      "wer": {
+        "errors": 3,
+        "words": 40
+      },
+      "der": {
+        "miss": 11,
+        "false_alarm": 6,
+        "confusion": 0,
+        "reference_frames": 685
+      },
+      "matched_turns": {
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [],
+        "summary": [
+          1,
+          3,
+          4
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 2,
+          "fp": 1,
+          "fn": 1
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 4,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-05.wav",
+      "kind": "Controlled",
+      "label": "Design review · Shared task",
+      "sha256": "5910ef944ab600fc877409b881f0fa30ef897f23f8ff6cec83cdf99a720eccaf",
+      "duration_s": 16.905,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.068,
+        "diarization_s": 0.644,
+        "transcription_s": 5.21,
+        "llm_and_checks_s": 8.863
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 4,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 1
+      },
+      "linked": 9,
+      "wer": {
+        "errors": 2,
+        "words": 39
+      },
+      "der": {
+        "miss": 14,
+        "false_alarm": 9,
+        "confusion": 0,
+        "reference_frames": 635
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-06.wav",
+      "kind": "Controlled",
+      "label": "Lab planning · Confirmed outcome",
+      "sha256": "63f83e1f2b657d463e70a5905ca9898e04680511659e5376899de9cf7f2ba633",
+      "duration_s": 16.179,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.093,
+        "diarization_s": 0.878,
+        "transcription_s": 4.396,
+        "llm_and_checks_s": 8.014
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 4,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 8,
+      "wer": {
+        "errors": 0,
+        "words": 39
+      },
+      "der": {
+        "miss": 5,
+        "false_alarm": 13,
+        "confusion": 0,
+        "reference_frames": 599
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-07.wav",
+      "kind": "Controlled",
+      "label": "Lab planning · Open proposals",
+      "sha256": "41f07b5ab1957864a3779bf2d297ada71380ae8e8bc8854f75c67a8a57e713d1",
+      "duration_s": 17.643,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.072,
+        "diarization_s": 0.988,
+        "transcription_s": 5.068,
+        "llm_and_checks_s": 7.801
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 1,
+        "discussion": 2,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 4,
+      "wer": {
+        "errors": 0,
+        "words": 43
+      },
+      "der": {
+        "miss": 6,
+        "false_alarm": 9,
+        "confusion": 0,
+        "reference_frames": 672
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          2
+        ],
+        "summary": [
+          0
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "summary": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": []
+    },
+    {
+      "filename": "CONTROL-08.wav",
+      "kind": "Controlled",
+      "label": "Lab planning · Named assignment",
+      "sha256": "bc73817f93fc5a304b35b675f22fdc96ec213304f06f99bb8716bd1f9347b6e5",
+      "duration_s": 17.444,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.081,
+        "diarization_s": 1.133,
+        "transcription_s": 4.333,
+        "llm_and_checks_s": 5.681
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 42
+      },
+      "der": {
+        "miss": 2,
+        "false_alarm": 23,
+        "confusion": 0,
+        "reference_frames": 662
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-09.wav",
+      "kind": "Controlled",
+      "label": "Lab planning · Reversed outcome",
+      "sha256": "71ac743f9523c0b5e188b786d60873fa2b2ef9acdd29e0bdc35a85d6252b1e1d",
+      "duration_s": 18.107,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.073,
+        "diarization_s": 0.846,
+        "transcription_s": 4.538,
+        "llm_and_checks_s": 7.094
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 7,
+      "wer": {
+        "errors": 1,
+        "words": 42
+      },
+      "der": {
+        "miss": 4,
+        "false_alarm": 55,
+        "confusion": 0,
+        "reference_frames": 695
+      },
+      "matched_turns": {
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          3,
+          4
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 4,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-10.wav",
+      "kind": "Controlled",
+      "label": "Lab planning · Shared task",
+      "sha256": "761015ad060ccb3e13373cb63313b0af1140f40f4d4392c4b1ed40c39bd8f828",
+      "duration_s": 17.007,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.073,
+        "diarization_s": 0.837,
+        "transcription_s": 4.572,
+        "llm_and_checks_s": 6.874
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 1
+      },
+      "linked": 8,
+      "wer": {
+        "errors": 0,
+        "words": 41
+      },
+      "der": {
+        "miss": 4,
+        "false_alarm": 22,
+        "confusion": 0,
+        "reference_frames": 640
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-11.wav",
+      "kind": "Controlled",
+      "label": "Release planning · Confirmed outcome",
+      "sha256": "f8b98c9bb62d070fdddb027f032633116d39bbc0c82ba6a914fd8cfc916e3a34",
+      "duration_s": 15.097,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.068,
+        "diarization_s": 0.543,
+        "transcription_s": 4.143,
+        "llm_and_checks_s": 6.003
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 37
+      },
+      "der": {
+        "miss": 18,
+        "false_alarm": 8,
+        "confusion": 0,
+        "reference_frames": 545
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-12.wav",
+      "kind": "Controlled",
+      "label": "Release planning · Open proposals",
+      "sha256": "2d5f989f65916119681009d60383976ec51666c2189b1e09d4a2800300148503",
+      "duration_s": 16.561,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.068,
+        "diarization_s": 0.707,
+        "transcription_s": 4.288,
+        "llm_and_checks_s": 5.19
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 1,
+        "discussion": 2,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 4,
+      "wer": {
+        "errors": 0,
+        "words": 41
+      },
+      "der": {
+        "miss": 14,
+        "false_alarm": 6,
+        "confusion": 0,
+        "reference_frames": 618
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          2
+        ],
+        "summary": [
+          0
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "summary": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": []
+    },
+    {
+      "filename": "CONTROL-13.wav",
+      "kind": "Controlled",
+      "label": "Release planning · Named assignment",
+      "sha256": "fd48765d34cef7ebf41cd5e0867efd1d51c9ad1ed4250ba73ae494045628118c",
+      "duration_s": 15.959,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.066,
+        "diarization_s": 0.653,
+        "transcription_s": 4.285,
+        "llm_and_checks_s": 5.898
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 40
+      },
+      "der": {
+        "miss": 10,
+        "false_alarm": 22,
+        "confusion": 0,
+        "reference_frames": 588
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-14.wav",
+      "kind": "Controlled",
+      "label": "Release planning · Reversed outcome",
+      "sha256": "985847441197b61608fe32aa98de34d7e97ddba1c7cce9b7bfc693fcd6bd5ae8",
+      "duration_s": 16.519,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.071,
+        "diarization_s": 0.644,
+        "transcription_s": 4.327,
+        "llm_and_checks_s": 6.507
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 7,
+      "wer": {
+        "errors": 1,
+        "words": 39
+      },
+      "der": {
+        "miss": 14,
+        "false_alarm": 11,
+        "confusion": 0,
+        "reference_frames": 616
+      },
+      "matched_turns": {
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          3,
+          4
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 4,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-15.wav",
+      "kind": "Controlled",
+      "label": "Release planning · Shared task",
+      "sha256": "424fd5c70a00d58cd65ae676786d4c01f34c2fd577bdbe311eead90c45eb0189",
+      "duration_s": 15.29,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.066,
+        "diarization_s": 0.553,
+        "transcription_s": 4.306,
+        "llm_and_checks_s": 5.939
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 1
+      },
+      "linked": 8,
+      "wer": {
+        "errors": 2,
+        "words": 38
+      },
+      "der": {
+        "miss": 16,
+        "false_alarm": 7,
+        "confusion": 0,
+        "reference_frames": 555
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-16.wav",
+      "kind": "Controlled",
+      "label": "Fieldwork briefing · Confirmed outcome",
+      "sha256": "27417d72bd7e6620f6584a65cbdcd35478f54ab571505dc951d6089516725e60",
+      "duration_s": 15.936,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.072,
+        "diarization_s": 0.612,
+        "transcription_s": 4.209,
+        "llm_and_checks_s": 6.238
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 38
+      },
+      "der": {
+        "miss": 7,
+        "false_alarm": 13,
+        "confusion": 211,
+        "reference_frames": 587
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": false,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-17.wav",
+      "kind": "Controlled",
+      "label": "Fieldwork briefing · Open proposals",
+      "sha256": "3318d0c926e1a86cb5dd9878b4c3edd9d8b09d6baaffe49160a01825c29484c9",
+      "duration_s": 17.521,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.068,
+        "diarization_s": 0.87,
+        "transcription_s": 4.367,
+        "llm_and_checks_s": 5.527
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 1,
+        "discussion": 2,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 4,
+      "wer": {
+        "errors": 0,
+        "words": 42
+      },
+      "der": {
+        "miss": 5,
+        "false_alarm": 25,
+        "confusion": 228,
+        "reference_frames": 666
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          3
+        ],
+        "summary": [
+          0
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "summary": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": []
+    },
+    {
+      "filename": "CONTROL-18.wav",
+      "kind": "Controlled",
+      "label": "Fieldwork briefing · Named assignment",
+      "sha256": "9f52ff8ba63ba06c15e3235e8b4a2f27a472c3fd7a03fc9a1d3a1defa9ec719d",
+      "duration_s": 16.916,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.068,
+        "diarization_s": 0.645,
+        "transcription_s": 4.334,
+        "llm_and_checks_s": 5.829
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 4,
+        "discussion": 0,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 41
+      },
+      "der": {
+        "miss": 9,
+        "false_alarm": 19,
+        "confusion": 187,
+        "reference_frames": 636
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-19.wav",
+      "kind": "Controlled",
+      "label": "Fieldwork briefing · Reversed outcome",
+      "sha256": "0ddf7b3bb1a33b5b5792e111a72f7e3a80f180808b86df06bf872acc0e7a9066",
+      "duration_s": 16.868,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.075,
+        "diarization_s": 0.668,
+        "transcription_s": 4.2,
+        "llm_and_checks_s": 4.995
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 3,
+        "discussion": 0,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 5,
+      "wer": {
+        "errors": 1,
+        "words": 40
+      },
+      "der": {
+        "miss": 9,
+        "false_alarm": 21,
+        "confusion": 254,
+        "reference_frames": 633
+      },
+      "matched_turns": {
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          3,
+          4
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 4,
+          "owner_ok": false,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-20.wav",
+      "kind": "Controlled",
+      "label": "Fieldwork briefing · Shared task",
+      "sha256": "d59326f82a60f1eeab647e3a2c985b210a0354cd1c2fe8886b5b9bc1a57ca977",
+      "duration_s": 15.979,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.075,
+        "diarization_s": 0.527,
+        "transcription_s": 4.284,
+        "llm_and_checks_s": 6.697
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 4,
+        "discussion": 3,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 1
+      },
+      "linked": 10,
+      "wer": {
+        "errors": 0,
+        "words": 39
+      },
+      "der": {
+        "miss": 21,
+        "false_alarm": 8,
+        "confusion": 283,
+        "reference_frames": 589
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-21.wav",
+      "kind": "Controlled",
+      "label": "Library workshop · Confirmed outcome",
+      "sha256": "2ab9c76224cbd00b57180efaa7fe02c94bc36c1f948c986808886809910cb174",
+      "duration_s": 14.403,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.068,
+        "diarization_s": 0.474,
+        "transcription_s": 4.287,
+        "llm_and_checks_s": 6.075
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 38
+      },
+      "der": {
+        "miss": 14,
+        "false_alarm": 8,
+        "confusion": 0,
+        "reference_frames": 510
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-22.wav",
+      "kind": "Controlled",
+      "label": "Library workshop · Open proposals",
+      "sha256": "7eab4f6ab86ff8a2071d71fde47df5eceef06a55f5967b3699bbc62a27a34dc4",
+      "duration_s": 15.979,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.071,
+        "diarization_s": 0.579,
+        "transcription_s": 4.517,
+        "llm_and_checks_s": 5.759
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 1,
+        "discussion": 3,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 5,
+      "wer": {
+        "errors": 0,
+        "words": 41
+      },
+      "der": {
+        "miss": 10,
+        "false_alarm": 8,
+        "confusion": 0,
+        "reference_frames": 589
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          3
+        ],
+        "summary": [
+          0
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "summary": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": []
+    },
+    {
+      "filename": "CONTROL-23.wav",
+      "kind": "Controlled",
+      "label": "Library workshop · Named assignment",
+      "sha256": "5d7ae170167a80164e465566927ce0daa238b110423e69315b5d999ba4f34963",
+      "duration_s": 15.699,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.071,
+        "diarization_s": 0.598,
+        "transcription_s": 4.454,
+        "llm_and_checks_s": 8.462
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 41
+      },
+      "der": {
+        "miss": 14,
+        "false_alarm": 7,
+        "confusion": 0,
+        "reference_frames": 575
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-24.wav",
+      "kind": "Controlled",
+      "label": "Library workshop · Reversed outcome",
+      "sha256": "664b903e58fc981751142b1f12ba5cbfb727aa26f2138835733b045d4b4da5c0",
+      "duration_s": 15.826,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.079,
+        "diarization_s": 0.727,
+        "transcription_s": 4.402,
+        "llm_and_checks_s": 5.909
+      },
+      "withheld": 1,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 0,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 1,
+        "words": 40
+      },
+      "der": {
+        "miss": 12,
+        "false_alarm": 11,
+        "confusion": 0,
+        "reference_frames": 581
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [
+          4
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          3,
+          4
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 4,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-25.wav",
+      "kind": "Controlled",
+      "label": "Library workshop · Shared task",
+      "sha256": "3c08534c1d93dd8e71eee896aa32b17f71809ff386c48f1e81913b6ed3c44ba6",
+      "duration_s": 14.847,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.069,
+        "diarization_s": 0.482,
+        "transcription_s": 3.915,
+        "llm_and_checks_s": 5.455
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 1
+      },
+      "linked": 8,
+      "wer": {
+        "errors": 0,
+        "words": 39
+      },
+      "der": {
+        "miss": 13,
+        "false_alarm": 6,
+        "confusion": 0,
+        "reference_frames": 532
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [
+          1
+        ],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 1
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-26.wav",
+      "kind": "Controlled",
+      "label": "Data review · Confirmed outcome",
+      "sha256": "fb2cbaecd2ff8666f49046b891dc6f88eb8f5908d871ae5e96a6274121fa1b0f",
+      "duration_s": 16.238,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.072,
+        "diarization_s": 0.647,
+        "transcription_s": 3.903,
+        "llm_and_checks_s": 5.088
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 0,
+        "words": 37
+      },
+      "der": {
+        "miss": 4,
+        "false_alarm": 11,
+        "confusion": 0,
+        "reference_frames": 602
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-27.wav",
+      "kind": "Controlled",
+      "label": "Data review · Open proposals",
+      "sha256": "49e9beff5afc4e6f9ff7f171da7a2dc47d16e4d7a1d779844bd396d6759be35e",
+      "duration_s": 17.9,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.069,
+        "diarization_s": 0.729,
+        "transcription_s": 4.114,
+        "llm_and_checks_s": 4.786
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 1,
+        "discussion": 3,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 5,
+      "wer": {
+        "errors": 2,
+        "words": 41
+      },
+      "der": {
+        "miss": 0,
+        "false_alarm": 11,
+        "confusion": 0,
+        "reference_frames": 685
+      },
+      "matched_turns": {
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 2
+        },
+        "summary": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2
+        }
+      },
+      "fields": []
+    },
+    {
+      "filename": "CONTROL-28.wav",
+      "kind": "Controlled",
+      "label": "Data review · Named assignment",
+      "sha256": "4b315f3331f758b57c223d41d50afa58cd16d6d89280ba27448daecb1110edb3",
+      "duration_s": 17.125,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.072,
+        "diarization_s": 0.742,
+        "transcription_s": 3.828,
+        "llm_and_checks_s": 4.412
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 4,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 8,
+      "wer": {
+        "errors": 0,
+        "words": 40
+      },
+      "der": {
+        "miss": 4,
+        "false_alarm": 40,
+        "confusion": 0,
+        "reference_frames": 646
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 1,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-29.wav",
+      "kind": "Controlled",
+      "label": "Data review · Reversed outcome",
+      "sha256": "e4db238c529945f2dc766de81ea69d44627c07b8eb85cda032d1ba6bc655ae87",
+      "duration_s": 18.082,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.066,
+        "diarization_s": 0.82,
+        "transcription_s": 3.674,
+        "llm_and_checks_s": 5.463
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 4,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 0
+      },
+      "linked": 9,
+      "wer": {
+        "errors": 3,
+        "words": 39
+      },
+      "der": {
+        "miss": 0,
+        "false_alarm": 30,
+        "confusion": 0,
+        "reference_frames": 694
+      },
+      "matched_turns": {
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": [],
+        "summary": [
+          0,
+          3,
+          4
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 4,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "CONTROL-30.wav",
+      "kind": "Controlled",
+      "label": "Data review · Shared task",
+      "sha256": "45d38577ce8dfd48114c9ad8d82e08cc7451af54ead96b8f2cb249d7925cfee1",
+      "duration_s": 16.813,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.067,
+        "diarization_s": 0.638,
+        "transcription_s": 3.577,
+        "llm_and_checks_s": 5.456
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 3,
+        "discussion": 2,
+        "decisions": 1,
+        "actions": 1,
+        "open_items": 1
+      },
+      "linked": 8,
+      "wer": {
+        "errors": 2,
+        "words": 38
+      },
+      "der": {
+        "miss": 4,
+        "false_alarm": 14,
+        "confusion": 0,
+        "reference_frames": 631
+      },
+      "matched_turns": {
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": [
+          4
+        ],
+        "summary": [
+          0,
+          2,
+          3
+        ]
+      },
+      "classification": {
+        "decisions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "actions": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "open_items": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0
+        },
+        "summary": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "fields": [
+        {
+          "reference_turn": 3,
+          "owner_ok": true,
+          "due_ok": true
+        }
+      ]
+    },
+    {
+      "filename": "AMI-EN2002a.wav",
+      "kind": "AMI",
+      "label": "AMI EN2002a · 00:35–01:30",
+      "sha256": "5aa82f0027138c09d622b9f2ca842f1296542e456871f723e03c8cd6675e9fb6",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.078,
+        "diarization_s": 4.691,
+        "transcription_s": 12.295,
+        "llm_and_checks_s": 13.327
+      },
+      "withheld": 0,
+      "speaker_count": 3,
+      "entries": {
+        "summary": 2,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 2,
+      "wer": {
+        "errors": 28,
+        "words": 122
+      },
+      "der": {
+        "miss": 773,
+        "false_alarm": 75,
+        "confusion": 12,
+        "reference_frames": 2809
+      }
+    },
+    {
+      "filename": "AMI-EN2002b.wav",
+      "kind": "AMI",
+      "label": "AMI EN2002b · 00:35–01:30",
+      "sha256": "2fe7092e65bd3363f2d25494b4695e2f664ba1fc11b30821fbd44d8af7c3d933",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.061,
+        "diarization_s": 2.541,
+        "transcription_s": 9.108,
+        "llm_and_checks_s": 9.424
+      },
+      "withheld": 0,
+      "speaker_count": 3,
+      "entries": {
+        "summary": 2,
+        "discussion": 4,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 39,
+        "words": 80
+      },
+      "der": {
+        "miss": 734,
+        "false_alarm": 10,
+        "confusion": 209,
+        "reference_frames": 2142
+      }
+    },
+    {
+      "filename": "AMI-EN2002c.wav",
+      "kind": "AMI",
+      "label": "AMI EN2002c · 00:35–01:30",
+      "sha256": "0866281dc43fbb7cd926fd97ad20aff1080a8256407e1ce90748eb4517729df9",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.071,
+        "diarization_s": 2.144,
+        "transcription_s": 2.734,
+        "llm_and_checks_s": 6.822
+      },
+      "withheld": 0,
+      "speaker_count": 4,
+      "entries": {
+        "summary": 2,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 2,
+      "wer": {
+        "errors": 22,
+        "words": 41
+      },
+      "der": {
+        "miss": 477,
+        "false_alarm": 9,
+        "confusion": 290,
+        "reference_frames": 1379
+      }
+    },
+    {
+      "filename": "AMI-EN2002d.wav",
+      "kind": "AMI",
+      "label": "AMI EN2002d · 00:35–01:30",
+      "sha256": "32a1488ef69659aaa35f547facea17091aa68205cd42558f8e7ffac0939a24c7",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.063,
+        "diarization_s": 2.255,
+        "transcription_s": 8.623,
+        "llm_and_checks_s": 9.878
+      },
+      "withheld": 0,
+      "speaker_count": 3,
+      "entries": {
+        "summary": 4,
+        "discussion": 11,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 15,
+      "wer": {
+        "errors": 33,
+        "words": 74
+      },
+      "der": {
+        "miss": 766,
+        "false_alarm": 64,
+        "confusion": 490,
+        "reference_frames": 2747
+      }
+    },
+    {
+      "filename": "AMI-ES2002a.wav",
+      "kind": "AMI",
+      "label": "AMI ES2002a · 00:35–01:30",
+      "sha256": "d89f605f13d18ae40e54834c44386ba972084ea1eff1bc00df2ef2c844378e0a",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.063,
+        "diarization_s": 3.365,
+        "transcription_s": 7.486,
+        "llm_and_checks_s": 7.776
+      },
+      "withheld": 0,
+      "speaker_count": 5,
+      "entries": {
+        "summary": 1,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 1,
+      "wer": {
+        "errors": 24,
+        "words": 94
+      },
+      "der": {
+        "miss": 261,
+        "false_alarm": 309,
+        "confusion": 39,
+        "reference_frames": 1880
+      }
+    },
+    {
+      "filename": "AMI-ES2002b.wav",
+      "kind": "AMI",
+      "label": "AMI ES2002b · 00:35–01:30",
+      "sha256": "03fadb44d548d8eee83647ddbefa3095c75174c6fef6a993418edf455b987ffc",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.071,
+        "diarization_s": 2.649,
+        "transcription_s": 8.095,
+        "llm_and_checks_s": 5.979
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 1,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 1,
+      "wer": {
+        "errors": 18,
+        "words": 83
+      },
+      "der": {
+        "miss": 128,
+        "false_alarm": 0,
+        "confusion": 0,
+        "reference_frames": 1586
+      }
+    },
+    {
+      "filename": "AMI-ES2002c.wav",
+      "kind": "AMI",
+      "label": "AMI ES2002c · 00:35–01:30",
+      "sha256": "23550f4aa083c1140de13b1696bbd8f2ddd9c0de26a5e240bcd28a69712f488c",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.064,
+        "diarization_s": 4.366,
+        "transcription_s": 13.355,
+        "llm_and_checks_s": 8.48
+      },
+      "withheld": 2,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 3,
+        "discussion": 1,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 3
+      },
+      "linked": 7,
+      "wer": {
+        "errors": 35,
+        "words": 165
+      },
+      "der": {
+        "miss": 441,
+        "false_alarm": 1,
+        "confusion": 8,
+        "reference_frames": 3027
+      }
+    },
+    {
+      "filename": "AMI-ES2002d.wav",
+      "kind": "AMI",
+      "label": "AMI ES2002d · 00:35–01:30",
+      "sha256": "77456f749ff18e8052e7f59b8738d18fc54940e7d26b3e3e032007ecc7af31aa",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.066,
+        "diarization_s": 3.823,
+        "transcription_s": 13.24,
+        "llm_and_checks_s": 15.66
+      },
+      "withheld": 0,
+      "speaker_count": 3,
+      "entries": {
+        "summary": 9,
+        "discussion": 7,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 7
+      },
+      "linked": 23,
+      "wer": {
+        "errors": 49,
+        "words": 152
+      },
+      "der": {
+        "miss": 176,
+        "false_alarm": 22,
+        "confusion": 264,
+        "reference_frames": 2856
+      }
+    },
+    {
+      "filename": "AMI-ES2004a.wav",
+      "kind": "AMI",
+      "label": "AMI ES2004a · 00:35–01:30",
+      "sha256": "3bc84603dbd41cea652a4abd6f40ee431b19923ea5c5ba233c41b6029f36ecb3",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.062,
+        "diarization_s": 1.59,
+        "transcription_s": 2.644,
+        "llm_and_checks_s": 2.639
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 1,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 1,
+      "wer": {
+        "errors": 19,
+        "words": 32
+      },
+      "der": {
+        "miss": 708,
+        "false_alarm": 0,
+        "confusion": 0,
+        "reference_frames": 1246
+      }
+    },
+    {
+      "filename": "AMI-ES2004b.wav",
+      "kind": "AMI",
+      "label": "AMI ES2004b · 00:35–01:30",
+      "sha256": "ce6be8e94c9ecc49467340befe23ac29f53f71bf14308cfc0ae4ed19d5dc60c7",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.067,
+        "diarization_s": 2.311,
+        "transcription_s": 4.064,
+        "llm_and_checks_s": 8.216000000000001
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 0,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 0,
+      "wer": {
+        "errors": 29,
+        "words": 60
+      },
+      "der": {
+        "miss": 384,
+        "false_alarm": 129,
+        "confusion": 47,
+        "reference_frames": 1390
+      }
+    },
+    {
+      "filename": "AMI-ES2004c.wav",
+      "kind": "AMI",
+      "label": "AMI ES2004c · 00:35–01:30",
+      "sha256": "f8c8729c88f8e7937325e3b41b884fcefabf7eac5a763989421cfa89543648e2",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.066,
+        "diarization_s": 1.706,
+        "transcription_s": 2.787,
+        "llm_and_checks_s": 6.626
+      },
+      "withheld": 0,
+      "speaker_count": 2,
+      "entries": {
+        "summary": 0,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 0,
+      "wer": {
+        "errors": 18,
+        "words": 31
+      },
+      "der": {
+        "miss": 404,
+        "false_alarm": 0,
+        "confusion": 121,
+        "reference_frames": 992
+      }
+    },
+    {
+      "filename": "AMI-ES2004d.wav",
+      "kind": "AMI",
+      "label": "AMI ES2004d · 00:35–01:30",
+      "sha256": "cfd4d62dd102687bef23f180bf5bd8628a0dd5eafdd8cdbb6e5bdfabcde4b8bd",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.09,
+        "diarization_s": 4.634,
+        "transcription_s": 12.978,
+        "llm_and_checks_s": 15.307
+      },
+      "withheld": 3,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 4,
+        "discussion": 4,
+        "decisions": 1,
+        "actions": 0,
+        "open_items": 1
+      },
+      "linked": 10,
+      "wer": {
+        "errors": 25,
+        "words": 118
+      },
+      "der": {
+        "miss": 8,
+        "false_alarm": 98,
+        "confusion": 18,
+        "reference_frames": 2282
+      }
+    },
+    {
+      "filename": "AMI-IS1009a.wav",
+      "kind": "AMI",
+      "label": "AMI IS1009a · 00:35–01:30",
+      "sha256": "f83f2665a303951295a7822029d8bffa693c8370537b2efbedafec98d6853fb6",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.098,
+        "diarization_s": 3.455,
+        "transcription_s": 8.552,
+        "llm_and_checks_s": 12.765
+      },
+      "withheld": 0,
+      "speaker_count": 3,
+      "entries": {
+        "summary": 2,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 2,
+      "wer": {
+        "errors": 19,
+        "words": 99
+      },
+      "der": {
+        "miss": 120,
+        "false_alarm": 109,
+        "confusion": 181,
+        "reference_frames": 1796
+      }
+    },
+    {
+      "filename": "AMI-IS1009b.wav",
+      "kind": "AMI",
+      "label": "AMI IS1009b · 00:35–01:30",
+      "sha256": "45c6802f602bbe8c958bbdb53c87452d5d889bf4086a834ea5c8020ef2e62fe4",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.079,
+        "diarization_s": 4.107,
+        "transcription_s": 16.876,
+        "llm_and_checks_s": 8.693
+      },
+      "withheld": 0,
+      "speaker_count": 3,
+      "entries": {
+        "summary": 4,
+        "discussion": 3,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 7,
+      "wer": {
+        "errors": 11,
+        "words": 97
+      },
+      "der": {
+        "miss": 132,
+        "false_alarm": 37,
+        "confusion": 148,
+        "reference_frames": 1769
+      }
+    },
+    {
+      "filename": "AMI-IS1009c.wav",
+      "kind": "AMI",
+      "label": "AMI IS1009c · 00:35–01:30",
+      "sha256": "0058e551244814fba875b68b91e49b5dfa4aec59dc40d40ec8878b78ceb7d51d",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.088,
+        "diarization_s": 4.702,
+        "transcription_s": 11.909,
+        "llm_and_checks_s": 8.016
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 1,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 1,
+      "wer": {
+        "errors": 22,
+        "words": 90
+      },
+      "der": {
+        "miss": 272,
+        "false_alarm": 238,
+        "confusion": 29,
+        "reference_frames": 2374
+      }
+    },
+    {
+      "filename": "AMI-IS1009d.wav",
+      "kind": "AMI",
+      "label": "AMI IS1009d · 00:35–01:30",
+      "sha256": "b40993b115a6c9e3e5d5d57c9f894472273e28fd2f6da65e5894391e4ba99f64",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.106,
+        "diarization_s": 4.717,
+        "transcription_s": 12.721,
+        "llm_and_checks_s": 24.91
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 1,
+        "discussion": 5,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 6,
+      "wer": {
+        "errors": 19,
+        "words": 100
+      },
+      "der": {
+        "miss": 255,
+        "false_alarm": 44,
+        "confusion": 52,
+        "reference_frames": 2639
+      }
+    },
+    {
+      "filename": "AMI-TS3003a.wav",
+      "kind": "AMI",
+      "label": "AMI TS3003a · 00:35–01:30",
+      "sha256": "d7b5f89895a6d26ec52e1695fc54cca574e77816f8c12d242e3170b493b72830",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.122,
+        "diarization_s": 7.247,
+        "transcription_s": 17.433,
+        "llm_and_checks_s": 14.535
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 2,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 2,
+      "wer": {
+        "errors": 24,
+        "words": 111
+      },
+      "der": {
+        "miss": 351,
+        "false_alarm": 0,
+        "confusion": 0,
+        "reference_frames": 2486
+      }
+    },
+    {
+      "filename": "AMI-TS3003b.wav",
+      "kind": "AMI",
+      "label": "AMI TS3003b · 00:35–01:30",
+      "sha256": "e74ba9d80c4a43d9c9824c1c506afe68f7fe22f4437bbddb5d82e307f4a2ce92",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.117,
+        "diarization_s": 6.338,
+        "transcription_s": 8.67,
+        "llm_and_checks_s": 10.157
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 4,
+        "discussion": 1,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 5,
+      "wer": {
+        "errors": 11,
+        "words": 54
+      },
+      "der": {
+        "miss": 177,
+        "false_alarm": 95,
+        "confusion": 18,
+        "reference_frames": 1655
+      }
+    },
+    {
+      "filename": "AMI-TS3003c.wav",
+      "kind": "AMI",
+      "label": "AMI TS3003c · 00:35–01:30",
+      "sha256": "f6297bb80fccdcb3cb4a319e435123e0b5745a7a086a3f02020536e2487f3bd9",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.144,
+        "diarization_s": 6.584,
+        "transcription_s": 14.638,
+        "llm_and_checks_s": 10.536
+      },
+      "withheld": 0,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 5,
+        "discussion": 4,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 9,
+      "wer": {
+        "errors": 15,
+        "words": 100
+      },
+      "der": {
+        "miss": 115,
+        "false_alarm": 6,
+        "confusion": 0,
+        "reference_frames": 2601
+      }
+    },
+    {
+      "filename": "AMI-TS3003d.wav",
+      "kind": "AMI",
+      "label": "AMI TS3003d · 00:35–01:30",
+      "sha256": "b52defa88732bf43f4017a26c51712637e3254dcad2aa993bc964e8ea4b0eef0",
+      "duration_s": 55.0,
+      "models": {
+        "asr": "Whisper small.en (CTranslate2 int8)",
+        "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+        "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+      },
+      "timing": {
+        "decode_s": 0.093,
+        "diarization_s": 3.666,
+        "transcription_s": 8.993,
+        "llm_and_checks_s": 7.58
+      },
+      "withheld": 1,
+      "speaker_count": 1,
+      "entries": {
+        "summary": 2,
+        "discussion": 0,
+        "decisions": 0,
+        "actions": 0,
+        "open_items": 0
+      },
+      "linked": 2,
+      "wer": {
+        "errors": 16,
+        "words": 97
+      },
+      "der": {
+        "miss": 473,
+        "false_alarm": 0,
+        "confusion": 0,
+        "reference_frames": 2555
+      }
+    }
+  ]
+}

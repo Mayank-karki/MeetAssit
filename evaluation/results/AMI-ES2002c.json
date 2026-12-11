@@ -1,0 +1,293 @@
+{
+  "recording": {
+    "filename": "AMI-ES2002c.wav",
+    "label": "AMI ES2002c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "23550f4aa083c1140de13b1696bbd8f2ddd9c0de26a5e240bcd28a69712f488c",
+    "duration_s": 55.0,
+    "recording_id": "ES2002c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002c/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.064,
+      "diarization_s": 4.366,
+      "transcription_s": 13.355,
+      "llm_and_checks_s": 8.48
+    },
+    "speaker_turns": [
+      {
+        "start": 0.031,
+        "end": 11.017,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.552,
+        "end": 27.419,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 28.685,
+        "end": 54.588,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.02,
+        "end": 8.98,
+        "speaker": "Speaker 1",
+        "text": "and then we decided that it was gonna be non-rechargeable battery power, that we're gonna grip our audio, visual, and other functions into those categories."
+      },
+      {
+        "id": 2,
+        "start": 12.04,
+        "end": 22.26,
+        "speaker": null,
+        "text": "And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the TV, and trying to incorporate the corporate color and slogan."
+      },
+      {
+        "id": 3,
+        "start": 24.16,
+        "end": 25.5,
+        "speaker": "Speaker 1",
+        "text": "So that was the last meeting."
+      },
+      {
+        "id": 4,
+        "start": 26.02,
+        "end": 27.28,
+        "speaker": "Speaker 1",
+        "text": "Is there anything, have I forgotten anything?"
+      },
+      {
+        "id": 5,
+        "start": 30.26,
+        "end": 39.94,
+        "speaker": "Speaker 1",
+        "text": "Okay, so if we have these three presentations and then if you have anything to kind of that you know you're going to want to discuss, maybe just make a note of it and then we'll have all the discussion at the"
+      },
+      {
+        "id": 6,
+        "start": 39.94,
+        "end": 41.48,
+        "speaker": "Speaker 1",
+        "text": "end, that might be a better idea this time."
+      },
+      {
+        "id": 7,
+        "start": 42.02,
+        "end": 48.56,
+        "speaker": "Speaker 1",
+        "text": "And so if we start off with Andrew and then Craig and then David, is that right?"
+      },
+      {
+        "id": 8,
+        "start": 48.56,
+        "end": 54.06,
+        "speaker": "Speaker 1",
+        "text": "Alright, and then after that we'll have to make some decisions about stuff."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "and then we decided that it was gonna be non-rechargeable battery power, that we're gonna grip our audio, visual, and other functions into those categories."
+        },
+        {
+          "evidence_id": 2,
+          "text": "And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the TV, and trying to incorporate the corporate color and slogan."
+        },
+        {
+          "evidence_id": 3,
+          "text": "So that was the last meeting."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the TV, and trying to incorporate the corporate color and slogan."
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 4,
+          "text": "Is there anything, have I forgotten anything?"
+        },
+        {
+          "evidence_id": 5,
+          "text": "Okay, so if we have these three presentations and then if you have anything to kind of that you know you're going to want to discuss, maybe just make a note of it and then we'll have all the discussion at the"
+        },
+        {
+          "evidence_id": 6,
+          "text": "end, that might be a better idea this time."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2,
+        3
+      ],
+      "discussion": [
+        2
+      ],
+      "decisions": [],
+      "actions": [
+        7,
+        8
+      ],
+      "open_items": [
+        4,
+        5,
+        6
+      ]
+    },
+    "withheld": [
+      {
+        "category": "actions",
+        "id": 7,
+        "reason": "commitment unclear"
+      },
+      {
+        "category": "actions",
+        "id": 8,
+        "reason": "commitment unclear"
+      }
+    ],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2,
+          3
+        ],
+        "discussion": [
+          2
+        ],
+        "decisions": [],
+        "actions": [
+          7,
+          8
+        ],
+        "open_items": [
+          4,
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2002c.wav",
+    "kind": "AMI",
+    "label": "AMI ES2002c · 00:35–01:30",
+    "sha256": "23550f4aa083c1140de13b1696bbd8f2ddd9c0de26a5e240bcd28a69712f488c",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.064,
+      "diarization_s": 4.366,
+      "transcription_s": 13.355,
+      "llm_and_checks_s": 8.48
+    },
+    "withheld": 2,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 3,
+      "discussion": 1,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 3
+    },
+    "linked": 7,
+    "wer": {
+      "errors": 35,
+      "words": 165
+    },
+    "der": {
+      "miss": 441,
+      "false_alarm": 1,
+      "confusion": 8,
+      "reference_frames": 3027
+    }
+  },
+  "reference": {
+    "text": "we decided that it was gonna be non-rechargeable battery-powered , that we're gonna group our audio-visual and other functions into into those categories , um . And I told you guys about the three new requirements about ignoring teletext , ignoring everything except the T_V_ , and trying to incorporate the the uh corporate colour and slogan . Um so that was the last meeting . Is there Mm-hmm anything have . I forgotten anything ? No . Uh Is that that everything sounds ? Okay . . Um so if we have the three presentations , and then if you have anything to kind of that you know you're gonna want to discuss , maybe just make a note of it , and we'll have all the discussion at the end . That might Sure be a better idea . this time . And so Okay if . we start off uh with Andrew and then Craig and then David , if that's Sure alright . . Um Yep . and then after that we'll have to make some decisions about stuff Yeah",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 28.573,
+        "end": 30.456000000000003
+      },
+      {
+        "speaker": "D",
+        "start": 40.232,
+        "end": 40.913
+      },
+      {
+        "speaker": "D",
+        "start": 42.069,
+        "end": 42.568
+      },
+      {
+        "speaker": "D",
+        "start": 47.495999999999995,
+        "end": 48.952
+      },
+      {
+        "speaker": "D",
+        "start": 54.152,
+        "end": 55.0
+      },
+      {
+        "speaker": "A",
+        "start": 25.987000000000002,
+        "end": 26.765
+      },
+      {
+        "speaker": "A",
+        "start": 28.024,
+        "end": 28.529000000000003
+      },
+      {
+        "speaker": "A",
+        "start": 49.260999999999996,
+        "end": 49.608000000000004
+      },
+      {
+        "speaker": "B",
+        "start": 0,
+        "end": 22.772
+      },
+      {
+        "speaker": "B",
+        "start": 22.772,
+        "end": 27.4
+      },
+      {
+        "speaker": "B",
+        "start": 28.840000000000003,
+        "end": 55.0
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2002c.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- and then we decided that it was gonna be non-rechargeable battery power, that we're gonna grip our audio, visual, and other functions into those categories. [U1, 00:00]\n- And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the TV, and trying to incorporate the corporate color and slogan. [U2, 00:12]\n- So that was the last meeting. [U3, 00:24]\n\n## Discussion\n\n- And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the TV, and trying to incorporate the corporate color and slogan. [U2, 00:12]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- Is there anything, have I forgotten anything? [U4, 00:26]\n- Okay, so if we have these three presentations and then if you have anything to kind of that you know you're going to want to discuss, maybe just make a note of it and then we'll have all the discussion at the [U5, 00:30]\n- end, that might be a better idea this time. [U6, 00:39]\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · and then we decided that it was gonna be non-rechargeable battery power, that we're gonna grip our audio, visual, and other functions into those categories.\n- U2 · 00:12 · Unclear speaker · And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the TV, and trying to incorporate the corporate color and slogan.\n- U3 · 00:24 · Speaker 1 · So that was the last meeting.\n- U4 · 00:26 · Speaker 1 · Is there anything, have I forgotten anything?\n- U5 · 00:30 · Speaker 1 · Okay, so if we have these three presentations and then if you have anything to kind of that you know you're going to want to discuss, maybe just make a note of it and then we'll have all the discussion at the\n- U6 · 00:39 · Speaker 1 · end, that might be a better idea this time.\n- U7 · 00:42 · Speaker 1 · And so if we start off with Andrew and then Craig and then David, is that right?\n- U8 · 00:48 · Speaker 1 · Alright, and then after that we'll have to make some decisions about stuff.\n"
+}

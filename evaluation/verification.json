@@ -1,0 +1,9 @@
+[
+  {"check":"Native Mac launcher and model","outcome":"Passed","evidence":"Installed SSD launcher loaded the Qwen model and opened the local service on Apple M4."},
+  {"check":"Full audio batch","outcome":"Passed","evidence":"50 distinct SHA-256 audio files completed. The final records were scored using the released checks."},
+  {"check":"Controlled app example","outcome":"Passed","evidence":"Correct layout decision, Speaker 2 action and Friday due date visible. The final summary includes the outcome and task."},
+  {"check":"Public AMI app example","outcome":"Passed","evidence":"ES2004a returned a linked summary from a 55-second excerpt with two estimated speakers."},
+  {"check":"Evidence playback and downloads","outcome":"Passed","evidence":"U4 highlighted the transcript and moved playback to 10.22 s. Markdown and JSON exported and inspected."},
+  {"check":"Invalid audio and tentative proposals","outcome":"Passed","evidence":"Unsupported type returned 400; corrupt WAV returned 422. CONTROL-02 yielded no decision or action."},
+  {"check":"Windows x64 setup","outcome":"Packaged","evidence":"Official CPU archive checked and 28 wheels resolved offline for CPython 3.12. Native execution pending."}
+]

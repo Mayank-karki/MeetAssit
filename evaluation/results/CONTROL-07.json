@@ -1,0 +1,301 @@
+{
+  "recording": {
+    "filename": "CONTROL-07.wav",
+    "label": "Lab planning · Open proposals",
+    "kind": "Controlled",
+    "sha256": "41f07b5ab1957864a3779bf2d297ada71380ae8e8bc8854f75c67a8a57e713d1",
+    "duration_s": 17.6425625,
+    "voices": [
+      "Moira",
+      "Rishi"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 8.97225,
+        "speaker": 0,
+        "text": "We could consider a second lab slot.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.67225,
+        "end": 12.7111875,
+        "speaker": 1,
+        "text": "Should we ask someone to update the equipment list?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.4111875,
+        "end": 16.9425625,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 17.643,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.072,
+      "diarization_s": 0.988,
+      "transcription_s": 5.068,
+      "llm_and_checks_s": 7.801
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 2.866,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.642,
+        "end": 6.072,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.73,
+        "end": 8.958,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.667,
+        "end": 12.704,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 13.379,
+        "end": 16.973,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.74,
+        "speaker": null,
+        "text": "We are meeting to review the robotics lab."
+      },
+      {
+        "id": 2,
+        "start": 3.78,
+        "end": 5.78,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the spare motors."
+      },
+      {
+        "id": 3,
+        "start": 6.74,
+        "end": 8.7,
+        "speaker": "Speaker 1",
+        "text": "We could consider a second lab slot."
+      },
+      {
+        "id": 4,
+        "start": 9.66,
+        "end": 12.52,
+        "speaker": "Speaker 2",
+        "text": "Should we ask someone to update the equipment list?"
+      },
+      {
+        "id": 5,
+        "start": 13.3,
+        "end": 16.54,
+        "speaker": "Speaker 1",
+        "text": "No decision was made and we have not assigned any tasks."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the robotics lab."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the spare motors."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Should we ask someone to update the equipment list?"
+        }
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 3,
+          "text": "We could consider a second lab slot."
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        1
+      ],
+      "discussion": [
+        2,
+        4
+      ],
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        3
+      ]
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1
+        ],
+        "discussion": [
+          2,
+          4
+        ],
+        "decisions": [],
+        "actions": [],
+        "open_items": [
+          3
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-07.wav",
+    "kind": "Controlled",
+    "label": "Lab planning · Open proposals",
+    "sha256": "41f07b5ab1957864a3779bf2d297ada71380ae8e8bc8854f75c67a8a57e713d1",
+    "duration_s": 17.643,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.072,
+      "diarization_s": 0.988,
+      "transcription_s": 5.068,
+      "llm_and_checks_s": 7.801
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 1,
+      "discussion": 2,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 4,
+    "wer": {
+      "errors": 0,
+      "words": 43
+    },
+    "der": {
+      "miss": 6,
+      "false_alarm": 9,
+      "confusion": 0,
+      "reference_frames": 672
+    },
+    "matched_turns": {
+      "decisions": [],
+      "actions": [],
+      "open_items": [
+        2
+      ],
+      "summary": [
+        0
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 1
+      },
+      "summary": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 2
+      }
+    },
+    "fields": []
+  },
+  "reference": {
+    "text": "We are meeting to review the robotics lab. The main issue today is the spare motors. We could consider a second lab slot. Should we ask someone to update the equipment list? No decision was made and we have not assigned any tasks.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 2.946875,
+        "speaker": 0,
+        "text": "We are meeting to review the robotics lab.",
+        "salient": true
+      },
+      {
+        "start": 3.646875,
+        "end": 6.0561875,
+        "speaker": 1,
+        "text": "The main issue today is the spare motors.",
+        "salient": false
+      },
+      {
+        "start": 6.7561875,
+        "end": 8.97225,
+        "speaker": 0,
+        "text": "We could consider a second lab slot.",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 9.67225,
+        "end": 12.7111875,
+        "speaker": 1,
+        "text": "Should we ask someone to update the equipment list?",
+        "salient": true,
+        "open": true
+      },
+      {
+        "start": 13.4111875,
+        "end": 16.9425625,
+        "speaker": 0,
+        "text": "No decision was made and we have not assigned any tasks.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-07.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the robotics lab. [U1, 00:00]\n\n## Discussion\n\n- The main issue today is the spare motors. [U2, 00:03]\n- Should we ask someone to update the equipment list? [U4, 00:09]\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- We could consider a second lab slot. [U3, 00:06]\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the robotics lab.\n- U2 · 00:03 · Speaker 2 · The main issue today is the spare motors.\n- U3 · 00:06 · Speaker 1 · We could consider a second lab slot.\n- U4 · 00:09 · Speaker 2 · Should we ask someone to update the equipment list?\n- U5 · 00:13 · Speaker 1 · No decision was made and we have not assigned any tasks.\n"
+}

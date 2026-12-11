@@ -1,0 +1,330 @@
+{
+  "recording": {
+    "filename": "CONTROL-11.wav",
+    "label": "Release planning · Confirmed outcome",
+    "kind": "Controlled",
+    "sha256": "f8b98c9bb62d070fdddb027f032633116d39bbc0c82ba6a914fd8cfc916e3a34",
+    "duration_s": 15.096875,
+    "voices": [
+      "Daniel",
+      "Karen"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.914125,
+        "speaker": 0,
+        "text": "We have decided to use a staged rollout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.614125,
+        "end": 11.8723125,
+        "speaker": 1,
+        "text": "I will write the release notes by Wednesday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Wednesday"
+      },
+      {
+        "start": 12.5723125,
+        "end": 14.396875,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 15.097,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.543,
+      "transcription_s": 4.143,
+      "llm_and_checks_s": 6.003
+    },
+    "speaker_turns": [
+      {
+        "start": 0.672,
+        "end": 3.136,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.878,
+        "end": 5.853,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 6.578,
+        "end": 8.823,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.565,
+        "end": 11.81,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 12.552,
+        "end": 14.341,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.34,
+        "end": 2.92,
+        "speaker": null,
+        "text": "We are meeting to review the software release."
+      },
+      {
+        "id": 2,
+        "start": 3.98,
+        "end": 5.6,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the installer."
+      },
+      {
+        "id": 3,
+        "start": 6.48,
+        "end": 8.64,
+        "speaker": "Speaker 1",
+        "text": "We have decided to use a staged rollout."
+      },
+      {
+        "id": 4,
+        "start": 9.6,
+        "end": 11.5,
+        "speaker": "Speaker 2",
+        "text": "I will write the release notes by Wednesday."
+      },
+      {
+        "id": 5,
+        "start": 12.52,
+        "end": 14.14,
+        "speaker": "Speaker 1",
+        "text": "We can stop here for today."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the software release."
+        },
+        {
+          "evidence_id": 3,
+          "text": "We have decided to use a staged rollout."
+        },
+        {
+          "evidence_id": 4,
+          "text": "I will write the release notes by Wednesday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the installer."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "We have decided to use a staged rollout."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "I will write the release notes by Wednesday.",
+          "owner": "Speaker 2",
+          "due": "Wednesday"
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        3
+      ],
+      "discussion": [
+        2
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          3
+        ],
+        "discussion": [
+          2
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-11.wav",
+    "kind": "Controlled",
+    "label": "Release planning · Confirmed outcome",
+    "sha256": "f8b98c9bb62d070fdddb027f032633116d39bbc0c82ba6a914fd8cfc916e3a34",
+    "duration_s": 15.097,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.068,
+      "diarization_s": 0.543,
+      "transcription_s": 4.143,
+      "llm_and_checks_s": 6.003
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 3,
+      "discussion": 1,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 6,
+    "wer": {
+      "errors": 0,
+      "words": 37
+    },
+    "der": {
+      "miss": 18,
+      "false_alarm": 8,
+      "confusion": 0,
+      "reference_frames": 545
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the software release. The main issue today is the installer. We have decided to use a staged rollout. I will write the release notes by Wednesday. We can stop here for today.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.2225625,
+        "speaker": 0,
+        "text": "We are meeting to review the software release.",
+        "salient": true
+      },
+      {
+        "start": 3.9225625,
+        "end": 5.8948125,
+        "speaker": 1,
+        "text": "The main issue today is the installer.",
+        "salient": false
+      },
+      {
+        "start": 6.5948125,
+        "end": 8.914125,
+        "speaker": 0,
+        "text": "We have decided to use a staged rollout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 9.614125,
+        "end": 11.8723125,
+        "speaker": 1,
+        "text": "I will write the release notes by Wednesday.",
+        "salient": true,
+        "action": true,
+        "owner": 1,
+        "due": "Wednesday"
+      },
+      {
+        "start": 12.5723125,
+        "end": 14.396875,
+        "speaker": 0,
+        "text": "We can stop here for today.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-11.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the software release. [U1, 00:00]\n- We have decided to use a staged rollout. [U3, 00:06]\n- I will write the release notes by Wednesday. [U4, 00:09]\n\n## Discussion\n\n- The main issue today is the installer. [U2, 00:03]\n\n## Decisions\n\n- We have decided to use a staged rollout. [U3, 00:06]\n\n## Action items\n\n- I will write the release notes by Wednesday. [U4, 00:09] · Owner: Speaker 2 · Due: Wednesday\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the software release.\n- U2 · 00:03 · Speaker 2 · The main issue today is the installer.\n- U3 · 00:06 · Speaker 1 · We have decided to use a staged rollout.\n- U4 · 00:09 · Speaker 2 · I will write the release notes by Wednesday.\n- U5 · 00:12 · Speaker 1 · We can stop here for today.\n"
+}

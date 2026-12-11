@@ -1,0 +1,272 @@
+{
+  "recording": {
+    "filename": "AMI-TS3003d.wav",
+    "label": "AMI TS3003d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "b52defa88732bf43f4017a26c51712637e3254dcad2aa993bc964e8ea4b0eef0",
+    "duration_s": 55.0,
+    "recording_id": "TS3003d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003d/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.093,
+      "diarization_s": 3.666,
+      "transcription_s": 8.993,
+      "llm_and_checks_s": 7.58
+    },
+    "speaker_turns": [
+      {
+        "start": 0.031,
+        "end": 2.107,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 2.41,
+        "end": 3.068,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.942,
+        "end": 9.515,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.721,
+        "end": 13.666,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 17.007,
+        "end": 17.615,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 20.753,
+        "end": 38.27,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 39.721,
+        "end": 54.976,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 1.62,
+        "speaker": "Speaker 1",
+        "text": "It starts at 3 o'clock."
+      },
+      {
+        "id": 2,
+        "start": 5.6,
+        "end": 6.7,
+        "speaker": "Speaker 1",
+        "text": "Let me see."
+      },
+      {
+        "id": 3,
+        "start": 7.36,
+        "end": 9.38,
+        "speaker": "Speaker 1",
+        "text": "Our fourth and last meeting."
+      },
+      {
+        "id": 4,
+        "start": 10.48,
+        "end": 10.88,
+        "speaker": null,
+        "text": "There"
+      },
+      {
+        "id": 5,
+        "start": 13.0,
+        "end": 13.52,
+        "speaker": "Speaker 1",
+        "text": "he is."
+      },
+      {
+        "id": 6,
+        "start": 17.12,
+        "end": 17.44,
+        "speaker": "Speaker 1",
+        "text": "Yes."
+      },
+      {
+        "id": 7,
+        "start": 20.7,
+        "end": 21.9,
+        "speaker": "Speaker 1",
+        "text": "Okay, this is our last meeting."
+      },
+      {
+        "id": 8,
+        "start": 22.82,
+        "end": 34.56,
+        "speaker": "Speaker 1",
+        "text": "In this meeting we will discuss our final design, and we will do some evaluation about not only the product, but also the project."
+      },
+      {
+        "id": 9,
+        "start": 35.36,
+        "end": 53.7,
+        "speaker": "Speaker 1",
+        "text": "and then we're going to close the project today as well so after that you'll be free to go and spend all your money and this design detailed design meeting we will discuss the look and feel of the design"
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 3,
+          "text": "Our fourth and last meeting."
+        },
+        {
+          "evidence_id": 8,
+          "text": "In this meeting we will discuss our final design, and we will do some evaluation about not only the product, but also the project."
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        3,
+        8
+      ],
+      "discussion": [],
+      "decisions": [
+        7
+      ],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [
+      {
+        "category": "decisions",
+        "id": 7,
+        "reason": "commitment unclear"
+      }
+    ],
+    "model_windows": [
+      {
+        "summary": [
+          3,
+          8
+        ],
+        "discussion": [],
+        "decisions": [
+          7
+        ],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-TS3003d.wav",
+    "kind": "AMI",
+    "label": "AMI TS3003d · 00:35–01:30",
+    "sha256": "b52defa88732bf43f4017a26c51712637e3254dcad2aa993bc964e8ea4b0eef0",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.093,
+      "diarization_s": 3.666,
+      "transcription_s": 8.993,
+      "llm_and_checks_s": 7.58
+    },
+    "withheld": 1,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 2,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 2,
+    "wer": {
+      "errors": 16,
+      "words": 97
+    },
+    "der": {
+      "miss": 473,
+      "false_alarm": 0,
+      "confusion": 0,
+      "reference_frames": 2555
+    }
+  },
+  "reference": {
+    "text": "day . Starts at three o'clock . Uh Yeah . Uh , let me see . Our fourth and last meeting . There he is . Yes . Okay this our last meeting . In this meeting we will discuss our final design . And we will do some evaluation about the , not only the product , but also the project . And then we're going to close the project today as well . So after this you will be uh free to go and uh spend all your money . And this uh design , detailed design meeting uh we will discuss uh the look-and-feel of the design , the",
+    "turns": [
+      {
+        "speaker": "C",
+        "start": 43.400000000000006,
+        "end": 44.209
+      },
+      {
+        "speaker": "B",
+        "start": 43.268,
+        "end": 44.682
+      },
+      {
+        "speaker": "A",
+        "start": 0,
+        "end": 9.765
+      },
+      {
+        "speaker": "A",
+        "start": 12.558999999999997,
+        "end": 13.905999999999999
+      },
+      {
+        "speaker": "A",
+        "start": 16.884,
+        "end": 17.793
+      },
+      {
+        "speaker": "A",
+        "start": 20.631999999999998,
+        "end": 45.778999999999996
+      },
+      {
+        "speaker": "A",
+        "start": 45.778999999999996,
+        "end": 55.0
+      },
+      {
+        "speaker": "D",
+        "start": 2.1480000000000032,
+        "end": 3.368000000000002
+      },
+      {
+        "speaker": "D",
+        "start": 43.282,
+        "end": 43.840999999999994
+      },
+      {
+        "speaker": "D",
+        "start": 45.181,
+        "end": 45.893
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-TS3003d.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- Our fourth and last meeting. [U3, 00:07]\n- In this meeting we will discuss our final design, and we will do some evaluation about not only the product, but also the project. [U8, 00:22]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · It starts at 3 o'clock.\n- U2 · 00:05 · Speaker 1 · Let me see.\n- U3 · 00:07 · Speaker 1 · Our fourth and last meeting.\n- U4 · 00:10 · Unclear speaker · There\n- U5 · 00:13 · Speaker 1 · he is.\n- U6 · 00:17 · Speaker 1 · Yes.\n- U7 · 00:20 · Speaker 1 · Okay, this is our last meeting.\n- U8 · 00:22 · Speaker 1 · In this meeting we will discuss our final design, and we will do some evaluation about not only the product, but also the project.\n- U9 · 00:35 · Speaker 1 · and then we're going to close the project today as well so after that you'll be free to go and spend all your money and this design detailed design meeting we will discuss the look and feel of the design\n"
+}

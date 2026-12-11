@@ -1,0 +1,339 @@
+{
+  "recording": {
+    "filename": "CONTROL-03.wav",
+    "label": "Design review · Named assignment",
+    "kind": "Controlled",
+    "sha256": "b8349f14f240cbab04c8f52758a3ebd7c7bae7f435c999d33242d6c1a3b96878",
+    "duration_s": 16.9984375,
+    "voices": [
+      "Samantha",
+      "Daniel"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.9766875,
+        "speaker": 0,
+        "text": "Our final decision is to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.6766875,
+        "end": 13.4235,
+        "speaker": 0,
+        "text": "Maya will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Friday"
+      },
+      {
+        "start": 14.1235,
+        "end": 16.2984375,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 16.998,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.073,
+      "diarization_s": 0.76,
+      "transcription_s": 4.417,
+      "llm_and_checks_s": 7.114
+    },
+    "speaker_turns": [
+      {
+        "start": 0.672,
+        "end": 3.035,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 3.727,
+        "end": 6.443,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 7.203,
+        "end": 9.937,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 10.628,
+        "end": 13.396,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 14.105,
+        "end": 16.298,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 2.8,
+        "speaker": null,
+        "text": "We are meeting to review interface design."
+      },
+      {
+        "id": 2,
+        "start": 3.84,
+        "end": 6.16,
+        "speaker": "Speaker 2",
+        "text": "The main issue today is the navigation diagram."
+      },
+      {
+        "id": 3,
+        "start": 7.24,
+        "end": 9.8,
+        "speaker": "Speaker 1",
+        "text": "Our final decision is to use the compact layout."
+      },
+      {
+        "id": 4,
+        "start": 10.84,
+        "end": 13.12,
+        "speaker": "Speaker 1",
+        "text": "Maya will prepare the screen mock-ups by Friday."
+      },
+      {
+        "id": 5,
+        "start": 13.98,
+        "end": 16.02,
+        "speaker": "Speaker 2",
+        "text": "There is no other task for this meeting."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review interface design."
+        },
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the navigation diagram."
+        },
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the compact layout."
+        },
+        {
+          "evidence_id": 4,
+          "text": "Maya will prepare the screen mock-ups by Friday."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 2,
+          "text": "The main issue today is the navigation diagram."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 3,
+          "text": "Our final decision is to use the compact layout."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 4,
+          "text": "Maya will prepare the screen mock-ups by Friday.",
+          "owner": "Maya",
+          "due": "Friday"
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "discussion": [
+        2
+      ],
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "discussion": [
+          2
+        ],
+        "decisions": [
+          3
+        ],
+        "actions": [
+          4
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-03.wav",
+    "kind": "Controlled",
+    "label": "Design review · Named assignment",
+    "sha256": "b8349f14f240cbab04c8f52758a3ebd7c7bae7f435c999d33242d6c1a3b96878",
+    "duration_s": 16.998,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.073,
+      "diarization_s": 0.76,
+      "transcription_s": 4.417,
+      "llm_and_checks_s": 7.114
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 4,
+      "discussion": 1,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 7,
+    "wer": {
+      "errors": 2,
+      "words": 40
+    },
+    "der": {
+      "miss": 8,
+      "false_alarm": 8,
+      "confusion": 0,
+      "reference_frames": 640
+    },
+    "matched_turns": {
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 3,
+        "owner_ok": true,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review interface design. The main issue today is the navigation diagram. Our final decision is to use the compact layout. Maya will prepare the screen mockups by Friday. There is no other task for this meeting.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.033875,
+        "speaker": 0,
+        "text": "We are meeting to review interface design.",
+        "salient": true
+      },
+      {
+        "start": 3.733875,
+        "end": 6.531375,
+        "speaker": 1,
+        "text": "The main issue today is the navigation diagram.",
+        "salient": false
+      },
+      {
+        "start": 7.231375,
+        "end": 9.9766875,
+        "speaker": 0,
+        "text": "Our final decision is to use the compact layout.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 10.6766875,
+        "end": 13.4235,
+        "speaker": 0,
+        "text": "Maya will prepare the screen mockups by Friday.",
+        "salient": true,
+        "action": true,
+        "owner": "Maya",
+        "due": "Friday"
+      },
+      {
+        "start": 14.1235,
+        "end": 16.2984375,
+        "speaker": 1,
+        "text": "There is no other task for this meeting.",
+        "salient": false
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-03.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review interface design. [U1, 00:00]\n- The main issue today is the navigation diagram. [U2, 00:03]\n- Our final decision is to use the compact layout. [U3, 00:07]\n- Maya will prepare the screen mock-ups by Friday. [U4, 00:10]\n\n## Discussion\n\n- The main issue today is the navigation diagram. [U2, 00:03]\n\n## Decisions\n\n- Our final decision is to use the compact layout. [U3, 00:07]\n\n## Action items\n\n- Maya will prepare the screen mock-ups by Friday. [U4, 00:10] · Owner: Maya · Due: Friday\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review interface design.\n- U2 · 00:03 · Speaker 2 · The main issue today is the navigation diagram.\n- U3 · 00:07 · Speaker 1 · Our final decision is to use the compact layout.\n- U4 · 00:10 · Speaker 1 · Maya will prepare the screen mock-ups by Friday.\n- U5 · 00:13 · Speaker 2 · There is no other task for this meeting.\n"
+}

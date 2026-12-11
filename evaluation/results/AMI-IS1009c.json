@@ -1,0 +1,223 @@
+{
+  "recording": {
+    "filename": "AMI-IS1009c.wav",
+    "label": "AMI IS1009c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "0058e551244814fba875b68b91e49b5dfa4aec59dc40d40ec8878b78ceb7d51d",
+    "duration_s": 55.0,
+    "recording_id": "IS1009c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/IS1009c/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.088,
+      "diarization_s": 4.702,
+      "transcription_s": 11.909,
+      "llm_and_checks_s": 8.016
+    },
+    "speaker_turns": [
+      {
+        "start": 5.262,
+        "end": 6.376,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 7.034,
+        "end": 44.108,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 46.353,
+        "end": 54.976,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 4.91,
+        "end": 7.89,
+        "speaker": "Speaker 1",
+        "text": "Okay, hello everyone."
+      },
+      {
+        "id": 2,
+        "start": 10.01,
+        "end": 12.09,
+        "speaker": "Speaker 1",
+        "text": "How are we doing?"
+      },
+      {
+        "id": 3,
+        "start": 14.15,
+        "end": 20.57,
+        "speaker": "Speaker 1",
+        "text": "First we're going over the minutes of the last meeting more or less."
+      },
+      {
+        "id": 4,
+        "start": 21.79,
+        "end": 43.93,
+        "speaker": "Speaker 1",
+        "text": "In the last meeting the marketing manager had presented her method of working, meaning gathering suggestions from everyone to see how she best could market this product at within the budget that was given."
+      },
+      {
+        "id": 5,
+        "start": 47.54,
+        "end": 53.18,
+        "speaker": "Speaker 1",
+        "text": "In general the idea is that it should be something that is not difficult to use."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 3,
+          "text": "First we're going over the minutes of the last meeting more or less."
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        3
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          3
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-IS1009c.wav",
+    "kind": "AMI",
+    "label": "AMI IS1009c · 00:35–01:30",
+    "sha256": "0058e551244814fba875b68b91e49b5dfa4aec59dc40d40ec8878b78ceb7d51d",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.088,
+      "diarization_s": 4.702,
+      "transcription_s": 11.909,
+      "llm_and_checks_s": 8.016
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 1,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 1,
+    "wer": {
+      "errors": 22,
+      "words": 90
+    },
+    "der": {
+      "miss": 272,
+      "false_alarm": 238,
+      "confusion": 29,
+      "reference_frames": 2374
+    }
+  },
+  "reference": {
+    "text": "Okay . Hello everyone . Hi Hi . Hi . . Um how uh how we doing ? Yeah , good . Uh first we going uh over the minutes of the last meeting , more or less Mm-hmm . . Um in the last meeting uh the marketing manager had presented uh her method of working , meaning gathering i suggestions from everyone to see how she best could market uh this this product at the within the budget uh that was given . Uh in general the idea is that it should be something that is not difficult to use .",
+    "turns": [
+      {
+        "speaker": "C",
+        "start": 7.229999999999997,
+        "end": 8.472000000000001
+      },
+      {
+        "speaker": "C",
+        "start": 13.253999999999998,
+        "end": 13.847999999999999
+      },
+      {
+        "speaker": "A",
+        "start": 2.649000000000001,
+        "end": 5.847999999999999
+      },
+      {
+        "speaker": "A",
+        "start": 7.143999999999998,
+        "end": 8.363
+      },
+      {
+        "speaker": "A",
+        "start": 8.363,
+        "end": 9.768
+      },
+      {
+        "speaker": "A",
+        "start": 9.768,
+        "end": 12.264000000000003
+      },
+      {
+        "speaker": "A",
+        "start": 14.247999999999998,
+        "end": 33.736000000000004
+      },
+      {
+        "speaker": "A",
+        "start": 34.952,
+        "end": 44.072
+      },
+      {
+        "speaker": "A",
+        "start": 46.36,
+        "end": 53.239999999999995
+      },
+      {
+        "speaker": "A",
+        "start": 54.727999999999994,
+        "end": 55.0
+      },
+      {
+        "speaker": "B",
+        "start": 8.686,
+        "end": 9.159999999999997
+      },
+      {
+        "speaker": "B",
+        "start": 20.567999999999998,
+        "end": 21.0
+      },
+      {
+        "speaker": "D",
+        "start": 8.345999999999997,
+        "end": 8.951999999999998
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-IS1009c.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- First we're going over the minutes of the last meeting more or less. [U3, 00:14]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:04 · Speaker 1 · Okay, hello everyone.\n- U2 · 00:10 · Speaker 1 · How are we doing?\n- U3 · 00:14 · Speaker 1 · First we're going over the minutes of the last meeting more or less.\n- U4 · 00:21 · Speaker 1 · In the last meeting the marketing manager had presented her method of working, meaning gathering suggestions from everyone to see how she best could market this product at within the budget that was given.\n- U5 · 00:47 · Speaker 1 · In general the idea is that it should be something that is not difficult to use.\n"
+}

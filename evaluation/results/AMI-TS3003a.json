@@ -1,0 +1,226 @@
+{
+  "recording": {
+    "filename": "AMI-TS3003a.wav",
+    "label": "AMI TS3003a · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "d7b5f89895a6d26ec52e1695fc54cca574e77816f8c12d242e3170b493b72830",
+    "duration_s": 55.0,
+    "recording_id": "TS3003a",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/TS3003a/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.122,
+      "diarization_s": 7.247,
+      "transcription_s": 17.433,
+      "llm_and_checks_s": 14.535
+    },
+    "speaker_turns": [
+      {
+        "start": 1.027,
+        "end": 12.603,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 13.025,
+        "end": 13.48,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 15.151,
+        "end": 17.412,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 19.201,
+        "end": 23.032,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 27.267,
+        "end": 27.824,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 30.575,
+        "end": 54.588,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.75,
+        "end": 2.45,
+        "speaker": "Speaker 1",
+        "text": "First I'll introduce myself."
+      },
+      {
+        "id": 2,
+        "start": 2.59,
+        "end": 16.99,
+        "speaker": "Speaker 1",
+        "text": "I don't know if everybody knows me, so I'm Bart, hello, hello, I'm Bart, welcome, thank you, let's see,"
+      },
+      {
+        "id": 3,
+        "start": 19.16,
+        "end": 22.9,
+        "speaker": "Speaker 1",
+        "text": "let's start off with a little presentation,"
+      },
+      {
+        "id": 4,
+        "start": 30.61,
+        "end": 41.85,
+        "speaker": "Speaker 1",
+        "text": "first I'll tell you a little bit about the sitting, you can see a few cameras here, they'll record our actions, and you'll have wires and microphones, they will record your voice."
+      },
+      {
+        "id": 5,
+        "start": 43.15,
+        "end": 44.81,
+        "speaker": "Speaker 1",
+        "text": "There are also some microphones there,"
+      },
+      {
+        "id": 6,
+        "start": 45.65,
+        "end": 54.51,
+        "speaker": "Speaker 1",
+        "text": "but you don't have to pay a lot of attention on those, because it will disappear when you don't attend to it."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 3,
+          "text": "let's start off with a little presentation,"
+        },
+        {
+          "evidence_id": 4,
+          "text": "first I'll tell you a little bit about the sitting, you can see a few cameras here, they'll record our actions, and you'll have wires and microphones, they will record your voice."
+        }
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        3,
+        4
+      ],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          3,
+          4
+        ],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-TS3003a.wav",
+    "kind": "AMI",
+    "label": "AMI TS3003a · 00:35–01:30",
+    "sha256": "d7b5f89895a6d26ec52e1695fc54cca574e77816f8c12d242e3170b493b72830",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.122,
+      "diarization_s": 7.247,
+      "transcription_s": 17.433,
+      "llm_and_checks_s": 14.535
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 2,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 2,
+    "wer": {
+      "errors": 24,
+      "words": 111
+    },
+    "der": {
+      "miss": 351,
+      "false_alarm": 0,
+      "confusion": 0,
+      "reference_frames": 2486
+    }
+  },
+  "reference": {
+    "text": "First I will introduce myself . I don't know if uh if everybody knows me , so I'm My Bart name's Frank . , hello . Hello I'm . . Bart . Hello . Hello . Bart . Welcome Thank you . . Uh let's see . Uh let's start off um with a little presentation . Uh Now first I'll tell you a little bit about the setting . You can see there are a few cameras here . They'll record uh our actions and you'll have wires and microphones that will record your voice . Uh there are also some microphones there but th um you don't have to pay a lot of attention on those , because it will uh disappear when you don't attend to it",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 5.527000000000001,
+        "end": 6.563000000000002
+      },
+      {
+        "speaker": "D",
+        "start": 13.079999999999998,
+        "end": 13.479999999999997
+      },
+      {
+        "speaker": "A",
+        "start": 0.6189999999999998,
+        "end": 13.783999999999999
+      },
+      {
+        "speaker": "A",
+        "start": 15.079999999999998,
+        "end": 23.144
+      },
+      {
+        "speaker": "A",
+        "start": 26.875,
+        "end": 27.987000000000002
+      },
+      {
+        "speaker": "A",
+        "start": 30.349999999999994,
+        "end": 55.0
+      },
+      {
+        "speaker": "B",
+        "start": 7.944000000000003,
+        "end": 8.759999999999998
+      },
+      {
+        "speaker": "C",
+        "start": 10.439999999999998,
+        "end": 10.920000000000002
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-TS3003a.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- let's start off with a little presentation, [U3, 00:19]\n- first I'll tell you a little bit about the sitting, you can see a few cameras here, they'll record our actions, and you'll have wires and microphones, they will record your voice. [U4, 00:30]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Speaker 1 · First I'll introduce myself.\n- U2 · 00:02 · Speaker 1 · I don't know if everybody knows me, so I'm Bart, hello, hello, I'm Bart, welcome, thank you, let's see,\n- U3 · 00:19 · Speaker 1 · let's start off with a little presentation,\n- U4 · 00:30 · Speaker 1 · first I'll tell you a little bit about the sitting, you can see a few cameras here, they'll record our actions, and you'll have wires and microphones, they will record your voice.\n- U5 · 00:43 · Speaker 1 · There are also some microphones there,\n- U6 · 00:45 · Speaker 1 · but you don't have to pay a lot of attention on those, because it will disappear when you don't attend to it.\n"
+}

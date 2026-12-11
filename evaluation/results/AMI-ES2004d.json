@@ -1,0 +1,338 @@
+{
+  "recording": {
+    "filename": "AMI-ES2004d.wav",
+    "label": "AMI ES2004d · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "cfd4d62dd102687bef23f180bf5bd8628a0dd5eafdd8cdbb6e5bdfabcde4b8bd",
+    "duration_s": 55.0,
+    "recording_id": "ES2004d",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004d/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.09,
+      "diarization_s": 4.634,
+      "transcription_s": 12.978,
+      "llm_and_checks_s": 15.307
+    },
+    "speaker_turns": [
+      {
+        "start": 0.031,
+        "end": 10.696,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 12.08,
+        "end": 47.433,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 53.558,
+        "end": 54.976,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 1.24,
+        "end": 1.8,
+        "speaker": "Speaker 1",
+        "text": "minutes."
+      },
+      {
+        "id": 2,
+        "start": 2.4,
+        "end": 4.4,
+        "speaker": "Speaker 1",
+        "text": "We decided to use a kinetic charger,"
+      },
+      {
+        "id": 3,
+        "start": 5.96,
+        "end": 6.74,
+        "speaker": "Speaker 1",
+        "text": "standard chip,"
+      },
+      {
+        "id": 4,
+        "start": 8.2,
+        "end": 9.66,
+        "speaker": "Speaker 1",
+        "text": "because it can come in various different sizes."
+      },
+      {
+        "id": 5,
+        "start": 9.94,
+        "end": 13.34,
+        "speaker": "Speaker 1",
+        "text": "It wasn't going to be a problem factor."
+      },
+      {
+        "id": 6,
+        "start": 14.88,
+        "end": 16.44,
+        "speaker": "Speaker 1",
+        "text": "We wanted a standby function."
+      },
+      {
+        "id": 7,
+        "start": 17.0,
+        "end": 19.46,
+        "speaker": "Speaker 1",
+        "text": "The case materials can be soft, rubbery,"
+      },
+      {
+        "id": 8,
+        "start": 20.26,
+        "end": 20.88,
+        "speaker": "Speaker 1",
+        "text": "changeable."
+      },
+      {
+        "id": 9,
+        "start": 22.36,
+        "end": 25.62,
+        "speaker": "Speaker 1",
+        "text": "Buttons with a combination of LCD and rubber according to design."
+      },
+      {
+        "id": 10,
+        "start": 26.62,
+        "end": 32.06,
+        "speaker": "Speaker 1",
+        "text": "Bright, funky designs inspired by fruit keeping with the hip kind of feel."
+      },
+      {
+        "id": 11,
+        "start": 34.64,
+        "end": 40.56,
+        "speaker": "Speaker 1",
+        "text": "And to try and incorporate voice recognition software into our design until we can find out more about the cost of things like that."
+      },
+      {
+        "id": 12,
+        "start": 41.76,
+        "end": 46.24,
+        "speaker": "Speaker 1",
+        "text": "And the rubber buttons that we'll use will be anti-RSI."
+      },
+      {
+        "id": 13,
+        "start": 46.24,
+        "end": 47.36,
+        "speaker": "Speaker 1",
+        "text": "Okay,"
+      },
+      {
+        "id": 14,
+        "start": 54.1,
+        "end": 54.68,
+        "speaker": "Speaker 1",
+        "text": "prototype presentation."
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 2,
+          "text": "We decided to use a kinetic charger,"
+        },
+        {
+          "evidence_id": 3,
+          "text": "standard chip,"
+        },
+        {
+          "evidence_id": 4,
+          "text": "because it can come in various different sizes."
+        },
+        {
+          "evidence_id": 5,
+          "text": "It wasn't going to be a problem factor."
+        }
+      ],
+      "discussion": [
+        {
+          "evidence_id": 6,
+          "text": "We wanted a standby function."
+        },
+        {
+          "evidence_id": 7,
+          "text": "The case materials can be soft, rubbery,"
+        },
+        {
+          "evidence_id": 8,
+          "text": "changeable."
+        },
+        {
+          "evidence_id": 9,
+          "text": "Buttons with a combination of LCD and rubber according to design."
+        }
+      ],
+      "decisions": [
+        {
+          "evidence_id": 2,
+          "text": "We decided to use a kinetic charger,"
+        }
+      ],
+      "actions": [],
+      "open_items": [
+        {
+          "evidence_id": 13,
+          "text": "Okay,"
+        }
+      ]
+    },
+    "model_choices": {
+      "summary": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "discussion": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "decisions": [
+        2,
+        11
+      ],
+      "actions": [
+        10,
+        12
+      ],
+      "open_items": [
+        13
+      ]
+    },
+    "withheld": [
+      {
+        "category": "decisions",
+        "id": 11,
+        "reason": "commitment unclear"
+      },
+      {
+        "category": "actions",
+        "id": 10,
+        "reason": "commitment unclear"
+      },
+      {
+        "category": "actions",
+        "id": 12,
+        "reason": "commitment unclear"
+      }
+    ],
+    "model_windows": [
+      {
+        "summary": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "discussion": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "decisions": [
+          2,
+          11
+        ],
+        "actions": [
+          10,
+          12
+        ],
+        "open_items": [
+          13
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2004d.wav",
+    "kind": "AMI",
+    "label": "AMI ES2004d · 00:35–01:30",
+    "sha256": "cfd4d62dd102687bef23f180bf5bd8628a0dd5eafdd8cdbb6e5bdfabcde4b8bd",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.09,
+      "diarization_s": 4.634,
+      "transcription_s": 12.978,
+      "llm_and_checks_s": 15.307
+    },
+    "withheld": 3,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 4,
+      "discussion": 4,
+      "decisions": 1,
+      "actions": 0,
+      "open_items": 1
+    },
+    "linked": 10,
+    "wer": {
+      "errors": 25,
+      "words": 118
+    },
+    "der": {
+      "miss": 8,
+      "false_alarm": 98,
+      "confusion": 18,
+      "reference_frames": 2282
+    }
+  },
+  "reference": {
+    "text": ", um minutes um we decided to use a kinetic charger , Mm-hmm . standard chip , um 'cause it can come in various different sizes , it wasn't uh uh gonna be a problem factor . We wanted a stand-by function . The case material is gonna be soft , rubbery , changeable . Um buttons with a combination of L_C_D_ and rubber according to the design . Um bright funky designs inspired by fruit , keeping with the hip kind of feel . Um and to try and incorporate voice recognition software into our design until we can find out more about the cost of things like that . Um and the rubber buttons that we'll use will be anti-R_S_I_ . Okay ? Prototype presentation",
+    "turns": [
+      {
+        "speaker": "A",
+        "start": 4.808,
+        "end": 5.159999999999997
+      },
+      {
+        "speaker": "B",
+        "start": 0,
+        "end": 0.5679999999999978
+      },
+      {
+        "speaker": "B",
+        "start": 1.5760000000000005,
+        "end": 4.648000000000003
+      },
+      {
+        "speaker": "B",
+        "start": 5.911999999999999,
+        "end": 10.68
+      },
+      {
+        "speaker": "B",
+        "start": 12.072000000000003,
+        "end": 47.544
+      },
+      {
+        "speaker": "B",
+        "start": 53.56,
+        "end": 55.0
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2004d.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We decided to use a kinetic charger, [U2, 00:02]\n- standard chip, [U3, 00:05]\n- because it can come in various different sizes. [U4, 00:08]\n- It wasn't going to be a problem factor. [U5, 00:09]\n\n## Discussion\n\n- We wanted a standby function. [U6, 00:14]\n- The case materials can be soft, rubbery, [U7, 00:17]\n- changeable. [U8, 00:20]\n- Buttons with a combination of LCD and rubber according to design. [U9, 00:22]\n\n## Decisions\n\n- We decided to use a kinetic charger, [U2, 00:02]\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\n- Okay, [U13, 00:46]\n\n## Transcript evidence\n\n- U1 · 00:01 · Speaker 1 · minutes.\n- U2 · 00:02 · Speaker 1 · We decided to use a kinetic charger,\n- U3 · 00:05 · Speaker 1 · standard chip,\n- U4 · 00:08 · Speaker 1 · because it can come in various different sizes.\n- U5 · 00:09 · Speaker 1 · It wasn't going to be a problem factor.\n- U6 · 00:14 · Speaker 1 · We wanted a standby function.\n- U7 · 00:17 · Speaker 1 · The case materials can be soft, rubbery,\n- U8 · 00:20 · Speaker 1 · changeable.\n- U9 · 00:22 · Speaker 1 · Buttons with a combination of LCD and rubber according to design.\n- U10 · 00:26 · Speaker 1 · Bright, funky designs inspired by fruit keeping with the hip kind of feel.\n- U11 · 00:34 · Speaker 1 · And to try and incorporate voice recognition software into our design until we can find out more about the cost of things like that.\n- U12 · 00:41 · Speaker 1 · And the rubber buttons that we'll use will be anti-RSI.\n- U13 · 00:46 · Speaker 1 · Okay,\n- U14 · 00:54 · Speaker 1 · prototype presentation.\n"
+}

@@ -1,0 +1,307 @@
+{
+  "recording": {
+    "filename": "CONTROL-19.wav",
+    "label": "Fieldwork briefing · Reversed outcome",
+    "kind": "Controlled",
+    "sha256": "0ddf7b3bb1a33b5b5792e111a72f7e3a80f180808b86df06bf872acc0e7a9066",
+    "duration_s": 16.868,
+    "voices": [
+      "Tessa",
+      "Samantha"
+    ],
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 9.164625,
+        "speaker": 0,
+        "text": "We approved the west entrance yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 9.864625,
+        "end": 13.7136875,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 14.4136875,
+        "end": 16.168,
+        "speaker": 1,
+        "text": "I will print the consent forms.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  "pipeline": {
+    "audio_seconds": 16.868,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.075,
+      "diarization_s": 0.668,
+      "transcription_s": 4.2,
+      "llm_and_checks_s": 4.995
+    },
+    "speaker_turns": [
+      {
+        "start": 0.689,
+        "end": 3.457,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 4.199,
+        "end": 6.123,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 6.815,
+        "end": 9.16,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 9.802,
+        "end": 13.902,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 14.341,
+        "end": 16.096,
+        "speaker": "Speaker 1"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 0.3,
+        "end": 10.74,
+        "speaker": null,
+        "text": "We are meeting to review the survey fieldwork the main issue today is the route map We approved the west entrance yesterday That was cancelled."
+      },
+      {
+        "id": 2,
+        "start": 10.98,
+        "end": 13.52,
+        "speaker": "Speaker 1",
+        "text": "We have now decided to use the east entrance."
+      },
+      {
+        "id": 3,
+        "start": 13.96,
+        "end": 15.94,
+        "speaker": null,
+        "text": "I will print the consent forms"
+      }
+    ],
+    "minutes": {
+      "summary": [
+        {
+          "evidence_id": 1,
+          "text": "We are meeting to review the survey fieldwork the main issue today is the route map We approved the west entrance yesterday That was cancelled."
+        },
+        {
+          "evidence_id": 2,
+          "text": "We have now decided to use the east entrance."
+        },
+        {
+          "evidence_id": 3,
+          "text": "I will print the consent forms"
+        }
+      ],
+      "discussion": [],
+      "decisions": [
+        {
+          "evidence_id": 2,
+          "text": "We have now decided to use the east entrance."
+        }
+      ],
+      "actions": [
+        {
+          "evidence_id": 3,
+          "text": "I will print the consent forms",
+          "owner": null,
+          "due": null
+        }
+      ],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [
+        1,
+        2
+      ],
+      "discussion": [],
+      "decisions": [
+        2
+      ],
+      "actions": [
+        3
+      ],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [
+          1,
+          2
+        ],
+        "discussion": [],
+        "decisions": [
+          2
+        ],
+        "actions": [
+          3
+        ],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "CONTROL-19.wav",
+    "kind": "Controlled",
+    "label": "Fieldwork briefing · Reversed outcome",
+    "sha256": "0ddf7b3bb1a33b5b5792e111a72f7e3a80f180808b86df06bf872acc0e7a9066",
+    "duration_s": 16.868,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.075,
+      "diarization_s": 0.668,
+      "transcription_s": 4.2,
+      "llm_and_checks_s": 4.995
+    },
+    "withheld": 0,
+    "speaker_count": 1,
+    "entries": {
+      "summary": 3,
+      "discussion": 0,
+      "decisions": 1,
+      "actions": 1,
+      "open_items": 0
+    },
+    "linked": 5,
+    "wer": {
+      "errors": 1,
+      "words": 40
+    },
+    "der": {
+      "miss": 9,
+      "false_alarm": 21,
+      "confusion": 254,
+      "reference_frames": 633
+    },
+    "matched_turns": {
+      "decisions": [
+        3
+      ],
+      "actions": [
+        4
+      ],
+      "open_items": [],
+      "summary": [
+        0,
+        3,
+        4
+      ]
+    },
+    "classification": {
+      "decisions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "actions": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      "open_items": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      "summary": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0
+      }
+    },
+    "fields": [
+      {
+        "reference_turn": 4,
+        "owner_ok": false,
+        "due_ok": true
+      }
+    ]
+  },
+  "reference": {
+    "text": "We are meeting to review the survey fieldwork. The main issue today is the route map. We approved the west entrance yesterday. That was canceled. We have now decided to use the east entrance. I will print the consent forms.",
+    "turns": [
+      {
+        "start": 0.7,
+        "end": 3.551125,
+        "speaker": 0,
+        "text": "We are meeting to review the survey fieldwork.",
+        "salient": true
+      },
+      {
+        "start": 4.251125,
+        "end": 6.1408125,
+        "speaker": 1,
+        "text": "The main issue today is the route map.",
+        "salient": false
+      },
+      {
+        "start": 6.8408125,
+        "end": 9.164625,
+        "speaker": 0,
+        "text": "We approved the west entrance yesterday.",
+        "salient": false,
+        "reversed": true
+      },
+      {
+        "start": 9.864625,
+        "end": 13.7136875,
+        "speaker": 1,
+        "text": "That was canceled. We have now decided to use the east entrance.",
+        "salient": true,
+        "decision": true
+      },
+      {
+        "start": 14.4136875,
+        "end": 16.168,
+        "speaker": 1,
+        "text": "I will print the consent forms.",
+        "salient": true,
+        "action": true,
+        "owner": 1
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: CONTROL-19.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\n- We are meeting to review the survey fieldwork the main issue today is the route map We approved the west entrance yesterday That was cancelled. [U1, 00:00]\n- We have now decided to use the east entrance. [U2, 00:10]\n- I will print the consent forms [U3, 00:13]\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\n- We have now decided to use the east entrance. [U2, 00:10]\n\n## Action items\n\n- I will print the consent forms [U3, 00:13] · Owner: Unclear · Due: Unstated\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:00 · Unclear speaker · We are meeting to review the survey fieldwork the main issue today is the route map We approved the west entrance yesterday That was cancelled.\n- U2 · 00:10 · Speaker 1 · We have now decided to use the east entrance.\n- U3 · 00:13 · Unclear speaker · I will print the consent forms\n"
+}

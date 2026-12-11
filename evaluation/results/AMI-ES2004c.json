@@ -1,0 +1,217 @@
+{
+  "recording": {
+    "filename": "AMI-ES2004c.wav",
+    "label": "AMI ES2004c · 00:35–01:30",
+    "kind": "AMI",
+    "sha256": "f8c8729c88f8e7937325e3b41b884fcefabf7eac5a763989421cfa89543648e2",
+    "duration_s": 55.0,
+    "recording_id": "ES2004c",
+    "start_in_recording_s": 35,
+    "license": "CC BY 4.0",
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004c/audio/"
+  },
+  "pipeline": {
+    "audio_seconds": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.066,
+      "diarization_s": 1.706,
+      "transcription_s": 2.787,
+      "llm_and_checks_s": 6.626
+    },
+    "speaker_turns": [
+      {
+        "start": 12.417,
+        "end": 14.037,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 43.079,
+        "end": 43.568,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 44.21,
+        "end": 44.615,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 45.053,
+        "end": 48.85,
+        "speaker": "Speaker 2"
+      },
+      {
+        "start": 47.585,
+        "end": 48.091,
+        "speaker": "Speaker 1"
+      },
+      {
+        "start": 50.032,
+        "end": 54.976,
+        "speaker": "Speaker 2"
+      }
+    ],
+    "transcript": [
+      {
+        "id": 1,
+        "start": 44.18,
+        "end": 46.38,
+        "speaker": "Speaker 2",
+        "text": "Welcome back everybody."
+      },
+      {
+        "id": 2,
+        "start": 47.02,
+        "end": 48.84,
+        "speaker": "Speaker 2",
+        "text": "I hope you had fun."
+      },
+      {
+        "id": 3,
+        "start": 50.6,
+        "end": 50.68,
+        "speaker": "Speaker 2",
+        "text": "Right,"
+      },
+      {
+        "id": 4,
+        "start": 51.4,
+        "end": 53.68,
+        "speaker": "Speaker 2",
+        "text": "this is our conceptual design meeting."
+      }
+    ],
+    "minutes": {
+      "summary": [],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "model_choices": {
+      "summary": [],
+      "discussion": [],
+      "decisions": [],
+      "actions": [],
+      "open_items": []
+    },
+    "withheld": [],
+    "model_windows": [
+      {
+        "summary": [],
+        "discussion": [],
+        "decisions": [],
+        "actions": [],
+        "open_items": []
+      }
+    ]
+  },
+  "metrics": {
+    "filename": "AMI-ES2004c.wav",
+    "kind": "AMI",
+    "label": "AMI ES2004c · 00:35–01:30",
+    "sha256": "f8c8729c88f8e7937325e3b41b884fcefabf7eac5a763989421cfa89543648e2",
+    "duration_s": 55.0,
+    "models": {
+      "asr": "Whisper small.en (CTranslate2 int8)",
+      "diarization": "pyannote segmentation 3.0 + CAM++ embeddings (sherpa-onnx)",
+      "llm": "Qwen2.5-3B-Instruct Q4_K_M"
+    },
+    "timing": {
+      "decode_s": 0.066,
+      "diarization_s": 1.706,
+      "transcription_s": 2.787,
+      "llm_and_checks_s": 6.626
+    },
+    "withheld": 0,
+    "speaker_count": 2,
+    "entries": {
+      "summary": 0,
+      "discussion": 0,
+      "decisions": 0,
+      "actions": 0,
+      "open_items": 0
+    },
+    "linked": 0,
+    "wer": {
+      "errors": 18,
+      "words": 31
+    },
+    "der": {
+      "miss": 404,
+      "false_alarm": 0,
+      "confusion": 121,
+      "reference_frames": 992
+    }
+  },
+  "reference": {
+    "text": "Oh . Put it on in that Oops way . . Thanks . Okay . Mm . Welcome back everybody After lunch , hope you've had . fun . Yeah . Right um this is our conceptual design meeting Mm-hmm , .",
+    "turns": [
+      {
+        "speaker": "D",
+        "start": 14.826999999999998,
+        "end": 15.685000000000002
+      },
+      {
+        "speaker": "B",
+        "start": 12.037999999999997,
+        "end": 14.706000000000003
+      },
+      {
+        "speaker": "B",
+        "start": 17.113,
+        "end": 19.976
+      },
+      {
+        "speaker": "B",
+        "start": 43.048,
+        "end": 43.592
+      },
+      {
+        "speaker": "B",
+        "start": 44.727999999999994,
+        "end": 48.903999999999996
+      },
+      {
+        "speaker": "B",
+        "start": 50.42400000000001,
+        "end": 55.0
+      },
+      {
+        "speaker": "C",
+        "start": 46.696,
+        "end": 47.256
+      },
+      {
+        "speaker": "A",
+        "start": 18.979999999999997,
+        "end": 19.502000000000002
+      },
+      {
+        "speaker": "A",
+        "start": 44.184,
+        "end": 44.647999999999996
+      },
+      {
+        "speaker": "A",
+        "start": 47.272000000000006,
+        "end": 48.361999999999995
+      },
+      {
+        "speaker": "A",
+        "start": 49.992000000000004,
+        "end": 50.592
+      },
+      {
+        "speaker": "A",
+        "start": 54.087999999999994,
+        "end": 55.0
+      }
+    ]
+  },
+  "markdown": "# Meeting notes\n\nRecording: AMI-ES2004c.wav\n\nDraft based on automatic speech recognition. Verify important details against the recording.\n\n## Summary\n\nNo supported entries identified.\n\n## Discussion\n\nNo supported entries identified.\n\n## Decisions\n\nNo supported entries identified.\n\n## Action items\n\nNo supported entries identified.\n\n## Open items\n\nNo supported entries identified.\n\n## Transcript evidence\n\n- U1 · 00:44 · Speaker 2 · Welcome back everybody.\n- U2 · 00:47 · Speaker 2 · I hope you had fun.\n- U3 · 00:50 · Speaker 2 · Right,\n- U4 · 00:51 · Speaker 2 · this is our conceptual design meeting.\n"
+}
